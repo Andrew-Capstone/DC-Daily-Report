@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Data Centre Daily Report — December 5, 2026</title>
+<style>
+  :root{
+    --bg:#0d1117; --card:#161b22; --card-hover:#1c2330; --border:#2d333b;
+    --text:#e6edf3; --muted:#8b949e; --accent:#58a6ff; --gold:#d4a72c;
+    --energy:#3fb950; --canada:#f85149; --tech:#a371f7; --policy:#d29922; --build:#58a6ff; --finance:#39c5cf;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.55;padding:32px 20px 60px}
+  .wrap{max-width:860px;margin:0 auto}
+  header{margin-bottom:28px;border-bottom:1px solid var(--border);padding-bottom:20px}
+  .kicker{color:var(--accent);font-size:13px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;margin-bottom:6px}
+  h1{font-size:28px;font-weight:700;margin-bottom:4px}
+  .date{color:var(--muted);font-size:15px}
+  .summary{background:var(--card);border:1px solid var(--border);border-left:3px solid var(--accent);border-radius:8px;padding:16px 20px;margin-bottom:28px;font-size:15px;color:#c9d1d9}
+  .card{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:20px 22px;margin-bottom:14px;transition:background .15s}
+  .card:hover{background:var(--card-hover)}
+  .card-top{display:flex;align-items:baseline;gap:12px;margin-bottom:8px;flex-wrap:wrap}
+  .rank{font-size:22px;font-weight:800;color:var(--gold);min-width:34px}
+  .card h2{font-size:17px;font-weight:650;flex:1}
+  .card h2 a{color:var(--text);text-decoration:none}
+  .card h2 a:hover{color:var(--accent)}
+  .tags{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px;margin-left:46px}
+  .tag{font-size:11px;font-weight:600;padding:2px 9px;border-radius:20px;letter-spacing:.3px}
+  .t-energy{background:rgba(63,185,80,.15);color:var(--energy)}
+  .t-canada{background:rgba(248,81,73,.15);color:var(--canada)}
+  .t-tech{background:rgba(163,113,247,.15);color:var(--tech)}
+  .t-policy{background:rgba(210,153,34,.15);color:var(--policy)}
+  .t-build{background:rgba(88,166,255,.15);color:var(--build)}
+  .t-finance{background:rgba(57,197,207,.15);color:var(--finance)}
+  .card p{margin-left:46px;font-size:14.5px;color:#c9d1d9;margin-bottom:8px}
+  .why{margin-left:46px;font-size:13.5px;color:var(--muted)}
+  .why strong{color:var(--gold);font-weight:600}
+  .src{margin-left:46px;margin-top:10px;font-size:13px}
+  .src a{color:var(--accent);text-decoration:none}
+  .src a:hover{text-decoration:underline}
+  footer{margin-top:36px;color:var(--muted);font-size:12.5px;text-align:center;border-top:1px solid var(--border);padding-top:18px}
+</style>
+
+<style>
+#catfilter{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:24px}
+#catfilter .flabel{font-size:12px;color:#8b949e;margin-right:2px}
+.fbtn{font-size:12px;font-weight:600;padding:4px 12px;border-radius:20px;letter-spacing:.3px;border:1px solid transparent;cursor:pointer;font-family:inherit}
+.fbtn:hover{filter:brightness(1.25)}
+.fbtn.active{border-color:currentColor}
+.fbtn-all{background:rgba(88,166,255,.15);color:#58a6ff}
+</style>
+<style>
+#briefaudio{display:flex;align-items:center;gap:12px;margin-top:14px;padding:8px 12px;
+background:#0d1117;border:1px solid #2d333b;border-radius:8px}
+#briefaudio .pbtn{width:34px;height:34px;border-radius:50%;border:none;cursor:pointer;flex:none;
+background:rgba(88,166,255,.15);color:#58a6ff;font-size:13px;font-family:inherit}
+#briefaudio .pbtn:hover{filter:brightness(1.3)}
+#briefaudio .ptrack{flex:1;height:6px;border-radius:3px;background:#2d333b;cursor:pointer;position:relative}
+#briefaudio .pfill{height:100%;width:0%;border-radius:3px;background:#58a6ff}
+#briefaudio .ptime{font-size:12px;color:#8b949e;min-width:72px;text-align:right;font-variant-numeric:tabular-nums}
+#briefaudio .prate{border:1px solid #2d333b;background:none;color:#8b949e;font-size:11.5px;font-weight:600;
+padding:3px 8px;border-radius:12px;cursor:pointer;font-family:inherit;flex:none}
+#briefaudio .prate:hover{color:#58a6ff;border-color:#58a6ff}
+</style>
+</head>
+
+<body>
+<nav style="max-width:860px;margin:0 auto 24px;display:flex;gap:18px;font-size:14px;
+  border-bottom:1px solid #2d333b;padding-bottom:12px;flex-wrap:wrap">
+  <a href="../index.html" style="color:#8b949e;text-decoration:none">Today</a>
+  <a href="../archive.html" style="color:#58a6ff;text-decoration:none;font-weight:600">Daily Archive</a>
+  <a href="../weekly/index.html" style="color:#8b949e;text-decoration:none">Weekly</a>
+  <a href="../monthly/index.html" style="color:#8b949e;text-decoration:none">Monthly</a>
+</nav>
+<div class="wrap">
+<header>
+  <div class="kicker">Data Centre Daily Report</div>
+  <h1>Top 16 Stories</h1>
+  <div class="date">Saturday, December 5, 2026 · North America focus · 16 verified stories</div>
+</header>
+<div class="summary">
+  <strong>Morning brief:</strong> Today&#x27;s lead is a technology story: AWS says modular, factory-built construction now takes a data centre from signed lease to live capacity in about 12 months, down from about 30, and Verse says an Nvidia DSX grid signal triggered a real battery discharge for an AI data centre for the first time. On energy and build-out, SoftBank filed an air permit for a gas-powered AI campus on a former Alcoa smelter site near Rockdale, Texas, Prado AI unveiled a 2,400-acre self-powered campus in North Mississippi, and TSMC broke ground on its fifth Arizona fab. In Canada, Toronto council will weigh a one-year pause on hyperscale data centres with the mayor&#x27;s support, and a new analysis warns Alberta&#x27;s proposed data centres could, in a worst case, out-emit the oil sector. Markets were rattled after a report that OpenAI&#x27;s revenue is about 20% short of its internal target, sending chip, neocloud and Oracle shares lower, though CoreWeave&#x27;s $4.3B Meta-backed GPU loan still drew more than $10B in orders. Google bought land for a possible campus in Rincon, Georgia, Fluidstack registered two $1.8B buildings in South Texas, and on policy, Fairfax County planners rejected a data centre substation, Missouri&#x27;s Callaway County approved incentives for Crusoe, and Nashville&#x27;s permit pause ended under new zoning rules.
+<div id="briefaudio"><button class="pbtn" aria-label="Play">▶</button><div class="ptrack"><div class="pfill"></div></div><span class="ptime">0:00 / 0:00</span><button class="prate" aria-label="Playback speed">1×</button><audio preload="metadata" src="../audio/2026-12-05.mp3"></audio></div></div>
+<div id="catfilter"><span class="flabel">Filter:</span><button class="fbtn fbtn-all active" data-cat="all">All</button><button class="fbtn tag t-tech" data-cat="Tech">Tech</button><button class="fbtn tag t-build" data-cat="Construction">Construction</button><button class="fbtn tag t-energy" data-cat="Energy">Energy</button><button class="fbtn tag t-canada" data-cat="Canada">Canada</button><button class="fbtn tag t-policy" data-cat="Policy">Policy</button><button class="fbtn tag t-finance" data-cat="Finance">Finance</button></div>
+<div class="card">
+  <div class="card-top"><span class="rank">1</span><h2><a href="https://www.datacenterdynamics.com/en/news/aws-reduces-data-center-development-timeline-to-12-months/" target="_blank" rel="noopener">AWS says it now takes a data centre from signed lease to live capacity in about 12 months, down from about 30</a></h2></div>
+  <div class="tags"><span class="tag t-tech">Tech</span><span class="tag t-build">Construction</span></div>
+  <p>At re:Invent, AWS chief AI and technology officer Matt Wood said factory-built servers and power systems, early land searches and standard modules that switch on one room at a time have cut the timeline to about 12 months. AWS also says it added about 750 MW of capacity through optimization, and reportedly wants to halve the timeline again with smaller modular units. Analysts note AWS did not say exactly when the 12-month clock starts or which projects it covers.</p>
+  <div class="why"><strong>Why it matters:</strong> If hyperscalers can bring capacity online in a year, power and permits, not construction, become the main limit on how fast AI capacity grows.</div>
+  <div class="src"><a href="https://www.datacenterdynamics.com/en/news/aws-reduces-data-center-development-timeline-to-12-months/" target="_blank" rel="noopener">Source →</a> (Data Center Dynamics, Dec 4)</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">2</span><h2><a href="https://www.energy-storage.news/verse-claims-industry-first-as-nvidia-grid-signal-triggers-dispatch-of-battery-storage-for-ai-data-centre-application/" target="_blank" rel="noopener">Verse says a grid signal sent through Nvidia&#x27;s DSX Exchange triggered a real battery to discharge, an industry first for AI data centres</a></h2></div>
+  <div class="tags"><span class="tag t-tech">Tech</span><span class="tag t-energy">Energy</span></div>
+  <p>Verse announced on December 1 that a demand-response signal sent over Nvidia&#x27;s DSX Exchange made a physical battery energy storage system discharge. The test shows AI data centre software and on-site batteries working together to respond to grid stress automatically.</p>
+  <div class="why"><strong>Why it matters:</strong> Utilities are starting to require large loads to cut use when the grid is stressed, and automatic battery dispatch is one way data centres can do that without throttling compute.</div>
+  <div class="src"><a href="https://www.energy-storage.news/verse-claims-industry-first-as-nvidia-grid-signal-triggers-dispatch-of-battery-storage-for-ai-data-centre-application/" target="_blank" rel="noopener">Source →</a> (Energy-Storage.News, Dec 1)</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">3</span><h2><a href="https://www.datacenterdynamics.com/en/news/softbank-looks-to-develop-data-center-campus-outside-rockdale-texas/" target="_blank" rel="noopener">SoftBank files an air permit for its Southridge AI campus on a 4,700-acre former Alcoa smelter site near Rockdale, Texas</a></h2></div>
+  <div class="tags"><span class="tag t-energy">Energy</span><span class="tag t-build">Construction</span></div>
+  <p>SoftBank bought the land about 60 miles east of Austin in June and has filed an air permit with Texas regulators. It appears to have taken over a planned 1.2 GW natural gas plant on the site that could start in 2028, though the company has not confirmed which plant will power the campus. A local group, Move the Gas Plant, says there has been no official announcement, and Bitdeer is also planning a data centre on part of the old smelter site.</p>
+  <div class="why"><strong>Why it matters:</strong> It is another large Texas campus planning its own gas power instead of waiting for the grid, and it puts SoftBank alongside nearby Riot and Bitdeer in a growing Rockdale cluster.</div>
+  <div class="src"><a href="https://www.datacenterdynamics.com/en/news/softbank-looks-to-develop-data-center-campus-outside-rockdale-texas/" target="_blank" rel="noopener">Source →</a> (Data Center Dynamics, Dec 4)</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">4</span><h2><a href="https://www.gpec.org/news/press-releases/tsmc-breaks-ground-fab-five-unveils-south-campus/" target="_blank" rel="noopener">TSMC breaks ground on its fifth Arizona fab and dedicates an expanded South Campus in Phoenix</a></h2></div>
+  <div class="tags"><span class="tag t-tech">Tech</span><span class="tag t-build">Construction</span></div>
+  <p>Chairman C.C. Wei opened the December 4 ceremony with President Trump, marking the start of TSMC&#x27;s fifth Arizona wafer fab. The second Arizona fab is set to make 3nm chips with volume production planned in 2027, and Amkor will provide advanced packaging nearby in Peoria. At the event, AMD said it has shipped millions of Arizona-made EPYC server chips, and Broadcom&#x27;s Hock Tan said AI demand still outstrips TSMC&#x27;s wafer supply.</p>
+  <div class="why"><strong>Why it matters:</strong> More US-made leading-edge chips and packaging shortens the supply chain for the AI servers going into North American data centres.</div>
+  <div class="src"><a href="https://www.gpec.org/news/press-releases/tsmc-breaks-ground-fab-five-unveils-south-campus/" target="_blank" rel="noopener">Source →</a> (Greater Phoenix Economic Council, Dec 4)</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">5</span><h2><a href="https://www.cp24.com/politics/toronto-city-hall/2026/12/04/data-centre-moratorium-coming-to-toronto-city-council/" target="_blank" rel="noopener">Toronto council will consider a one-year pause on new hyperscale data centres, with Mayor Chow&#x27;s backing</a></h2></div>
+  <div class="tags"><span class="tag t-canada">Canada</span><span class="tag t-policy">Policy</span></div>
+  <p>Councillor Alejandra Bravo, a close ally of Mayor Olivia Chow, will bring a motion next week to suspend new building permits for large private data centres in parts of the city; one report puts the threshold at 5,000 square metres, with facilities serving utilities, hospitals and universities exempt. Chow&#x27;s spokesperson said the mayor believes a moratorium on new AI data centres is needed. The motion goes to committee unless two-thirds of council votes to take it up directly.</p>
+  <div class="why"><strong>Why it matters:</strong> Toronto would join Oakville, Mississauga and other Ontario towns in pausing data centres just as the province rolls out a higher Class C power rate, which could push projects to other regions.</div>
+  <div class="src"><a href="https://www.cp24.com/politics/toronto-city-hall/2026/12/04/data-centre-moratorium-coming-to-toronto-city-council/" target="_blank" rel="noopener">Source →</a> (CP24 / The Canadian Press, Dec 4)</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">6</span><h2><a href="https://www.desmog.com/2026/12/03/revealed-alberta-ai-data-centre-emissions-could-exceed-entire-oil-patch/" target="_blank" rel="noopener">Analysis says Alberta&#x27;s proposed AI data centres could, in a worst case, emit more than the province&#x27;s oil sector</a></h2></div>
+  <div class="tags"><span class="tag t-canada">Canada</span><span class="tag t-energy">Energy</span></div>
+  <p>DeSmog&#x27;s analysis estimates total emissions from proposed Alberta data centres could top 127 megatonnes of CO2e a year in a worst-case scenario, since most would run on natural gas. The December AESO connection list shows 65 data-centre-related requests totalling about 27,800 MW, more than double the province&#x27;s peak supply. The analysis comes from an advocacy-leaning outlet and models a worst case, not a forecast.</p>
+  <div class="why"><strong>Why it matters:</strong> Alberta&#x27;s gas-powered data centre pitch is meeting growing climate scrutiny just as its new Bill 42 rules take effect.</div>
+  <div class="src"><a href="https://www.desmog.com/2026/12/03/revealed-alberta-ai-data-centre-emissions-could-exceed-entire-oil-patch/" target="_blank" rel="noopener">Source →</a> (DeSmog, Dec 3)</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">7</span><h2><a href="https://www.mississippifreepress.org/prado-ai-announces-plan-for-self-powered-data-center-campus-in-north-mississippi-but-questions-remain/" target="_blank" rel="noopener">Prado AI unveils a roughly 2,400-acre self-powered data centre campus in North Mississippi</a></h2></div>
+  <div class="tags"><span class="tag t-energy">Energy</span><span class="tag t-build">Construction</span></div>
+  <p>Prado AI&#x27;s December 3 release describes a campus with on-site gas generators, an industrial groundwater well and its own wastewater plant. Mississippi Today reported the company has applied for a permit in Chickasaw County, but Prado has not confirmed the exact site. Earlier this year, the state&#x27;s two largest utilities argued that a self-supplied Prado project would make the company a public utility.</p>
+  <div class="why"><strong>Why it matters:</strong> Self-powered campuses that skip the local utility are testing state rules on who is allowed to sell electricity.</div>
+  <div class="src"><a href="https://www.mississippifreepress.org/prado-ai-announces-plan-for-self-powered-data-center-campus-in-north-mississippi-but-questions-remain/" target="_blank" rel="noopener">Source →</a> (Mississippi Free Press, Dec 3)</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">8</span><h2><a href="https://www.globenewswire.com/news-release/2026/12/01/3412645/0/en/schneider-electric-and-veolia-announce-partnership-to-advance-lifecycle-services-for-data-center-liquid-cooling.html" target="_blank" rel="noopener">Schneider Electric and Veolia team up on lifecycle services for data centre liquid cooling</a></h2></div>
+  <div class="tags"><span class="tag t-tech">Tech</span></div>
+  <p>The partnership covers services across the life of liquid cooling systems, including the coolant itself. The companies did not share pilot results or fluid specifications, and expect a wider rollout of their new technologies in 2027.</p>
+  <div class="why"><strong>Why it matters:</strong> As direct-to-chip cooling becomes standard for AI racks, keeping coolant clean and fluid systems maintained becomes a new reliability and service business.</div>
+  <div class="src"><a href="https://www.globenewswire.com/news-release/2026/12/01/3412645/0/en/schneider-electric-and-veolia-announce-partnership-to-advance-lifecycle-services-for-data-center-liquid-cooling.html" target="_blank" rel="noopener">Source →</a> (Schneider Electric / GlobeNewswire, Dec 1)</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">9</span><h2><a href="https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html" target="_blank" rel="noopener">Chip, neocloud and Oracle shares slide after a report that OpenAI&#x27;s revenue fell about 20% short of its internal target</a></h2></div>
+  <div class="tags"><span class="tag t-finance">Finance</span></div>
+  <p>The Wall Street Journal reported that OpenAI&#x27;s annualized revenue ended November at about $50 billion, roughly 20% below its internal fourth-quarter target and little changed from two months earlier. On Friday Arm fell about 10%, AMD 8% and Broadcom nearly 8%, while CoreWeave dropped about 12%, Nebius 11.5% and Oracle 9.5%. OpenAI has not confirmed the figures.</p>
+  <div class="why"><strong>Why it matters:</strong> OpenAI has signed for hundreds of billions of dollars in compute, so any sign its revenue is stalling raises the question of who pays for that data centre capacity.</div>
+  <div class="src"><a href="https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html" target="_blank" rel="noopener">Source →</a> (CNBC, Dec 4)</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">10</span><h2><a href="https://cryptobriefing.com/coreweave-gpu-loan-10-billion-orders-stock-falls/" target="_blank" rel="noopener">CoreWeave&#x27;s $4.3B GPU-backed loan tied to Meta draws more than $10B in orders, even as its stock falls</a></h2></div>
+  <div class="tags"><span class="tag t-finance">Finance</span></div>
+  <p>The loan, arranged by Morgan Stanley and MUFG, is backed by a Meta contract worth up to $14.2 billion through 2031 and will fund GPUs for a data centre in Dalton, Georgia serving Meta. Demand topped $10 billion despite CoreWeave shares falling about 10-12% on December 4 in the wider AI selloff.</p>
+  <div class="why"><strong>Why it matters:</strong> Lenders still want GPU debt when a hyperscaler contract stands behind it, even while equity investors doubt AI spending.</div>
+  <div class="src"><a href="https://cryptobriefing.com/coreweave-gpu-loan-10-billion-orders-stock-falls/" target="_blank" rel="noopener">Source →</a> (Crypto Briefing, Dec 4)</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">11</span><h2><a href="https://www.wtoc.com/2026/12/04/google-claims-they-plan-building-data-center-rincon-city-works-confirm/" target="_blank" rel="noopener">Google buys industrial land in Rincon, Georgia and is weighing a data centre campus in Effingham County</a></h2></div>
+  <div class="tags"><span class="tag t-build">Construction</span></div>
+  <p>Google confirmed it bought industrial property in Rincon and is evaluating a potential data centre campus, without giving the site size, price or plans. It would be the second campus in Effingham County after OpenAI&#x27;s Project Camelia, and county commissioners voted 4-1 to put off a proposed moratorium until January. Rincon recently changed its industrial zoning to allow enclosed data centres on sites of 200 acres or more.</p>
+  <div class="why"><strong>Why it matters:</strong> It comes days after Google&#x27;s $17B Augusta-area commitment, making Georgia one of Google&#x27;s main AI build-out states.</div>
+  <div class="src"><a href="https://www.wtoc.com/2026/12/04/google-claims-they-plan-building-data-center-rincon-city-works-confirm/" target="_blank" rel="noopener">Source →</a> (WTOC, Dec 4)</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">12</span><h2><a href="https://www.datacenterdynamics.com/en/news/fluidstack-files-for-two-data-center-buildings-in-cameron-county-texas/" target="_blank" rel="noopener">Fluidstack registers two $1.8B data centre buildings at its 1.5 GW Cameron County, Texas campus</a></h2></div>
+  <div class="tags"><span class="tag t-build">Construction</span></div>
+  <p>Texas filings for buildings HRL 101 and HRL 102 each list about 490,000 square feet and an estimated $1.8 billion cost, with work reportedly started in October and completion targeted for November 2027. Fluidstack says the $4 billion first phase can support up to 1.5 GW. The county&#x27;s permit so far covers only site preparation, and Fluidstack holds a community open house on December 8 amid a funding dispute with nearby Harlingen.</p>
+  <div class="why"><strong>Why it matters:</strong> It is one of the largest neocloud builds on the US-Mexico border, in a region that has rarely hosted hyperscale-size projects.</div>
+  <div class="src"><a href="https://www.datacenterdynamics.com/en/news/fluidstack-files-for-two-data-center-buildings-in-cameron-county-texas/" target="_blank" rel="noopener">Source →</a> (Data Center Dynamics, Dec 4)</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">13</span><h2><a href="https://thezebra.org/2026/12/04/fairfax-planning-commission-rejects-edsall-road-substation/" target="_blank" rel="noopener">Fairfax County planners reject Dominion&#x27;s substation for the Plaza 500 data centre near Alexandria</a></h2></div>
+  <div class="tags"><span class="tag t-policy">Policy</span><span class="tag t-energy">Energy</span></div>
+  <p>The Fairfax County Planning Commission voted unanimously against Dominion Energy&#x27;s Edsall Road substation, which would have powered the already-approved Plaza 500 data centre. Alexandria city leaders and residents spoke out against it, even though county staff had recommended approval. The developer has 10 days to appeal to the Board of Supervisors.</p>
+  <div class="why"><strong>Why it matters:</strong> Blocking the substation rather than the building is a growing way for Northern Virginia communities to stop data centres that already have zoning.</div>
+  <div class="src"><a href="https://thezebra.org/2026/12/04/fairfax-planning-commission-rejects-edsall-road-substation/" target="_blank" rel="noopener">Source →</a> (Alexandria Times, Dec 4)</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">14</span><h2><a href="https://www.komu.com/news/callaway/callaway-county-commission-approves-tax-incentives-for-proposed-data-center/article_b8c5de53-1d00-4fef-bcc5-38062faec114.html" target="_blank" rel="noopener">Callaway County, Missouri approves tax incentives for Crusoe&#x27;s planned AI data centre</a></h2></div>
+  <div class="tags"><span class="tag t-policy">Policy</span><span class="tag t-finance">Finance</span></div>
+  <p>Commissioners voted unanimously for incentives for Crusoe&#x27;s two-building campus on County Road 240 near Kingdom City. They tied the tax break to development and road-use agreements and said nothing will be signed until those are in place.</p>
+  <div class="why"><strong>Why it matters:</strong> Rural counties are still competing for AI campuses with tax breaks, even as other areas pass moratoriums.</div>
+  <div class="src"><a href="https://www.komu.com/news/callaway/callaway-county-commission-approves-tax-incentives-for-proposed-data-center/article_b8c5de53-1d00-4fef-bcc5-38062faec114.html" target="_blank" rel="noopener">Source →</a> (KOMU, Dec 1)</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">15</span><h2><a href="https://wsmv.com/2026/12/01/nashville-data-center-pause-ends-hearings-near-dc-blox-plan-next-zoo" target="_blank" rel="noopener">Nashville&#x27;s data centre permit pause ends, with new zoning rules now in force and DC Blox&#x27;s zoo-side plan heading to hearings</a></h2></div>
+  <div class="tags"><span class="tag t-policy">Policy</span></div>
+  <p>Nashville&#x27;s moratorium on new data centre permit applications has expired, so new applications must follow zoning rules passed in July that ban the largest data centres and add buffers around schools, hospitals and the zoo. DC Blox&#x27;s project next to the Nashville Zoo faces zoning and federal court hearings after the company sued the city over the pause.</p>
+  <div class="why"><strong>Why it matters:</strong> Nashville is an early example of what happens after a moratorium: permanent rules that limit size and location rather than an outright ban.</div>
+  <div class="src"><a href="https://wsmv.com/2026/12/01/nashville-data-center-pause-ends-hearings-near-dc-blox-plan-next-zoo" target="_blank" rel="noopener">Source →</a> (WSMV, Dec 1)</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">16</span><h2><a href="http://pv-magazine-usa.com/2026/12/04/voltage-energy-unveils-deployable-microgrid-with-64-kw-of-solar-224-kwh-of-storage/" target="_blank" rel="noopener">Voltage Energy launches a 24-hour deployable solar and battery microgrid aimed at sites like AI data centre builds</a></h2></div>
+  <div class="tags"><span class="tag t-tech">Tech</span><span class="tag t-build">Construction</span></div>
+  <p>The unit pairs up to 64 kW of solar with 224 kWh of LFP storage and diesel backup, and the company says a small crew can set it up in about 24 hours. It targets construction sites, including AI data centre builds, that need power before a grid connection. Pricing was not disclosed.</p>
+  <div class="why"><strong>Why it matters:</strong> Temporary power on construction sites is a small but real bottleneck as builders race to finish data centres faster.</div>
+  <div class="src"><a href="http://pv-magazine-usa.com/2026/12/04/voltage-energy-unveils-deployable-microgrid-with-64-kw-of-solar-224-kwh-of-storage/" target="_blank" rel="noopener">Source →</a> (pv magazine USA, Dec 4)</div>
+</div>
+<footer>
+  Compiled by Claude · Sources: Data Center Dynamics, Energy-Storage.News, Greater Phoenix Economic Council, CP24 / The Canadian Press, DeSmog, Mississippi Free Press, Schneider Electric / GlobeNewswire, CNBC, Crypto Briefing, WTOC, Alexandria Times, KOMU, WSMV, pv magazine USA · Story dates Dec 1 to Dec 4, 2026. This edition has 16 verified stories rather than padding to 20; stories already in this week&#x27;s earlier reports were left out unless there was a new development.<br>
+  Ranking weighted toward: new technology · energy and power deals · Canadian news · general importance. Two Canadian stories are included (Toronto&#x27;s proposed hyperscale pause and the Alberta data centre emissions analysis).
+</footer>
+</div>
+<script>
+(function(){
+  var bar=document.getElementById('catfilter');
+  if(!bar)return;
+  bar.addEventListener('click',function(e){
+    var b=e.target.closest('button');if(!b)return;
+    bar.querySelectorAll('button').forEach(function(x){x.classList.remove('active')});
+    b.classList.add('active');
+    var cat=b.getAttribute('data-cat');
+    document.querySelectorAll('.card').forEach(function(c){
+      if(cat==='all'){c.style.display='';return;}
+      var tags=Array.prototype.map.call(c.querySelectorAll('.tag'),function(t){return t.textContent.trim()});
+      c.style.display=tags.indexOf(cat)>=0?'':'none';
+    });
+  });
+})();
+</script>
+<script>
+(function(){
+  var w=document.getElementById('briefaudio');
+  if(!w)return;
+  var a=w.querySelector('audio'),btn=w.querySelector('.pbtn'),
+      track=w.querySelector('.ptrack'),fill=w.querySelector('.pfill'),
+      time=w.querySelector('.ptime'),rate=w.querySelector('.prate');
+  var rates=[1,1.25,1.5,2],ri=0;
+  function fmt(s){if(!isFinite(s))return'0:00';s=Math.floor(s);return Math.floor(s/60)+':'+('0'+s%60).slice(-2);}
+  function upd(){fill.style.width=(a.duration?100*a.currentTime/a.duration:0)+'%';
+    time.textContent=fmt(a.currentTime)+' / '+fmt(a.duration);}
+  a.addEventListener('error',function(){
+    w.innerHTML='<span style="font-size:12.5px;color:#8b949e">Audio unavailable</span>';});
+  btn.addEventListener('click',function(){a.paused?a.play():a.pause();});
+  a.addEventListener('play',function(){btn.textContent='\u275A\u275A';});
+  a.addEventListener('pause',function(){btn.textContent='\u25B6';});
+  a.addEventListener('ended',function(){btn.textContent='\u25B6';a.currentTime=0;});
+  a.addEventListener('timeupdate',upd);
+  a.addEventListener('loadedmetadata',upd);
+  track.addEventListener('click',function(e){
+    var r=track.getBoundingClientRect();
+    if(a.duration)a.currentTime=a.duration*(e.clientX-r.left)/r.width;});
+  rate.addEventListener('click',function(){ri=(ri+1)%rates.length;a.playbackRate=rates[ri];
+    rate.textContent=rates[ri]+'\u00D7';});
+})();
+</script>
+</body>
+</html>
