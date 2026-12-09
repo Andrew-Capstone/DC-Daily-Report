@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Data Centre Daily Report — December 9, 2026</title>
+<style>
+  :root{
+    --bg:#0d1117; --card:#161b22; --card-hover:#1c2330; --border:#2d333b;
+    --text:#e6edf3; --muted:#8b949e; --accent:#58a6ff; --gold:#d4a72c;
+    --energy:#3fb950; --canada:#f85149; --tech:#a371f7; --policy:#d29922; --build:#58a6ff; --finance:#39c5cf;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.55;padding:32px 20px 60px}
+  .wrap{max-width:860px;margin:0 auto}
+  header{margin-bottom:28px;border-bottom:1px solid var(--border);padding-bottom:20px}
+  .kicker{color:var(--accent);font-size:13px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;margin-bottom:6px}
+  h1{font-size:28px;font-weight:700;margin-bottom:4px}
+  .date{color:var(--muted);font-size:15px}
+  .summary{background:var(--card);border:1px solid var(--border);border-left:3px solid var(--accent);border-radius:8px;padding:16px 20px;margin-bottom:28px;font-size:15px;color:#c9d1d9}
+  .card{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:20px 22px;margin-bottom:14px;transition:background .15s}
+  .card:hover{background:var(--card-hover)}
+  .card-top{display:flex;align-items:baseline;gap:12px;margin-bottom:8px;flex-wrap:wrap}
+  .rank{font-size:22px;font-weight:800;color:var(--gold);min-width:34px}
+  .card h2{font-size:17px;font-weight:650;flex:1}
+  .card h2 a{color:var(--text);text-decoration:none}
+  .card h2 a:hover{color:var(--accent)}
+  .tags{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px;margin-left:46px}
+  .tag{font-size:11px;font-weight:600;padding:2px 9px;border-radius:20px;letter-spacing:.3px}
+  .t-energy{background:rgba(63,185,80,.15);color:var(--energy)}
+  .t-canada{background:rgba(248,81,73,.15);color:var(--canada)}
+  .t-tech{background:rgba(163,113,247,.15);color:var(--tech)}
+  .t-policy{background:rgba(210,153,34,.15);color:var(--policy)}
+  .t-build{background:rgba(88,166,255,.15);color:var(--build)}
+  .t-finance{background:rgba(57,197,207,.15);color:var(--finance)}
+  .card p{margin-left:46px;font-size:14.5px;color:#c9d1d9;margin-bottom:8px}
+  .why{margin-left:46px;font-size:13.5px;color:var(--muted)}
+  .why strong{color:var(--gold);font-weight:600}
+  .src{margin-left:46px;margin-top:10px;font-size:13px}
+  .src a{color:var(--accent);text-decoration:none}
+  .src a:hover{text-decoration:underline}
+  footer{margin-top:36px;color:var(--muted);font-size:12.5px;text-align:center;border-top:1px solid var(--border);padding-top:18px}
+</style>
+
+<style>
+#catfilter{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:24px}
+#catfilter .flabel{font-size:12px;color:#8b949e;margin-right:2px}
+.fbtn{font-size:12px;font-weight:600;padding:4px 12px;border-radius:20px;letter-spacing:.3px;border:1px solid transparent;cursor:pointer;font-family:inherit}
+.fbtn:hover{filter:brightness(1.25)}
+.fbtn.active{border-color:currentColor}
+.fbtn-all{background:rgba(88,166,255,.15);color:#58a6ff}
+</style>
+<style>
+#briefaudio{display:flex;align-items:center;gap:12px;margin-top:14px;padding:8px 12px;
+background:#0d1117;border:1px solid #2d333b;border-radius:8px}
+#briefaudio .pbtn{width:34px;height:34px;border-radius:50%;border:none;cursor:pointer;flex:none;
+background:rgba(88,166,255,.15);color:#58a6ff;font-size:13px;font-family:inherit}
+#briefaudio .pbtn:hover{filter:brightness(1.3)}
+#briefaudio .ptrack{flex:1;height:6px;border-radius:3px;background:#2d333b;cursor:pointer;position:relative}
+#briefaudio .pfill{height:100%;width:0%;border-radius:3px;background:#58a6ff}
+#briefaudio .ptime{font-size:12px;color:#8b949e;min-width:72px;text-align:right;font-variant-numeric:tabular-nums}
+#briefaudio .prate{border:1px solid #2d333b;background:none;color:#8b949e;font-size:11.5px;font-weight:600;
+padding:3px 8px;border-radius:12px;cursor:pointer;font-family:inherit;flex:none}
+#briefaudio .prate:hover{color:#58a6ff;border-color:#58a6ff}
+</style>
+</head>
+
+<body>
+<nav style="max-width:860px;margin:0 auto 24px;display:flex;gap:18px;font-size:14px;
+  border-bottom:1px solid #2d333b;padding-bottom:12px;flex-wrap:wrap">
+  <a href="../index.html" style="color:#8b949e;text-decoration:none">Today</a>
+  <a href="../archive.html" style="color:#58a6ff;text-decoration:none;font-weight:600">Daily Archive</a>
+  <a href="../weekly/index.html" style="color:#8b949e;text-decoration:none">Weekly</a>
+  <a href="../monthly/index.html" style="color:#8b949e;text-decoration:none">Monthly</a>
+</nav>
+<div class="wrap">
+<header>
+  <div class="kicker">Data Centre Daily Report</div>
+  <h1>Top 15 Stories</h1>
+  <div class="date">Wednesday, December 9, 2026 · North America focus · 15 verified stories</div>
+</header>
+<div class="summary">
+  <strong>Morning brief:</strong> Cooling and power lead today. Samsung agreed to buy Modexus, the Wisconsin cooling maker formerly called Modine, for $14.5 billion in cash, its largest deal ever. In Texas, Washington asked South Korea for another $7.6 billion for Project Star, a 6.5 GW gas plant built to power AI data centres. Clean Holding outlined a $12.5 billion East Texas campus with its own power plant, and Wyoming planners backed a 1.25 GW campus near Casper that would run entirely on gas generators. In Canada, Toronto council takes up a one-year pause on hyperscale data centres as Toronto Hydro forecasts data centre demand nearly doubling. Ottawa declined a federal review of the 390 MW Spruce Lake campus in Saint John, the IESO says data centres could reach 13% of Ontario’s power demand by 2050, and Calgary’s Rayleus launched a sovereign GPU cloud. On new technology, Mercury Computing raised $4.5 million to trade grid capacity for data centre flexibility, and GeoKiln signed a deal to power a campus with hydrogen made underground. Also inside: Edged’s $1.7 billion in new debt, Sen. Tom Cotton’s push on Chinese-controlled US data centres, a delayed vote in Georgia, Microsoft’s Aurora campus, and new nuclear insurance from Marsh.
+<div id="briefaudio"><button class="pbtn" aria-label="Play">▶</button><div class="ptrack"><div class="pfill"></div></div><span class="ptime">0:00 / 0:00</span><button class="prate" aria-label="Playback speed">1×</button><audio preload="metadata" src="../audio/2026-12-09.mp3"></audio></div></div>
+<div id="catfilter"><span class="flabel">Filter:</span><button class="fbtn fbtn-all active" data-cat="all">All</button><button class="fbtn tag t-tech" data-cat="Tech">Tech</button><button class="fbtn tag t-finance" data-cat="Finance">Finance</button><button class="fbtn tag t-energy" data-cat="Energy">Energy</button><button class="fbtn tag t-canada" data-cat="Canada">Canada</button><button class="fbtn tag t-policy" data-cat="Policy">Policy</button><button class="fbtn tag t-build" data-cat="Construction">Construction</button></div>
+<div class="card">
+  <div class="card-top"><span class="rank">1</span><h2><a href="https://www.investing.com/news/stock-market-news/samsung-to-acquire-modexus-solutions-in-145-billion-cash-deal-for-ai-cooling-5075025" target="_blank" rel="noopener">Samsung agrees to buy US data centre cooling maker Modexus for $14.5B in cash, its largest deal ever</a></h2></div>
+  <div class="tags"><span class="tag t-tech">Tech</span><span class="tag t-finance">Finance</span></div>
+  <p>Samsung will pay $267.35 a share for Modexus, the Racine, Wisconsin company formerly called Modine, which supplies heavy-duty cooling systems to hyperscalers. Samsung will pay from cash on hand, and Modexus will run as a standalone subsidiary under CEO Neil Brinker. The deal needs a two-thirds shareholder vote, US antitrust clearance and CFIUS review, and is targeted to close in mid-2027. Modexus shares rose 22% after hours.</p>
+  <div class="why"><strong>Why it matters:</strong> Cooling is now a bottleneck for AI racks, and one of the main North American suppliers of hyperscale cooling is moving under a Korean chip and electronics giant.</div>
+  <div class="src"><a href="https://www.investing.com/news/stock-market-news/samsung-to-acquire-modexus-solutions-in-145-billion-cash-deal-for-ai-cooling-5075025" target="_blank" rel="noopener">Source →</a> (Investing.com, Dec 8)</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">2</span><h2><a href="https://thenextweb.com/news/us-korea-7-6bn-texas-ai-power-plant" target="_blank" rel="noopener">Washington asks South Korea for $7.6B more for Project Star, a 6.5 GW gas plant built to power AI data centres in Texas</a></h2></div>
+  <div class="tags"><span class="tag t-energy">Energy</span><span class="tag t-finance">Finance</span></div>
+  <p>South Korea’s finance ministry said the US sent a capital call for a second $7.6B tranche, due December 22, for the $22.3B combined-cycle gas plant in Encinal, Texas. Seoul paid a first $2.4B on October 1 under its $350B US investment package, so the total would reach about $10B. Related Companies and NextEra Energy are developing the campus, which plans eight data centre buildings.</p>
+  <div class="why"><strong>Why it matters:</strong> This is one of the largest single power plants planned for data centres in North America, and the funding call is a test of whether foreign money will keep paying for it.</div>
+  <div class="src"><a href="https://thenextweb.com/news/us-korea-7-6bn-texas-ai-power-plant" target="_blank" rel="noopener">Source →</a> (The Next Web / Reuters, Dec 8)</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">3</span><h2><a href="https://wisevoter.com/world/ca/on/toronto/2026/12/09/toronto-council-data-centre-development-ban" target="_blank" rel="noopener">Canada: Toronto council takes up a one-year pause on hyperscale data centres as Toronto Hydro forecasts data centre demand nearly doubling</a></h2></div>
+  <div class="tags"><span class="tag t-canada">Canada</span><span class="tag t-policy">Policy</span><span class="tag t-energy">Energy</span></div>
+  <p>Councillor Alejandra Bravo’s motion would pause new hyperscale data centres for a year, citing competition for power and the risk that residents and businesses pay the bill. Toronto Hydro forecasts 198 MW of data centre demand over five years, compared with 102 MW connected in the previous five, and its connection budget ran about 75% over. Energy Minister Stephen Lecce has called supporters “ideologues,” and STACK Infrastructure defended its Scarborough expansion.</p>
+  <div class="why"><strong>Why it matters:</strong> If it passes, Canada’s largest city would join Mississauga, Oakville and Centre Wellington and become the biggest test yet of the province’s push for data centres.</div>
+  <div class="src"><a href="https://wisevoter.com/world/ca/on/toronto/2026/12/09/toronto-council-data-centre-development-ban" target="_blank" rel="noopener">Source →</a> (Wisevoter, Dec 9)</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">4</span><h2><a href="https://datacentre.ca/2026/12/08/ottawa-declines-federal-impact-assessment-for-saint-johns-proposed-390-mw-ai-data-centre/" target="_blank" rel="noopener">Canada: Ottawa declines a federal impact assessment for the 390 MW Spruce Lake AI data centre in Saint John, which pairs a gas plant with grid power</a></h2></div>
+  <div class="tags"><span class="tag t-canada">Canada</span><span class="tag t-energy">Energy</span><span class="tag t-policy">Policy</span></div>
+  <p>The Impact Assessment Agency of Canada decided on December 7 that existing laws, Indigenous consultation and public engagement can handle the project’s risks. Beacon New Brunswick and VoltaGrid plan a 190 MW natural gas plant on site, with about 200 MW more from NB Power over two new transmission lines. Save Lorneville and the Wolastoq Grand Council had asked for a federal review, and New Brunswick’s own environmental review continues.</p>
+  <div class="why"><strong>Why it matters:</strong> Spruce Lake is one of Atlantic Canada’s largest AI data centre proposals, and this decision clears a major federal hurdle for gas-backed campuses.</div>
+  <div class="src"><a href="https://datacentre.ca/2026/12/08/ottawa-declines-federal-impact-assessment-for-saint-johns-proposed-390-mw-ai-data-centre/" target="_blank" rel="noopener">Source →</a> (DataCentre.ca, Dec 8)</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">5</span><h2><a href="https://kfdm.com/news/local/newton-county-eyeing-125-billion-energy-and-data-center-campus" target="_blank" rel="noopener">Clean Holding Company’s $12.5B “Project Citadel” would put two data centres and an on-site power plant on a former mill site in East Texas</a></h2></div>
+  <div class="tags"><span class="tag t-energy">Energy</span><span class="tag t-build">Construction</span></div>
+  <p>Preliminary plans for the 1,650-acre former Louisiana-Pacific plywood mill near Bon Wier, in Newton County, include two data centres, an on-site power plant of more than 1.8 GW, and a solar panel factory. Clean Holding’s wider plans mention more than 3.3 GW. No tenant has been named, county officials expect detailed plans in January, and the county judge estimates about 2,000 construction jobs.</p>
+  <div class="why"><strong>Why it matters:</strong> It is another multi-gigawatt campus with its own power plant, as developers bring their own power instead of waiting on the grid.</div>
+  <div class="src"><a href="https://kfdm.com/news/local/newton-county-eyeing-125-billion-energy-and-data-center-campus" target="_blank" rel="noopener">Source →</a> (KFDM, Dec 7)</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">6</span><h2><a href="https://oilcity.news/community/county-community/county/2026/12/08/breaking-natrona-county-planning-commission-supports-rezoning-application-for-large-data-center-near-casper/" target="_blank" rel="noopener">Wyoming planners back a 1.25 GW data centre campus near Casper that would run entirely on on-site gas generators</a></h2></div>
+  <div class="tags"><span class="tag t-energy">Energy</span><span class="tag t-build">Construction</span><span class="tag t-policy">Policy</span></div>
+  <p>Natrona County’s planning and zoning commission voted 3–1 on December 8 to recommend the Western Power Development campus on 1,275 acres of Falls Ranch land east of Casper. Phase one targets 300 MW from 600 to 700 Mesa Power Solutions natural gas generators, with up to 2,000 generators at full build-out. County commissioners hold a public hearing on January 5, and state siting review could take a year or more.</p>
+  <div class="why"><strong>Why it matters:</strong> A gigawatt-scale campus fully off the grid shows how far developers will go to secure power, and how rural Western counties are becoming AI sites.</div>
+  <div class="src"><a href="https://oilcity.news/community/county-community/county/2026/12/08/breaking-natrona-county-planning-commission-supports-rezoning-application-for-large-data-center-near-casper/" target="_blank" rel="noopener">Source →</a> (Oil City News, Dec 8)</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">7</span><h2><a href="https://www.latitudemedia.com/news/mercury-computing-is-bringing-data-center-flexibility-straight-to-utilities/" target="_blank" rel="noopener">Mercury Computing raises $4.5M, with NRG investing, to run utility programs that trade extra grid capacity for data centre flexibility</a></h2></div>
+  <div class="tags"><span class="tag t-energy">Energy</span><span class="tag t-tech">Tech</span><span class="tag t-finance">Finance</span></div>
+  <p>Banyan Ventures led the seed round, with NRG Energy taking a strategic stake. Mercury runs programs end to end for utilities in the Carolinas and Northern Virginia, with one coming in Phoenix: data centres get capacity beyond their firm service in exchange for cutting load during grid events. At an AI data centre in Charlotte it cut load by an average of 88% across several grid events, results the utility confirmed.</p>
+  <div class="why"><strong>Why it matters:</strong> Flexible load could get data centres connected years sooner, and Mercury’s utility partners cover about a quarter of the US data centre pipeline.</div>
+  <div class="src"><a href="https://www.latitudemedia.com/news/mercury-computing-is-bringing-data-center-flexibility-straight-to-utilities/" target="_blank" rel="noopener">Source →</a> (Latitude Media, Dec 8)</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">8</span><h2><a href="https://globenewswire.com/news-release/2026/12/08/3417071/0/en/geokiln-and-volt-mdc-sign-loi-for-potential-100-mw-data-center-power-purchase.html" target="_blank" rel="noopener">GeoKiln and VOLT MDC sign a letter of intent for up to 100 MW of power from underground-made hydrogen for a Mid-Atlantic data campus</a></h2></div>
+  <div class="tags"><span class="tag t-energy">Energy</span><span class="tag t-tech">Tech</span></div>
+  <p>GeoKiln, based in Houston, heats iron-rich, water-bearing rock underground to release hydrogen, which would feed on-site fuel cells. VOLT MDC, a modular data centre developer, would buy up to 100 MW. The companies are still looking for a site with the right geology, and any purchase needs a final agreement, permits and financing.</p>
+  <div class="why"><strong>Why it matters:</strong> Hydrogen made underground is a new and unproven way to get carbon-free firm power, and this is one of the first proposals to tie it to a data centre.</div>
+  <div class="src"><a href="https://globenewswire.com/news-release/2026/12/08/3417071/0/en/geokiln-and-volt-mdc-sign-loi-for-potential-100-mw-data-center-power-purchase.html" target="_blank" rel="noopener">Source →</a> (GlobeNewswire, Dec 8)</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">9</span><h2><a href="https://datacentre.ca/2026/12/05/data-centres-ontario-electricity-demand-by-2050/" target="_blank" rel="noopener">Canada: IESO forecasts data centres could make up 13% of Ontario’s electricity demand by 2050</a></h2></div>
+  <div class="tags"><span class="tag t-canada">Canada</span><span class="tag t-energy">Energy</span></div>
+  <p>In its updated forecast, Ontario’s grid operator expects peak demand from large data centres to rise from 179 MW in 2027 to about 3,770 MW in 2050 in its reference case, with a range of 2.2 to 5.3 GW. Their annual use would grow from 1.4 TWh to 29.7 TWh. Total provincial demand is expected to grow nearly 65% between 2025 and 2050.</p>
+  <div class="why"><strong>Why it matters:</strong> These numbers sit behind Ontario’s new data centre rate class and the municipal fights over pauses, including Toronto’s vote this week.</div>
+  <div class="src"><a href="https://datacentre.ca/2026/12/05/data-centres-ontario-electricity-demand-by-2050/" target="_blank" rel="noopener">Source →</a> (DataCentre.ca, Dec 5)</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">10</span><h2><a href="https://datacentre.ca/2026/12/08/alberta-startup-ai-compute-platform-training-data-canada/" target="_blank" rel="noopener">Canada: Calgary startup Rayleus launches a sovereign AI compute platform on NVIDIA Blackwell Ultra B300 GPUs</a></h2></div>
+  <div class="tags"><span class="tag t-canada">Canada</span><span class="tag t-tech">Tech</span></div>
+  <p>Rayleus owns and runs its infrastructure in Canada, so sensitive data such as health records and genomic data stays in the country. Developers and researchers can train and fine-tune models, build agents and run production inference. Kapoor Wealth Partners is backing the company, and the Canadian multi-agent project Xevyo is one of its first workloads.</p>
+  <div class="why"><strong>Why it matters:</strong> Smaller domestic GPU clouds like this one are part of how Canada is trying to build sovereign compute that does not depend on US hyperscalers.</div>
+  <div class="src"><a href="https://datacentre.ca/2026/12/08/alberta-startup-ai-compute-platform-training-data-canada/" target="_blank" rel="noopener">Source →</a> (DataCentre.ca, Dec 8)</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">11</span><h2><a href="https://dealroom.co/news/179930-edged-us-lands-1-7b-in-debt-for-ai-data-centers/" target="_blank" rel="noopener">Edged US lines up $1.7B of new debt for its AI data centre campuses, bringing its 2026 financing to $3.6B</a></h2></div>
+  <div class="tags"><span class="tag t-finance">Finance</span><span class="tag t-tech">Tech</span></div>
+  <p>The package includes a $395M revolving credit facility and a $950M letter of credit facility led by MUFG, plus a $330M project finance upsize led by Deutsche Bank and TD Securities. Edged has sites in Atlanta, Chicago, Council Bluffs, Dallas and Phoenix and uses waterless ThermalWorks liquid-to-chip cooling with a design PUE of 1.15. Its CoreWeave-leased Chicago project has slipped to 2028 because of power delays, and its credit ratings were cut last week.</p>
+  <div class="why"><strong>Why it matters:</strong> Lenders are still funding mid-size AI campuses, but power delays and ratings cuts show the risks they are pricing in.</div>
+  <div class="src"><a href="https://dealroom.co/news/179930-edged-us-lands-1-7b-in-debt-for-ai-data-centers/" target="_blank" rel="noopener">Source →</a> (Dealroom, Dec 8)</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">12</span><h2><a href="https://www.cbsnews.com/news/tom-cotton-us-data-centers-scott-bessent-china/" target="_blank" rel="noopener">Sen. Tom Cotton asks Treasury to close a gap that lets Chinese-controlled data centres operate inside the US</a></h2></div>
+  <div class="tags"><span class="tag t-policy">Policy</span><span class="tag t-tech">Tech</span></div>
+  <p>In a letter to Treasury Secretary Scott Bessent, the Senate Intelligence Committee chairman said last month’s Commerce rule on remote access to advanced AI chips does not appear to cover Chinese-controlled data centres in the US. He named Alibaba and Tencent, which run cloud infrastructure in Virginia and Silicon Valley and are on the Pentagon’s list of Chinese military companies. Nvidia CEO Jensen Huang is due to testify at a classified House hearing on Thursday.</p>
+  <div class="why"><strong>Why it matters:</strong> New limits could force Chinese cloud providers out of US data centres and add compliance checks for colocation operators.</div>
+  <div class="src"><a href="https://www.cbsnews.com/news/tom-cotton-us-data-centers-scott-bessent-china/" target="_blank" rel="noopener">Source →</a> (CBS News, Dec 8)</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">13</span><h2><a href="https://www.yahoo.com/news/articles/candler-county-tables-data-center-025613540.html" target="_blank" rel="noopener">Georgia’s Candler County delays a vote on a proposed five-building, 500 MW data centre campus in Metter after residents push back</a></h2></div>
+  <div class="tags"><span class="tag t-policy">Policy</span><span class="tag t-build">Construction</span></div>
+  <p>Commissioners voted unanimously on December 8 to table rezoning of a 470-acre site on Airport Road from agricultural to planned unit development until January 4. The plan calls for five 100 MW buildings in two phases, with 40 generators per building, and the developer’s representative put the total at more than $48B over 15 years, including equipment. A resident called the application “deficient and contradicts itself.”</p>
+  <div class="why"><strong>Why it matters:</strong> Rural Georgia is a hot spot for new campuses, and more counties there are slowing approvals as residents organize.</div>
+  <div class="src"><a href="https://www.yahoo.com/news/articles/candler-county-tables-data-center-025613540.html" target="_blank" rel="noopener">Source →</a> (WSAV via Yahoo News, Dec 9)</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">14</span><h2><a href="https://sentinelcolorado.com/metro/microsoft-moves-forward-with-data-center-amid-new-aurora-moratorium-and-regulations/" target="_blank" rel="noopener">Microsoft’s 1.5 million sq ft, four-building data centre campus moves into review in Aurora, Colorado, despite a new city moratorium</a></h2></div>
+  <div class="tags"><span class="tag t-build">Construction</span><span class="tag t-policy">Policy</span></div>
+  <p>Aurora accepted Microsoft’s application on November 23, the same day council approved a partial moratorium that exempts applications already accepted. The 260-acre site at E-470 and 56th Avenue would hold four 385,000 sq ft data centres and a private substation, starting with one building. The project must follow Aurora’s new bans on evaporative cooling and data centre tax incentives, and Vantage has dropped its nearby Trident project.</p>
+  <div class="why"><strong>Why it matters:</strong> Even where cities pause data centres, projects already filed can go ahead, but under tighter water and incentive rules.</div>
+  <div class="src"><a href="https://sentinelcolorado.com/metro/microsoft-moves-forward-with-data-center-amid-new-aurora-moratorium-and-regulations/" target="_blank" rel="noopener">Source →</a> (Sentinel Colorado, Dec 1)</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">15</span><h2><a href="https://insurancejournal.com/news/international/2026/12/08/894936.htm" target="_blank" rel="noopener">Marsh launches a $300M property insurance facility for nuclear operators as data centre demand fuels new nuclear projects</a></h2></div>
+  <div class="tags"><span class="tag t-energy">Energy</span><span class="tag t-finance">Finance</span></div>
+  <p>Arch Insurance International and QBE lead the facility, which covers property damage in radioactive “hot zones,” business interruption, political violence and terrorism. Marsh has already placed its first policy. Marsh’s Amy Barnes named data centres and AI among the forces pushing power demand and nuclear growth.</p>
+  <div class="why"><strong>Why it matters:</strong> New private insurance capacity removes one barrier to financing the restarts, uprates and new reactors that hyperscalers are signing power deals for.</div>
+  <div class="src"><a href="https://insurancejournal.com/news/international/2026/12/08/894936.htm" target="_blank" rel="noopener">Source →</a> (Insurance Journal, Dec 8)</div>
+</div>
+<footer>
+  Compiled by Claude · Sources: Investing.com, The Next Web, Reuters, Wisevoter, DataCentre.ca, KFDM, Oil City News, Latitude Media, GlobeNewswire, Dealroom, CBS News, WSAV, Yahoo News, Sentinel Colorado, Insurance Journal · Story dates Dec 1 to Dec 9, 2026; most are from Dec 7–9. This edition has 15 verified stories rather than padding to 20; stories already in this week&#x27;s earlier reports were left out unless there was a new development (for example, Samsung’s Modexus talks became a signed deal).<br>
+  Ranking weighted toward: new technology · energy and power deals · Canadian news · general importance. Four Canadian stories are included (Toronto&#x27;s data centre pause vote, the Spruce Lake federal decision, the IESO demand forecast, and Rayleus&#x27;s sovereign GPU cloud).
+</footer>
+</div>
+<script>
+(function(){
+  var bar=document.getElementById('catfilter');
+  if(!bar)return;
+  bar.addEventListener('click',function(e){
+    var b=e.target.closest('button');if(!b)return;
+    bar.querySelectorAll('button').forEach(function(x){x.classList.remove('active')});
+    b.classList.add('active');
+    var cat=b.getAttribute('data-cat');
+    document.querySelectorAll('.card').forEach(function(c){
+      if(cat==='all'){c.style.display='';return;}
+      var tags=Array.prototype.map.call(c.querySelectorAll('.tag'),function(t){return t.textContent.trim()});
+      c.style.display=tags.indexOf(cat)>=0?'':'none';
+    });
+  });
+})();
+</script>
+<script>
+(function(){
+  var w=document.getElementById('briefaudio');
+  if(!w)return;
+  var a=w.querySelector('audio'),btn=w.querySelector('.pbtn'),
+      track=w.querySelector('.ptrack'),fill=w.querySelector('.pfill'),
+      time=w.querySelector('.ptime'),rate=w.querySelector('.prate');
+  var rates=[1,1.25,1.5,2],ri=0;
+  function fmt(s){if(!isFinite(s))return'0:00';s=Math.floor(s);return Math.floor(s/60)+':'+('0'+s%60).slice(-2);}
+  function upd(){fill.style.width=(a.duration?100*a.currentTime/a.duration:0)+'%';
+    time.textContent=fmt(a.currentTime)+' / '+fmt(a.duration);}
+  a.addEventListener('error',function(){
+    w.innerHTML='<span style="font-size:12.5px;color:#8b949e">Audio unavailable</span>';});
+  btn.addEventListener('click',function(){a.paused?a.play():a.pause();});
+  a.addEventListener('play',function(){btn.textContent='\u275A\u275A';});
+  a.addEventListener('pause',function(){btn.textContent='\u25B6';});
+  a.addEventListener('ended',function(){btn.textContent='\u25B6';a.currentTime=0;});
+  a.addEventListener('timeupdate',upd);
+  a.addEventListener('loadedmetadata',upd);
+  track.addEventListener('click',function(e){
+    var r=track.getBoundingClientRect();
+    if(a.duration)a.currentTime=a.duration*(e.clientX-r.left)/r.width;});
+  rate.addEventListener('click',function(){ri=(ri+1)%rates.length;a.playbackRate=rates[ri];
+    rate.textContent=rates[ri]+'\u00D7';});
+})();
+</script>
+</body>
+</html>
