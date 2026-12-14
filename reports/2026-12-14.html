@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Data Centre Daily Report — December 14, 2026</title>
+<style>
+  :root{
+    --bg:#0d1117; --card:#161b22; --card-hover:#1c2330; --border:#2d333b;
+    --text:#e6edf3; --muted:#8b949e; --accent:#58a6ff; --gold:#d4a72c;
+    --energy:#3fb950; --canada:#f85149; --tech:#a371f7; --policy:#d29922; --build:#58a6ff; --finance:#39c5cf;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.55;padding:32px 20px 60px}
+  .wrap{max-width:860px;margin:0 auto}
+  header{margin-bottom:28px;border-bottom:1px solid var(--border);padding-bottom:20px}
+  .kicker{color:var(--accent);font-size:13px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;margin-bottom:6px}
+  h1{font-size:28px;font-weight:700;margin-bottom:4px}
+  .date{color:var(--muted);font-size:15px}
+  .summary{background:var(--card);border:1px solid var(--border);border-left:3px solid var(--accent);border-radius:8px;padding:16px 20px;margin-bottom:28px;font-size:15px;color:#c9d1d9}
+  .card{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:20px 22px;margin-bottom:14px;transition:background .15s}
+  .card:hover{background:var(--card-hover)}
+  .card-top{display:flex;align-items:baseline;gap:12px;margin-bottom:8px;flex-wrap:wrap}
+  .rank{font-size:22px;font-weight:800;color:var(--gold);min-width:34px}
+  .card h2{font-size:17px;font-weight:650;flex:1}
+  .card h2 a{color:var(--text);text-decoration:none}
+  .card h2 a:hover{color:var(--accent)}
+  .tags{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px;margin-left:46px}
+  .tag{font-size:11px;font-weight:600;padding:2px 9px;border-radius:20px;letter-spacing:.3px}
+  .t-energy{background:rgba(63,185,80,.15);color:var(--energy)}
+  .t-canada{background:rgba(248,81,73,.15);color:var(--canada)}
+  .t-tech{background:rgba(163,113,247,.15);color:var(--tech)}
+  .t-policy{background:rgba(210,153,34,.15);color:var(--policy)}
+  .t-build{background:rgba(88,166,255,.15);color:var(--build)}
+  .t-finance{background:rgba(57,197,207,.15);color:var(--finance)}
+  .card p{margin-left:46px;font-size:14.5px;color:#c9d1d9;margin-bottom:8px}
+  .why{margin-left:46px;font-size:13.5px;color:var(--muted)}
+  .why strong{color:var(--gold);font-weight:600}
+  .src{margin-left:46px;margin-top:10px;font-size:13px}
+  .src a{color:var(--accent);text-decoration:none}
+  .src a:hover{text-decoration:underline}
+  footer{margin-top:36px;color:var(--muted);font-size:12.5px;text-align:center;border-top:1px solid var(--border);padding-top:18px}
+</style>
+
+<style>
+#catfilter{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:24px}
+#catfilter .flabel{font-size:12px;color:#8b949e;margin-right:2px}
+.fbtn{font-size:12px;font-weight:600;padding:4px 12px;border-radius:20px;letter-spacing:.3px;border:1px solid transparent;cursor:pointer;font-family:inherit}
+.fbtn:hover{filter:brightness(1.25)}
+.fbtn.active{border-color:currentColor}
+.fbtn-all{background:rgba(88,166,255,.15);color:#58a6ff}
+</style>
+<style>
+#briefaudio{display:flex;align-items:center;gap:12px;margin-top:14px;padding:8px 12px;
+background:#0d1117;border:1px solid #2d333b;border-radius:8px}
+#briefaudio .pbtn{width:34px;height:34px;border-radius:50%;border:none;cursor:pointer;flex:none;
+background:rgba(88,166,255,.15);color:#58a6ff;font-size:13px;font-family:inherit}
+#briefaudio .pbtn:hover{filter:brightness(1.3)}
+#briefaudio .ptrack{flex:1;height:6px;border-radius:3px;background:#2d333b;cursor:pointer;position:relative}
+#briefaudio .pfill{height:100%;width:0%;border-radius:3px;background:#58a6ff}
+#briefaudio .ptime{font-size:12px;color:#8b949e;min-width:72px;text-align:right;font-variant-numeric:tabular-nums}
+#briefaudio .prate{border:1px solid #2d333b;background:none;color:#8b949e;font-size:11.5px;font-weight:600;
+padding:3px 8px;border-radius:12px;cursor:pointer;font-family:inherit;flex:none}
+#briefaudio .prate:hover{color:#58a6ff;border-color:#58a6ff}
+</style>
+</head>
+
+<body>
+<nav style="max-width:860px;margin:0 auto 24px;display:flex;gap:18px;font-size:14px;
+  border-bottom:1px solid #2d333b;padding-bottom:12px;flex-wrap:wrap">
+  <a href="../index.html" style="color:#8b949e;text-decoration:none">Today</a>
+  <a href="../archive.html" style="color:#58a6ff;text-decoration:none;font-weight:600">Daily Archive</a>
+  <a href="../weekly/index.html" style="color:#8b949e;text-decoration:none">Weekly</a>
+  <a href="../monthly/index.html" style="color:#8b949e;text-decoration:none">Monthly</a>
+</nav>
+<div class="wrap">
+<header>
+  <div class="kicker">Data Centre Daily Report</div>
+  <h1>Top 11 Stories</h1>
+  <div class="date">Monday, December 14, 2026 · North America focus · 11 verified stories</div>
+</header>
+<div class="summary">
+  <strong>Morning brief:</strong> A thin weekend news cycle, so today’s report has 11 stories instead of 20, and power leads again. Ohio regulators heard public testimony on a 1.77 GW gas plant for SB Energy’s 10 GW PORTS-Pike AI campus. A Forbes analysis counts more than 100 private gas plants announced at US data centres, totalling over 115 GW, though only about 5 GW is running. In Wyoming, Bedrock proposed two gas-powered campuses totalling 2 GW in Campbell County. In technology, Jacobs reference designs suggest VEIR’s superconducting busways could cut feeder copper by up to 57% in AI halls. In Canada, statements of interest for the C$1 billion AI Compute Access Fund’s health call are due Wednesday, with up to 80% of compute costs covered when companies use Canadian-owned providers. Alberta’s grid queue now holds about 27.8 GW of data-related requests. On the money side, Soluna and Applied Digital signed a $1.05 billion lease for a wind-powered Texas site, and Rowan is planning about $1.25 billion of asset-backed securities for a Maryland campus. Local politics remains busy: Shelby County takes its second moratorium vote today, Mandan, North Dakota votes tomorrow on a ban on data centres over 25 MW, and developers are moving into Southwest Virginia.
+<div id="briefaudio"><button class="pbtn" aria-label="Play">▶</button><div class="ptrack"><div class="pfill"></div></div><span class="ptime">0:00 / 0:00</span><button class="prate" aria-label="Playback speed">1×</button><audio preload="metadata" src="../audio/2026-12-14.mp3"></audio></div></div>
+<div id="catfilter"><span class="flabel">Filter:</span><button class="fbtn fbtn-all active" data-cat="all">All</button><button class="fbtn tag t-energy" data-cat="Energy">Energy</button><button class="fbtn tag t-policy" data-cat="Policy">Policy</button><button class="fbtn tag t-tech" data-cat="Tech">Tech</button><button class="fbtn tag t-canada" data-cat="Canada">Canada</button><button class="fbtn tag t-finance" data-cat="Finance">Finance</button><button class="fbtn tag t-build" data-cat="Construction">Construction</button></div>
+<div class="card">
+  <div class="card-top"><span class="rank">1</span><h2><a href="https://www.fox19.com/2026/12/11/natural-gas-plants-massive-ohio-data-center-project-draw-support-criticism/" target="_blank" rel="noopener">Ohio regulators hear from the public on a 1.77 GW gas plant for SB Energy’s 10 GW PORTS-Pike AI campus</a></h2></div>
+  <div class="tags"><span class="tag t-energy">Energy</span><span class="tag t-policy">Policy</span></div>
+  <p>The Ohio Power Siting Board held its public hearing on December 10 on PORTS-Pike Energy Center I, a gas plant of up to 1.77 GW that would supply SB Energy’s 17-building data centre campus south of Piketon from behind the meter. Supporters pointed to about 26,000 construction jobs and 2,500 permanent jobs. Neighbours raised turbine noise, emissions and power bills. SB Energy says it will pay all grid upgrade and transmission costs and that the campus adds “minimal additional demand” to Ohio’s grid. The board will take expert testimony in January before it rules.</p>
+  <div class="why"><strong>Why it matters:</strong> This is the first state siting decision for the power behind one of the largest planned AI campuses in the US, and it is being watched as a test of on-site gas at gigawatt scale.</div>
+  <div class="src"><a href="https://www.fox19.com/2026/12/11/natural-gas-plants-massive-ohio-data-center-project-draw-support-criticism/" target="_blank" rel="noopener">Source →</a> (FOX19, Dec 11)</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">2</span><h2><a href="https://finance.yahoo.com/energy/articles/ai-building-own-power-plants-140000259.html" target="_blank" rel="noopener">Developers have now announced more than 100 private gas plants at US data centres, totalling over 115 GW</a></h2></div>
+  <div class="tags"><span class="tag t-energy">Energy</span><span class="tag t-policy">Policy</span></div>
+  <p>A Forbes analysis says most of these plants have been announced since early 2025, and together they add up to more than twice California’s peak demand. Only about 4.9 GW is running and 15.8 GW is under construction, so most remain on paper. Examples include Microsoft’s 2.7 GW deal with Chevron and Google’s 930 MW of off-grid turbines in Armstrong County, Pennsylvania. BloombergNEF estimates the planned plants would add about 168 million tons of greenhouse gases a year by 2035, compared with taking the same power from the grid.</p>
+  <div class="why"><strong>Why it matters:</strong> Private generation protects households from utility rate risk, but it shifts the risk to gas prices, local air quality and reliability unless regulators require these plants to support the grid.</div>
+  <div class="src"><a href="https://finance.yahoo.com/energy/articles/ai-building-own-power-plants-140000259.html" target="_blank" rel="noopener">Source →</a> (Forbes via Yahoo Finance, Dec 13)</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">3</span><h2><a href="https://www.datacenterfrontier.com/energy/article/55420023/veir-and-the-superconducting-future-of-ai-data-center-power" target="_blank" rel="noopener">VEIR’s superconducting busways could cut feeder copper by up to 57% in AI data halls, according to Jacobs reference designs</a></h2></div>
+  <div class="tags"><span class="tag t-tech">Tech</span><span class="tag t-energy">Energy</span></div>
+  <p>Massachusetts-based VEIR uses liquid-nitrogen-cooled high-temperature superconductors in two products: SL-AC at 480 VAC and SL-DC at 800 VDC. A single DC assembly can carry up to 10.4 MW. Jacobs engineered four reference designs for 72 MW AC and 60 MW DC halls. VEIR projects up to 57% less copper and 66% less feeder installation labour, mostly because transformers can sit 100 to 170 metres from the building. Data Center Frontier notes that no commercial deployments have been announced and that refrigeration costs and reliability are not yet proven at scale.</p>
+  <div class="why"><strong>Why it matters:</strong> With 800 VDC racks arriving in 2027, superconducting distribution is becoming a credible option for moving megawatts into dense halls, though it is not yet proven commercially.</div>
+  <div class="src"><a href="https://www.datacenterfrontier.com/energy/article/55420023/veir-and-the-superconducting-future-of-ai-data-center-power" target="_blank" rel="noopener">Source →</a> (Data Center Frontier, Dec 7)</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">4</span><h2><a href="https://ised-isde.canada.ca/site/ised/en/node/344" target="_blank" rel="noopener">Canada: Statements of interest for the C$1B AI Compute Access Fund’s first targeted call are due Wednesday, with up to 80% covered for sovereign providers</a></h2></div>
+  <div class="tags"><span class="tag t-canada">Canada</span><span class="tag t-policy">Policy</span><span class="tag t-finance">Finance</span></div>
+  <p>ISED’s first sector-specific call, for health and life sciences SMEs, closes to statements of interest at 11:59 p.m. ET on December 17. Invited full applications are due January 4, 2027. The fund covers compute projects of C$100,000 to C$5 million. It pays up to 80% of eligible cloud AI compute costs from a Canadian-owned “sovereign” provider, and up to 50% from a provider that is based in Canada but foreign-owned. The fund was expanded to C$1 billion on November 26.</p>
+  <div class="why"><strong>Why it matters:</strong> The 80/50 split steers federal demand toward Canadian-owned operators such as Telus, Bell and the new Alberta and Quebec providers, rather than US hyperscalers’ Canadian regions.</div>
+  <div class="src"><a href="https://ised-isde.canada.ca/site/ised/en/node/344" target="_blank" rel="noopener">Source →</a> (Innovation, Science and Economic Development Canada, program page)</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">5</span><h2><a href="https://www.unite.ai/soluna-closes-dorothy-3-venture-with-10-year-ai-data-center-lease/" target="_blank" rel="noopener">Soluna and Applied Digital sign a $1.05B, 10-year lease for a wind-powered 52.8 MW AI site in the Texas Panhandle</a></h2></div>
+  <div class="tags"><span class="tag t-finance">Finance</span><span class="tag t-energy">Energy</span></div>
+  <p>The Dorothy 3 joint venture, 51% owned by Applied Digital and 49% by Soluna, closed on December 11 with a 10-year triple-net lease to ChronoScale. The lease covers 52.8 MW of critical IT and about $1.053 billion in base rent. ChronoScale is majority-owned by Applied Digital and is expected to serve a US hyperscaler. The Briscoe County site draws on Soluna’s 150 MW Briscoe Wind Farm and the grid. The campus is planned for up to 300 MW, and the first building shell is nearly complete.</p>
+  <div class="why"><strong>Why it matters:</strong> It shows how a wind-backed site can be financed, but because Applied is on both sides of the lease, investors will look closely at the final end user.</div>
+  <div class="src"><a href="https://www.unite.ai/soluna-closes-dorothy-3-venture-with-10-year-ai-data-center-lease/" target="_blank" rel="noopener">Source →</a> (Unite.AI, Dec 11)</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">6</span><h2><a href="https://cowboystatedaily.com/2026/12/10/two-proposed-campbell-county-data-centers-will-use-as-much-power-as-all-of-wyoming/" target="_blank" rel="noopener">Bedrock proposes two gas-powered data centre campuses in Campbell County, Wyoming, totalling 2 GW, about as much as the whole state uses</a></h2></div>
+  <div class="tags"><span class="tag t-energy">Energy</span><span class="tag t-build">Construction</span></div>
+  <p>Gillette-based Bedrock Infrastructure Group wants to rezone about 2,610 acres east of Arvada and north of Gillette from agricultural land to heavy industrial use. The two campuses would generate their own power from natural gas and rely as little as possible on existing infrastructure. Bedrock has no customer yet and has not disclosed costs, timelines or gas supply. The county planning commission will hear both requests on January 21. The proposal is separate from Peabody’s $2.5B Spaeth Ranch plan.</p>
+  <div class="why"><strong>Why it matters:</strong> The Powder River Basin is pitching cheap gas and land to AI developers, which adds to Wyoming’s growing list of gigawatt-scale campuses that would run on their own generation.</div>
+  <div class="src"><a href="https://cowboystatedaily.com/2026/12/10/two-proposed-campbell-county-data-centers-will-use-as-much-power-as-all-of-wyoming/" target="_blank" rel="noopener">Source →</a> (Cowboy State Daily, Dec 10)</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">7</span><h2><a href="https://albertadatacentrewatch.ca/weekly/" target="_blank" rel="noopener">Canada: Data-related requests on Alberta’s grid queue edge up to about 27.8 GW as Nexilon files multi-hundred-MW gas campuses</a></h2></div>
+  <div class="tags"><span class="tag t-canada">Canada</span><span class="tag t-energy">Energy</span></div>
+  <p>AESO’s December list shows 65 data-related entries totalling 27,804.79 MW, up from 62 entries and 27,646 MW in November, according to Alberta Data Centre Watch. New entries include two 74.9 MW projects, Sagebrush and Northpoint. Nexilon Power has outlined several gas-backed campuses: Wildcat west of Cochrane (150 MW of load), Rimbey (600 MW), Nexus West near Caroline (600 MW) and ResiliON west of Edmonton (up to 800 MW). Local responses vary. The County of Grande Prairie adopted data centre zoning on December 2, while Red Deer County rejected a rezoning for Wave’s Junction 42 site near Penhold on December 1.</p>
+  <div class="why"><strong>Why it matters:</strong> The queue keeps growing even after Bill 42 tightened provincial control, so Alberta’s challenge is now sorting real projects from the many requests sitting just under the 75 MW threshold.</div>
+  <div class="src"><a href="https://albertadatacentrewatch.ca/weekly/" target="_blank" rel="noopener">Source →</a> (Alberta Data Centre Watch weekly tracker, Dec 2–13)</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">8</span><h2><a href="https://www.kvrr.com/news/north-dakota-news/data-center-developer-responds-to-questions-as-mandan-voters-consider-ban/article_fac531de-5f57-4862-a2b6-d1c539a3fc33.html" target="_blank" rel="noopener">Mandan, North Dakota votes tomorrow on banning data centres over 25 MW, which would end Stark Power’s $3.4B, 300 MW plan</a></h2></div>
+  <div class="tags"><span class="tag t-policy">Policy</span></div>
+  <p>More than 700 residents petitioned for the December 15 special election on initiated city measure number one. Stark Power says that if the ban passes, its 300 MW campus would have “no path forward.” It plans to sell the facility to a hyperscale tenant once permitting is done. The company promises closed-loop cooling, $526 million in public revenue over 20 years and a $10 million community fund. The Bismarck Mandan Chamber EDC opposes the ban.</p>
+  <div class="why"><strong>Why it matters:</strong> Ballotpedia counts 46 of 47 local data centre ballot measures decided so far in 2026 as limiting development, so a result in Stark’s favour would be a rare exception.</div>
+  <div class="src"><a href="https://www.kvrr.com/news/north-dakota-news/data-center-developer-responds-to-questions-as-mandan-voters-consider-ban/article_fac531de-5f57-4862-a2b6-d1c539a3fc33.html" target="_blank" rel="noopener">Source →</a> (KVRR / North Dakota Monitor (vote on Dec 15))</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">9</span><h2><a href="https://dailymemphian.com/article/69405" target="_blank" rel="noopener">Shelby County, home to SpaceX’s Colossus campus, takes its second of three votes on a data centre moratorium today</a></h2></div>
+  <div class="tags"><span class="tag t-policy">Policy</span></div>
+  <p>The Shelby County Commission’s Monday meeting includes the second reading of a moratorium on new data centres, with Commissioner Amber Huett-Garcia leading the push for rules. The vote follows the Memphis City Council’s October decision to reject an 18-month moratorium and adopt a 135-day pause on new applications instead. It comes amid ongoing complaints about turbines at the Colossus sites across the Memphis area.</p>
+  <div class="why"><strong>Why it matters:</strong> A county pause would cover unincorporated land around the largest AI compute cluster in the region, where developers have looked for space outside city limits.</div>
+  <div class="src"><a href="https://dailymemphian.com/article/69405" target="_blank" rel="noopener">Source →</a> (Daily Memphian, Dec 13)</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">10</span><h2><a href="https://cardinalnews.org/2026/12/14/more-data-center-developers-are-looking-toward-southwest-and-southside-for-their-next-projects/" target="_blank" rel="noopener">Developers push into Southwest and Southside Virginia, led by Stack’s planned 3 GW “Project Crossroads” at the Berry Hill megasite</a></h2></div>
+  <div class="tags"><span class="tag t-build">Construction</span></div>
+  <p>Cardinal News lists projects across the region. Stack Infrastructure plans 21 buildings over 15 years in Pittsylvania County, needing about 3,000 MW, mostly generated on site, with up to $100 billion in investment. AVAIO plans a $3 billion campus in Appomattox. In Wytheville, Fluidstack is building a closed-loop site, and a separate gigawatt-plus TAC project is also under construction. A citizen lawsuit has halted Google’s $1 billion Botetourt County campus. Oasis Digital Properties has scaled back its Wise County plan and is focusing on Russell County.</p>
+  <div class="why"><strong>Why it matters:</strong> As Northern Virginia hits power and political limits, the buildout is moving to rural parts of the state, where on-site generation and local lawsuits are now part of how projects get approved.</div>
+  <div class="src"><a href="https://cardinalnews.org/2026/12/14/more-data-center-developers-are-looking-toward-southwest-and-southside-for-their-next-projects/" target="_blank" rel="noopener">Source →</a> (Cardinal News, Dec 14)</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">11</span><h2><a href="https://www.bloomberg.com/news/articles/2026-12-10/blackstone-backed-rowan-plans-1-25-billion-abs-for-data-center" target="_blank" rel="noopener">Blackstone-backed Rowan plans about $1.25B of asset-backed securities to fund a Maryland data centre campus</a></h2></div>
+  <div class="tags"><span class="tag t-finance">Finance</span></div>
+  <p>Bloomberg reported that Rowan Digital Infrastructure may sell the securities as early as the first quarter of 2027. The campus is reportedly expected to be leased to Amazon. The deal would be about 3.3 times the $380 million Compass bond sale that was delayed on November 25. Rowan raised about $1.5 billion of corporate financing in November and is developing about 5.5 GW in Texas, Maryland and Oregon. Its 300 MW Temple, Texas campus is paused after ERCOT labelled it speculative.</p>
+  <div class="why"><strong>Why it matters:</strong> Securitization markets are still open for data centres leased to hyperscalers, even as neocloud projects such as Nscale’s struggle to close financing.</div>
+  <div class="src"><a href="https://www.bloomberg.com/news/articles/2026-12-10/blackstone-backed-rowan-plans-1-25-billion-abs-for-data-center" target="_blank" rel="noopener">Source →</a> (Bloomberg, Dec 10 (details via FourWeekMBA))</div>
+</div>
+<footer>
+  Compiled by Claude · Sources: FOX19, Forbes (via Yahoo Finance), Data Center Frontier, ISED Canada, Unite.AI, Cowboy State Daily, Alberta Data Centre Watch, KVRR / North Dakota Monitor, Daily Memphian, Cardinal News, Bloomberg · Story dates Dec 7 to Dec 14, 2026. Weekend news was light, so the window was widened to the past week, and stories already in this week’s earlier reports were left out. We published 11 well-sourced stories rather than padding the list to 20.<br>
+  Ranking weighted toward: new technology · energy and power deals · Canadian news · general importance. Two Canadian stories are included (the AI Compute Access Fund deadline and Alberta’s data centre grid queue).
+</footer>
+</div>
+<script>
+(function(){
+  var bar=document.getElementById('catfilter');
+  if(!bar)return;
+  bar.addEventListener('click',function(e){
+    var b=e.target.closest('button');if(!b)return;
+    bar.querySelectorAll('button').forEach(function(x){x.classList.remove('active')});
+    b.classList.add('active');
+    var cat=b.getAttribute('data-cat');
+    document.querySelectorAll('.card').forEach(function(c){
+      if(cat==='all'){c.style.display='';return;}
+      var tags=Array.prototype.map.call(c.querySelectorAll('.tag'),function(t){return t.textContent.trim()});
+      c.style.display=tags.indexOf(cat)>=0?'':'none';
+    });
+  });
+})();
+</script>
+<script>
+(function(){
+  var w=document.getElementById('briefaudio');
+  if(!w)return;
+  var a=w.querySelector('audio'),btn=w.querySelector('.pbtn'),
+      track=w.querySelector('.ptrack'),fill=w.querySelector('.pfill'),
+      time=w.querySelector('.ptime'),rate=w.querySelector('.prate');
+  var rates=[1,1.25,1.5,2],ri=0;
+  function fmt(s){if(!isFinite(s))return'0:00';s=Math.floor(s);return Math.floor(s/60)+':'+('0'+s%60).slice(-2);}
+  function upd(){fill.style.width=(a.duration?100*a.currentTime/a.duration:0)+'%';
+    time.textContent=fmt(a.currentTime)+' / '+fmt(a.duration);}
+  a.addEventListener('error',function(){
+    w.innerHTML='<span style="font-size:12.5px;color:#8b949e">Audio unavailable</span>';});
+  btn.addEventListener('click',function(){a.paused?a.play():a.pause();});
+  a.addEventListener('play',function(){btn.textContent='\u275A\u275A';});
+  a.addEventListener('pause',function(){btn.textContent='\u25B6';});
+  a.addEventListener('ended',function(){btn.textContent='\u25B6';a.currentTime=0;});
+  a.addEventListener('timeupdate',upd);
+  a.addEventListener('loadedmetadata',upd);
+  track.addEventListener('click',function(e){
+    var r=track.getBoundingClientRect();
+    if(a.duration)a.currentTime=a.duration*(e.clientX-r.left)/r.width;});
+  rate.addEventListener('click',function(){ri=(ri+1)%rates.length;a.playbackRate=rates[ri];
+    rate.textContent=rates[ri]+'\u00D7';});
+})();
+</script>
+</body>
+</html>
