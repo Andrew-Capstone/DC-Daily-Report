@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Data Centre Weekly Overview — December 8 – 14, 2026</title>
+<style>
+  :root{
+    --bg:#0d1117; --card:#161b22; --card-hover:#1c2330; --border:#2d333b;
+    --text:#e6edf3; --muted:#8b949e; --accent:#58a6ff; --gold:#d4a72c;
+    --energy:#3fb950; --canada:#f85149; --tech:#a371f7; --policy:#d29922; --build:#58a6ff; --finance:#39c5cf;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.55;padding:32px 20px 60px}
+  .wrap{max-width:860px;margin:0 auto}
+  header{margin-bottom:28px;border-bottom:1px solid var(--border);padding-bottom:20px}
+  .kicker{color:var(--accent);font-size:13px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;margin-bottom:6px}
+  h1{font-size:28px;font-weight:700;margin-bottom:4px}
+  .date{color:var(--muted);font-size:15px}
+  .summary{background:var(--card);border:1px solid var(--border);border-left:3px solid var(--accent);border-radius:8px;padding:16px 20px;margin-bottom:28px;font-size:15px;color:#c9d1d9}
+  .card{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:20px 22px;margin-bottom:14px;transition:background .15s}
+  .card:hover{background:var(--card-hover)}
+  .card-top{display:flex;align-items:baseline;gap:12px;margin-bottom:8px;flex-wrap:wrap}
+  .rank{font-size:22px;font-weight:800;color:var(--gold);min-width:34px}
+  .card h2{font-size:17px;font-weight:650;flex:1}
+  .card h2 a{color:var(--text);text-decoration:none}
+  .card h2 a:hover{color:var(--accent)}
+  .tags{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px;margin-left:46px}
+  .tag{font-size:11px;font-weight:600;padding:2px 9px;border-radius:20px;letter-spacing:.3px}
+  .t-energy{background:rgba(63,185,80,.15);color:var(--energy)}
+  .t-canada{background:rgba(248,81,73,.15);color:var(--canada)}
+  .t-tech{background:rgba(163,113,247,.15);color:var(--tech)}
+  .t-policy{background:rgba(210,153,34,.15);color:var(--policy)}
+  .t-build{background:rgba(88,166,255,.15);color:var(--build)}
+  .t-finance{background:rgba(57,197,207,.15);color:var(--finance)}
+  .card p{margin-left:46px;font-size:14.5px;color:#c9d1d9;margin-bottom:8px}
+  .why{margin-left:46px;font-size:13.5px;color:var(--muted)}
+  .why strong{color:var(--gold);font-weight:600}
+  .src{margin-left:46px;margin-top:10px;font-size:13px}
+  .src a{color:var(--accent);text-decoration:none}
+  .src a:hover{text-decoration:underline}
+  footer{margin-top:36px;color:var(--muted);font-size:12.5px;text-align:center;border-top:1px solid var(--border);padding-top:18px}
+</style>
+
+<style>
+#catfilter{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:24px}
+#catfilter .flabel{font-size:12px;color:#8b949e;margin-right:2px}
+.fbtn{font-size:12px;font-weight:600;padding:4px 12px;border-radius:20px;letter-spacing:.3px;border:1px solid transparent;cursor:pointer;font-family:inherit}
+.fbtn:hover{filter:brightness(1.25)}
+.fbtn.active{border-color:currentColor}
+.fbtn-all{background:rgba(88,166,255,.15);color:#58a6ff}
+</style>
+</head>
+
+<body>
+<nav style="max-width:860px;margin:0 auto 24px;display:flex;gap:18px;font-size:14px;
+  border-bottom:1px solid #2d333b;padding-bottom:12px;flex-wrap:wrap">
+  <a href="../index.html" style="color:#8b949e;text-decoration:none">Today</a>
+  <a href="../archive.html" style="color:#8b949e;text-decoration:none">Daily Archive</a>
+  <a href="../weekly/index.html" style="color:#58a6ff;text-decoration:none;font-weight:600">Weekly</a>
+  <a href="../monthly/index.html" style="color:#8b949e;text-decoration:none">Monthly</a>
+</nav>
+<div class="wrap">
+<header>
+  <div class="kicker">Data Centre Weekly Overview</div>
+  <h1>Weekly Overview</h1>
+  <div class="date">December 8 – 14, 2026 · North America focus · 20 stories</div>
+</header>
+<div class="summary">
+  <strong>Week in review:</strong> Power hardware made the technology news this week: Enphase converted 34.5 kV grid power straight to 800 V DC with a solid-state transformer, Jacobs designs suggest VEIR&#x27;s superconducting busways could cut copper by more than half, and the cooling business drew Samsung&#x27;s $14.5B bid for Modexus plus large rounds for waterless CO₂ and two-phase systems. Texas&#x27;s grid audit found two-thirds of 429 data centre requests have no customer, while a Forbes count put private gas plants announced at US data centres above 115 GW, with only about 5 GW running, and PPL and Blackstone offered about 2 GW of dedicated power for QTS in Pennsylvania. In Canada, power and rules came to a head: Toronto voted 22-2 for a one-year hyperscale pause and the Ford government demanded a reversal, Google told Quebec&#x27;s regulator that Hydro-Québec&#x27;s doubled rate puts its Beauharnois project at risk, and Tourmaline paused a C$20B project under Alberta&#x27;s new Bill 42. Money is getting harder to raise: Nscale halted Anthropic&#x27;s $45B West Virginia campus until financing closes and Bloomberg Intelligence cut its neocloud spending forecast 40%, even as Broadcom&#x27;s AI chip revenue rose 245% and Dell&#x27;Oro reported data centre capex up 95%.
+</div>
+<div id="catfilter"><span class="flabel">Filter:</span><button class="fbtn fbtn-all active" data-cat="all">All</button><button class="fbtn tag t-tech" data-cat="Tech">Tech</button><button class="fbtn tag t-energy" data-cat="Energy">Energy</button><button class="fbtn tag t-finance" data-cat="Finance">Finance</button><button class="fbtn tag t-policy" data-cat="Policy">Policy</button><button class="fbtn tag t-build" data-cat="Build">Build</button><button class="fbtn tag t-canada" data-cat="Canada">Canada</button></div>
+
+<div class="card">
+  <div class="card-top"><span class="rank">1</span><h2><a href="https://finviz.com/news/432230/enphase-energy-demonstrates-iq-solid-state-transformer-technology-converting-345-kv-ac-to-800-vdc-for-ai-data-centers" target="_blank" rel="noopener">Enphase demonstrates a solid-state transformer that converts 34.5 kV grid power straight to 800 V DC for AI racks</a></h2></div>
+  <div class="tags"><span class="tag t-tech">Tech</span><span class="tag t-energy">Energy</span></div>
+  <p>At its Austin lab, Enphase ran a three-phase system of 342 gallium nitride power modules as one unit, converting 34.5 kV AC to 800 V DC and holding output steady through load swings meant to mimic AI racks. Each module handles only about 300 volts, so it can use cheap, high-volume parts. The test was at reduced power. Enphase expects a megawatt-scale demonstration by the end of 2026 and customer pilots in 2027. Separately, TerraFlow announced a Texas AI test site that pairs a 250 MWh flow battery with DG Matrix&#x27;s solid-state transformer and Dell and Nvidia systems.</p>
+  <div class="why"><strong>Why it matters:</strong> Skipping conventional transformers and AC-DC stages could cut power losses and long equipment lead times as racks move to 800 V DC.</div>
+  <div class="src"><a href="https://finviz.com/news/432230/enphase-energy-demonstrates-iq-solid-state-transformer-technology-converting-345-kv-ac-to-800-vdc-for-ai-data-centers" target="_blank" rel="noopener">Source →</a> (Enphase via GlobeNewswire/Finviz, in the Dec 12 report) · <a href="https://www.blackridgeresearch.com/news-releases/terraflow-energy-plans-ai-center-of-excellence-built-around-250-mwh-flow-battery-and-dell-nvidia-systems" target="_blank" rel="noopener">TerraFlow flow battery site</a></div>
+</div>
+
+<div class="card">
+  <div class="card-top"><span class="rank">2</span><h2><a href="https://www.datacenterfrontier.com/energy/article/55420023/veir-and-the-superconducting-future-of-ai-data-center-power" target="_blank" rel="noopener">800 V DC is coming fast: VEIR&#x27;s superconducting busways could cut feeder copper by up to 57%, but safety codes trail until 2029</a></h2></div>
+  <div class="tags"><span class="tag t-tech">Tech</span><span class="tag t-energy">Energy</span></div>
+  <p>VEIR uses high-temperature superconductors cooled by liquid nitrogen in a 480 VAC product and an 800 VDC product, and a single DC assembly can carry up to 10.4 MW. Jacobs engineered four reference designs for 72 MW AC and 60 MW DC halls, and VEIR projects up to 57% less copper and 66% less feeder installation labour, mostly because transformers can sit 100 to 170 metres from the building. No commercial deployments have been announced. A separate Data Center Knowledge analysis notes Nvidia&#x27;s 2027 Kyber racks use 800 VDC at the inlet, carrying 85% more power through the same conductor, yet DC arc-flash standards, protective-equipment tables and UL certification for the 800 VDC bus do not exist yet; full electrical code support is not expected until 2029.</p>
+  <div class="why"><strong>Why it matters:</strong> Operators planning 2027 AI halls must choose DC power gear and protection before the standards catch up, and new distribution technology is competing to fill the gap.</div>
+  <div class="src"><a href="https://www.datacenterfrontier.com/energy/article/55420023/veir-and-the-superconducting-future-of-ai-data-center-power" target="_blank" rel="noopener">Source →</a> (Data Center Frontier, in the Dec 14 report) · <a href="https://www.datacenterknowledge.com/energy-power-supply/the-800-vdc-shift-runs-through-every-connection-point" target="_blank" rel="noopener">800 VDC codes analysis</a></div>
+</div>
+
+<div class="card">
+  <div class="card-top"><span class="rank">3</span><h2><a href="https://www.investing.com/news/stock-market-news/samsung-to-acquire-modexus-solutions-in-145-billion-cash-deal-for-ai-cooling-5075025" target="_blank" rel="noopener">Samsung agrees to buy US data centre cooling maker Modexus for $14.5B in cash, its largest deal ever</a></h2></div>
+  <div class="tags"><span class="tag t-tech">Tech</span><span class="tag t-finance">Finance</span></div>
+  <p>Samsung will pay $267.35 a share for Modexus, the Racine, Wisconsin company formerly called Modine, which supplies heavy-duty cooling systems to hyperscalers. Modexus will run as a standalone subsidiary under CEO Neil Brinker. The deal needs a two-thirds shareholder vote, US antitrust clearance and CFIUS review, and is targeted to close in mid-2027. Later in the week, Turkey&#x27;s Koç Holding agreed to buy 75% of German dry-cooling maker Güntner at a €1.685B valuation, and Dell&#x27;Oro forecast the liquid cooling market will near $30B by 2030.</p>
+  <div class="why"><strong>Why it matters:</strong> Cooling is now a bottleneck for AI racks, and big industrial buyers are paying up for the companies that supply it.</div>
+  <div class="src"><a href="https://www.investing.com/news/stock-market-news/samsung-to-acquire-modexus-solutions-in-145-billion-cash-deal-for-ai-cooling-5075025" target="_blank" rel="noopener">Source →</a> (Investing.com, in the Dec 9 report) · <a href="https://www.hurriyetdailynews.com/koc-holding-signs-agreement-to-acquire-majority-stake-in-guntner-group-230249" target="_blank" rel="noopener">Koç–Güntner</a> · <a href="https://www.electronicsweekly.com/news/business/liquid-cooling-market-for-datacentres-growing-at-30-cagr-2026-12/" target="_blank" rel="noopener">Dell&#x27;Oro liquid cooling forecast</a></div>
+</div>
+
+<div class="card">
+  <div class="card-top"><span class="rank">4</span><h2><a href="https://cryptobriefing.com/karman-industries-raises-320-million-data-center-cooling/" target="_blank" rel="noopener">Waterless cooling draws big money: Karman raises $320M from Google, Microsoft and Vertiv for CO₂ chillers, and ZutaCore expands its round to $125M</a></h2></div>
+  <div class="tags"><span class="tag t-tech">Tech</span><span class="tag t-finance">Finance</span></div>
+  <p>Karman Industries&#x27; Series B values the Los Angeles startup at $1.6B. Its 10 MW heat processing units, built on rocket-engine turbomachinery, circulate supercritical CO₂ in a closed loop with no water and are designed to replace chillers in a footprint up to 80% smaller. Karman reports more than 3 GW of customer demand, first shipments in summer 2027 and a Torrance factory aimed at 2 GW a year. ZutaCore, whose two-phase direct-to-chip design needs no chillers, cooling towers or facility water loop, added Mitsubishi Chemical, Taikisha, NTT Finance and Banpu to its Series C and reports more than 80 deployments.</p>
+  <div class="why"><strong>Why it matters:</strong> Two hyperscalers and a top cooling vendor backing a water-free chiller replacement shows where cooling is heading as water use fuels local opposition.</div>
+  <div class="src"><a href="https://cryptobriefing.com/karman-industries-raises-320-million-data-center-cooling/" target="_blank" rel="noopener">Source →</a> (Crypto Briefing, in the Dec 12 report) · <a href="https://finance.yahoo.com/technology/ai/articles/global-industrial-leaders-back-two-141800508.html" target="_blank" rel="noopener">ZutaCore Series C</a></div>
+</div>
+
+<div class="card">
+  <div class="card-top"><span class="rank">5</span><h2><a href="https://www.insurancejournal.com/news/southcentral/2026/12/11/895564.htm" target="_blank" rel="noopener">Texas grid audit: two-thirds of 429 data centre projects seeking a connection have no customer, and 18 projects totalling 11 GW are delayed</a></h2></div>
+  <div class="tags"><span class="tag t-energy">Energy</span><span class="tag t-policy">Policy</span></div>
+  <p>ERCOT published the audit Governor Greg Abbott ordered on December 10. It found 286 of 429 data centre projects (67%) have no customer yet. It is delaying 18 developments with 11 GW of projected demand, while 344 projects totalling more than 180 GW met its criteria, about 73 GW of it baseload. Rowan Digital then paused its 300 MW Project Stampede in Temple, already under construction, after the audit labelled it speculative. Separately, only six of 465 Texas projects agreed to let ERCOT publish their energy and water use, so the deadline was extended to December 15.</p>
+  <div class="why"><strong>Why it matters:</strong> This is the first hard data separating real demand from speculative requests on the largest US data centre grid, and it is already stopping projects that have started building.</div>
+  <div class="src"><a href="https://www.insurancejournal.com/news/southcentral/2026/12/11/895564.htm" target="_blank" rel="noopener">Source →</a> (Insurance Journal / Bloomberg, in the Dec 12 report) · <a href="https://cryptobriefing.com/rowan-pauses-texas-data-center-grid-audit/" target="_blank" rel="noopener">Rowan pauses Temple</a> · <a href="https://www.datacenterdynamics.com/en/news/ercot-asks-texas-data-centers-to-voluntarily-disclose-energy-and-water-use-ahead-of-2027-legislative-session/" target="_blank" rel="noopener">ERCOT disclosure survey</a></div>
+</div>
+
+<div class="card">
+  <div class="card-top"><span class="rank">6</span><h2><a href="https://finance.yahoo.com/energy/articles/ai-building-own-power-plants-140000259.html" target="_blank" rel="noopener">Developers have now announced more than 100 private gas plants at US data centres, totalling over 115 GW, but only about 5 GW is running</a></h2></div>
+  <div class="tags"><span class="tag t-energy">Energy</span><span class="tag t-build">Build</span></div>
+  <p>A Forbes analysis says most of these plants were announced after early 2025, and together they add up to more than twice California&#x27;s peak demand; 15.8 GW is under construction. BloombergNEF estimates they would add about 168 million tons of greenhouse gases a year by 2035. New proposals kept coming this week: Ohio regulators heard public testimony on a 1.77 GW gas plant for SB Energy&#x27;s 10 GW PORTS-Pike campus, Wyoming planners backed a 1.25 GW campus near Casper that would run entirely on gas generators, Bedrock proposed two gas-powered campuses in Campbell County totalling 2 GW, and Clean Holding outlined a $12.5B East Texas campus with more than 1.8 GW of on-site power.</p>
+  <div class="why"><strong>Why it matters:</strong> Private generation protects households from utility rate risk, but it shifts the risk to gas prices, local air quality and reliability unless regulators require these plants to support the grid.</div>
+  <div class="src"><a href="https://finance.yahoo.com/energy/articles/ai-building-own-power-plants-140000259.html" target="_blank" rel="noopener">Source →</a> (Forbes via Yahoo Finance, in the Dec 14 report) · <a href="https://www.fox19.com/2026/12/11/natural-gas-plants-massive-ohio-data-center-project-draw-support-criticism/" target="_blank" rel="noopener">Ohio PORTS-Pike hearing</a> · <a href="https://oilcity.news/community/county-community/county/2026/12/08/breaking-natrona-county-planning-commission-supports-rezoning-application-for-large-data-center-near-casper/" target="_blank" rel="noopener">Casper, Wyoming</a> · <a href="https://cowboystatedaily.com/2026/12/10/two-proposed-campbell-county-data-centers-will-use-as-much-power-as-all-of-wyoming/" target="_blank" rel="noopener">Bedrock, Campbell County</a> · <a href="https://kfdm.com/news/local/newton-county-eyeing-125-billion-energy-and-data-center-campus" target="_blank" rel="noopener">Project Citadel</a> · <a href="https://wisevoter.com/world/us/2026/12/08/us-data-centres-behind-the-meter-power" target="_blank" rel="noopener">90 GW behind the meter</a></div>
+</div>
+
+<div class="card">
+  <div class="card-top"><span class="rank">7</span><h2><a href="https://www.cp24.com/politics/toronto-city-hall/2026/12/10/toronto-council-approves-one-year-moratorium-on-hyperscale-data-centres/" target="_blank" rel="noopener">Canada: Toronto approves a one-year pause on hyperscale data centres, and Ontario ministers demand it reverse course</a></h2></div>
+  <div class="tags"><span class="tag t-canada">Canada</span><span class="tag t-policy">Policy</span><span class="tag t-energy">Energy</span></div>
+  <p>Council voted 22-2 on December 10 to stop issuing building permits for data centres of 5,000 m² or more in targeted industrial areas for a year while the city studies their impact. Unlike Mississauga&#x27;s pause, it is based on floor area rather than power demand. Toronto Hydro forecasts 198 MW of data centre demand over five years, almost double the 102 MW connected in the previous five. A day later, Energy Minister Stephen Lecce and Economic Development Minister Vic Fedeli wrote to Mayor Olivia Chow urging a reversal, calling council &quot;fundamentally unserious&quot; about its budget. Lecce had earlier said supporters were on the &quot;wrong side of history&quot;.</p>
+  <div class="why"><strong>Why it matters:</strong> Canada&#x27;s largest city is now in open conflict with Ontario&#x27;s push to attract hyperscale data centres, and provincial law gives Queen&#x27;s Park the final say on AI data centre approvals.</div>
+  <div class="src"><a href="https://www.cp24.com/politics/toronto-city-hall/2026/12/10/toronto-council-approves-one-year-moratorium-on-hyperscale-data-centres/" target="_blank" rel="noopener">Source →</a> (CP24, in the Dec 12 report) · <a href="https://www.cp24.com/politics/toronto-city-hall/2026/12/11/ford-government-slams-toronto-as-unserious-about-its-finances-in-wake-of-data-centre-ban/" target="_blank" rel="noopener">Ministers&#x27; letter</a> · <a href="https://wisevoter.com/world/ca/on/toronto/2026/12/09/toronto-council-data-centre-development-ban" target="_blank" rel="noopener">Toronto Hydro forecast</a> · <a href="https://globalnews.ca/news/12182259/ontario-ford-government-data-centre-moratoriums/" target="_blank" rel="noopener">Lecce comments</a></div>
+</div>
+
+<div class="card">
+  <div class="card-top"><span class="rank">8</span><h2><a href="https://www.iphoneincanada.ca/2026/12/11/google-hydro-quebec-data-centre-power-rates/" target="_blank" rel="noopener">Canada: Google tells Quebec&#x27;s regulator Hydro-Québec&#x27;s doubled data centre rate puts its C$735M Beauharnois project at risk</a></h2></div>
+  <div class="tags"><span class="tag t-canada">Canada</span><span class="tag t-energy">Energy</span><span class="tag t-policy">Policy</span></div>
+  <p>Hydro-Québec wants data centres of 5 MW or more to pay an average of about 13 cents per kWh, nearly double what large industrial users pay. At the Régie de l&#x27;énergie hearing on December 10, Google&#x27;s Rachel Wilson said the rate could jeopardize its proposed Beauharnois data centre and accused the utility of &quot;singling out one industry.&quot; Earlier, Hive Digital said its Lachute site would become unprofitable and it has frozen equipment purchases, and Power Advisory called the rate &quot;arbitrary.&quot; Covered sites draw about 190 MW at peak today, and Hydro-Québec expects about 1,000 MW by 2035. The hearing runs to December 18.</p>
+  <div class="why"><strong>Why it matters:</strong> Cheap hydro made Quebec Canada&#x27;s data centre magnet, and this is the first time a hyperscaler has publicly tied a specific project to the rate decision.</div>
+  <div class="src"><a href="https://www.iphoneincanada.ca/2026/12/11/google-hydro-quebec-data-centre-power-rates/" target="_blank" rel="noopener">Source →</a> (iPhone in Canada, in the Dec 13 report) · <a href="https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/07/google-other-industry-actors-prepare-to-face-hydro-quebec-in-data-centres-hearing/" target="_blank" rel="noopener">Hearing opens (Canadian Press)</a></div>
+</div>
+
+<div class="card">
+  <div class="card-top"><span class="rank">9</span><h2><a href="https://www.bloomberg.com/news/articles/2026-12-10/alberta-s-bill-42-pauses-tourmaline-s-c-20-billion-data-center-project" target="_blank" rel="noopener">Canada: Alberta&#x27;s Bill 42 puts Tourmaline&#x27;s C$20B data centre project on hold as the grid queue edges up to 27.8 GW</a></h2></div>
+  <div class="tags"><span class="tag t-canada">Canada</span><span class="tag t-energy">Energy</span><span class="tag t-policy">Policy</span></div>
+  <p>Bloomberg reports Tourmaline&#x27;s project is among those paused while developers wait for clarity on the new law, which received royal assent on December 3. It requires Alberta Utilities Commission approval for data centres of 10 MW or more, and a 2% levy on hardware at grid-connected sites of 75 MW and up starts December 31. Nine data centres are proposed around Calgary, seven of them clustered on Class 2 farmland drawing about 4.6 GW, and Bill 42&#x27;s farmland ban exempts projects already under review. AESO&#x27;s December list shows 65 data-related requests totalling about 27.8 GW, and the AUC threw out a gas-powered application near Bashaw over &quot;significant deficiencies.&quot;</p>
+  <div class="why"><strong>Why it matters:</strong> Alberta holds most of Canada&#x27;s proposed data centre load, and a pause by the country&#x27;s largest gas producer is a clear sign of how the new rules are landing.</div>
+  <div class="src"><a href="https://www.bloomberg.com/news/articles/2026-12-10/alberta-s-bill-42-pauses-tourmaline-s-c-20-billion-data-center-project" target="_blank" rel="noopener">Source →</a> (Bloomberg, in the Dec 12 report) · <a href="https://nglobenews.com/en/article/calgary-data-centres-southeast-nine-proposals-2026-12-09" target="_blank" rel="noopener">Calgary farmland cluster</a> · <a href="https://albertadatacentrewatch.ca/weekly/" target="_blank" rel="noopener">AESO queue tracker</a> · <a href="https://todayinbc.com/2026/12/09/bashaw-area-data-centre-proposal-hits-roadblock/" target="_blank" rel="noopener">AUC rejects Bashaw</a></div>
+</div>
+
+<div class="card">
+  <div class="card-top"><span class="rank">10</span><h2><a href="https://fox56.com/news/local/ppl-backs-data-center-agreements-as-2-gigawatt-salem-project-moves-forward" target="_blank" rel="noopener">PPL–Blackstone venture to build about 2 GW of gas, fuel cells and batteries for QTS&#x27;s $10B Pennsylvania campus</a></h2></div>
+  <div class="tags"><span class="tag t-energy">Energy</span><span class="tag t-policy">Policy</span><span class="tag t-build">Build</span></div>
+  <p>Invitium Energy, PPL&#x27;s generation joint venture with Blackstone Infrastructure, has a nonbinding 20-year term sheet to supply roughly 2 GW to QTS&#x27;s 12-building campus in Salem Township, Luzerne County. Fuel cells and batteries could be online as early as 2029, with two gas plants following in 2032 and 2033. Pennsylvania&#x27;s DEP also signed four legally binding agreements with Amazon and QTS that make them pay the full cost of new generation, set a 32% clean-energy goal by 2036 and carry $25,000-a-day penalties.</p>
+  <div class="why"><strong>Why it matters:</strong> It is a template for utility-built, customer-paid generation dedicated to a single campus, with conditions the state can enforce.</div>
+  <div class="src"><a href="https://fox56.com/news/local/ppl-backs-data-center-agreements-as-2-gigawatt-salem-project-moves-forward" target="_blank" rel="noopener">Source →</a> (FOX56, in the Dec 11 report)</div>
+</div>
+
+<div class="card">
+  <div class="card-top"><span class="rank">11</span><h2><a href="https://www.powermag.com/texas-first-advanced-nuclear-grant-round-draws-1-66b-in-demand-awards-up-to-345m/" target="_blank" rel="noopener">Texas awards up to $345M in its first advanced nuclear grants, including $50M for Fermi America&#x27;s data centre power campus</a></h2></div>
+  <div class="tags"><span class="tag t-energy">Energy</span><span class="tag t-policy">Policy</span></div>
+  <p>Governor Greg Abbott announced 14 projects that will share the money; requests totalled $1.66B. The largest construction awards go to Dow and X-energy&#x27;s four-reactor Long Mott project (up to $116M), Blue Energy&#x27;s gas-to-nuclear plant at the Port of Victoria (up to $110M) and Fermi America&#x27;s four-unit AP1000 Project Matador (up to $50M), designed to serve hyperscale data centres. In New York, the 10 developers qualified to build at least 1 GW of nuclear for NYPA outlined how they would avoid Vogtle-style overruns, with decisions expected in the first half of 2027.</p>
+  <div class="why"><strong>Why it matters:</strong> State money is now going directly to new reactors, and several projects and bidders are tied to data centre demand.</div>
+  <div class="src"><a href="https://www.powermag.com/texas-first-advanced-nuclear-grant-round-draws-1-66b-in-demand-awards-up-to-345m/" target="_blank" rel="noopener">Source →</a> (POWER Magazine, in the Dec 13 report) · <a href="https://www.utilitydive.com/news/nuclear-developers-vying-to-build-in-new-york-outline-risk-mitigation-strat/876946/" target="_blank" rel="noopener">New York nuclear bidders</a></div>
+</div>
+
+<div class="card">
+  <div class="card-top"><span class="rank">12</span><h2><a href="https://www.cp24.com/news/canada/2026/12/11/everwind-fuels-selects-montreals-hypertec-to-build-cape-breton-data-centre/" target="_blank" rel="noopener">Canada: EverWind picks Montreal&#x27;s Hypertec to build the $1.5B first phase of its Cape Breton data centre, leased to Anthropic for 20 years</a></h2></div>
+  <div class="tags"><span class="tag t-canada">Canada</span><span class="tag t-build">Build</span></div>
+  <p>EverWind Fuels awarded the engineering and construction contract for the first phase of its $10B Point Tupper, Nova Scotia, project to Hypertec. The first phase is a 95 MW, 18,600 m² build, and CP24 reports Anthropic has signed a 20-year lease for it. The workforce is expected to peak at about 600 by spring.</p>
+  <div class="why"><strong>Why it matters:</strong> It is one of the largest AI data centre builds in Atlantic Canada, with a Canadian contractor and a frontier AI lab as tenant.</div>
+  <div class="src"><a href="https://www.cp24.com/news/canada/2026/12/11/everwind-fuels-selects-montreals-hypertec-to-build-cape-breton-data-centre/" target="_blank" rel="noopener">Source →</a> (CP24 / The Canadian Press, in the Dec 12 report)</div>
+</div>
+
+<div class="card">
+  <div class="card-top"><span class="rank">13</span><h2><a href="https://datacentre.ca/2026/12/08/ottawa-declines-federal-impact-assessment-for-saint-johns-proposed-390-mw-ai-data-centre/" target="_blank" rel="noopener">Canada: Ottawa declines a federal impact assessment for the 390 MW Spruce Lake AI data centre in Saint John</a></h2></div>
+  <div class="tags"><span class="tag t-canada">Canada</span><span class="tag t-energy">Energy</span><span class="tag t-policy">Policy</span></div>
+  <p>The Impact Assessment Agency of Canada decided on December 7 that existing laws, Indigenous consultation and public engagement can handle the project&#x27;s risks. Beacon New Brunswick and VoltaGrid plan a 190 MW natural gas plant on site, with about 200 MW more from NB Power over two new transmission lines. Save Lorneville and the Wolastoq Grand Council had asked for a federal review, and New Brunswick&#x27;s own environmental review continues.</p>
+  <div class="why"><strong>Why it matters:</strong> The decision clears a federal hurdle for one of Atlantic Canada&#x27;s largest gas-backed AI projects and sets an example for others.</div>
+  <div class="src"><a href="https://datacentre.ca/2026/12/08/ottawa-declines-federal-impact-assessment-for-saint-johns-proposed-390-mw-ai-data-centre/" target="_blank" rel="noopener">Source →</a> (DataCentre.ca, in the Dec 9 report)</div>
+</div>
+
+<div class="card">
+  <div class="card-top"><span class="rank">14</span><h2><a href="https://datacentre.ca/2026/12/05/data-centres-ontario-electricity-demand-by-2050/" target="_blank" rel="noopener">Canada: IESO forecasts data centres could reach 13% of Ontario&#x27;s electricity demand by 2050, as a Pembina study warns of rising emissions</a></h2></div>
+  <div class="tags"><span class="tag t-canada">Canada</span><span class="tag t-energy">Energy</span></div>
+  <p>Ontario&#x27;s grid operator expects peak demand from large data centres to rise from 179 MW in 2027 to about 3,770 MW in 2050 in its reference case, with a range of 2.2 to 5.3 GW, and annual use to grow from 1.4 TWh to 29.7 TWh. A Pembina Institute report published December 7 found that if every proposed Canadian data centre were built, electricity-related emissions could rise 65% by 2030, a total it compares with the emissions of Suncor&#x27;s oilsands operations.</p>
+  <div class="why"><strong>Why it matters:</strong> These numbers are behind Ontario&#x27;s new data centre rate class and the municipal fights over pauses, and they give critics figures to push for limits on gas-fired projects.</div>
+  <div class="src"><a href="https://datacentre.ca/2026/12/05/data-centres-ontario-electricity-demand-by-2050/" target="_blank" rel="noopener">Source →</a> (DataCentre.ca, in the Dec 9 report) · <a href="https://www.nationalobserver.com/2026/12/07/news/canada-data-centres-carbon-emissions-oilsands-study" target="_blank" rel="noopener">Pembina emissions study</a></div>
+</div>
+
+<div class="card">
+  <div class="card-top"><span class="rank">15</span><h2><a href="https://thenextweb.com/news/us-korea-7-6bn-texas-ai-power-plant" target="_blank" rel="noopener">Washington asks South Korea for $7.6B more for Project Star, a 6.5 GW gas plant built to power AI data centres in Texas</a></h2></div>
+  <div class="tags"><span class="tag t-energy">Energy</span><span class="tag t-finance">Finance</span></div>
+  <p>South Korea&#x27;s finance ministry said the US sent a capital call for a second $7.6B tranche, due December 22, for the $22.3B combined-cycle gas plant in Encinal, Texas. Seoul paid a first $2.4B on October 1 under its $350B US investment package, so the total would reach about $10B. Related Companies and NextEra Energy are developing the campus, which plans eight data centre buildings.</p>
+  <div class="why"><strong>Why it matters:</strong> This is one of the largest single power plants planned for data centres in North America, and the call tests whether foreign money will keep paying for it.</div>
+  <div class="src"><a href="https://thenextweb.com/news/us-korea-7-6bn-texas-ai-power-plant" target="_blank" rel="noopener">Source →</a> (The Next Web / Reuters, in the Dec 9 report)</div>
+</div>
+
+<div class="card">
+  <div class="card-top"><span class="rank">16</span><h2><a href="https://gilaherald.com/cochise-county-commission-votes-7-2-to-advance-spacexs-50-billion-data-center/" target="_blank" rel="noopener">SpaceX&#x27;s $50B, 6 GW &quot;Colossus 3&quot; campus in Arizona clears its first zoning vote, as satellites and lawsuits catch up with Colossus&#x27;s gas turbines</a></h2></div>
+  <div class="tags"><span class="tag t-energy">Energy</span><span class="tag t-build">Build</span><span class="tag t-policy">Policy</span></div>
+  <p>Cochise County planners voted 7-2 on December 9 for a permit for up to nine supercomputing buildings near Willcox, with up to 24 GWh of batteries, grid power through local cooperatives and $3.6B of SpaceX-funded grid upgrades; it still needs county and state approvals. In Memphis, MIT researchers used NASA&#x27;s TEMPO satellite to show the Colossus 2 turbines emitted about 19 times the nitrogen oxides expected with standard controls. In Mississippi, SpaceX is building a 64-foot wall around its turbine plant and seeking 1 GW from TVA so it can retire the turbines.</p>
+  <div class="why"><strong>Why it matters:</strong> On-site turbines got Colossus running fast, but noise, emissions and lawsuits are pushing SpaceX onto the grid, and a 6 GW load in Arizona will shape grid planning across the Southwest.</div>
+  <div class="src"><a href="https://gilaherald.com/cochise-county-commission-votes-7-2-to-advance-spacexs-50-billion-data-center/" target="_blank" rel="noopener">Source →</a> (Gila Herald, in the Dec 11 report) · <a href="https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208" target="_blank" rel="noopener">MIT satellite study</a> · <a href="https://cbsnews.com/news/elon-musk-wall-spacex-data-center-mississippi-noise" target="_blank" rel="noopener">Mississippi wall and TVA</a></div>
+</div>
+
+<div class="card">
+  <div class="card-top"><span class="rank">17</span><h2><a href="https://www.heise.de/en/news/AI-data-center-Nscale-halts-construction-for-Anthropic-11556328.html" target="_blank" rel="noopener">Nscale pauses Anthropic&#x27;s $45B West Virginia anchor campus until financing closes, and Bloomberg Intelligence cuts its neocloud capex forecast 40%</a></h2></div>
+  <div class="tags"><span class="tag t-finance">Finance</span><span class="tag t-build">Build</span></div>
+  <p>Nscale is starting &quot;a managed ramp-down of work&quot; at the Monarch Compute Campus in Mason County and expects financing to close in the first quarter of 2027. The first phase is designed for 2 GW, and Anthropic&#x27;s six-year lease for 460 MW lets it exit parts of the contract if delivery slips. Bloomberg Intelligence lowered its 2027–2030 spending outlook for neoclouds including CoreWeave, Nebius, Nscale and Iren from $1.27T to $754.8B, citing financing, permitting and construction obstacles, not weaker demand. Money still flowed elsewhere: Jane Street completed a $9.5B+ package for CoreWeave, Giga Energy raised $465M for factory-built data centres, and Applied Digital priced $1.49B of notes for a Meta-leased building in Louisiana.</p>
+  <div class="why"><strong>Why it matters:</strong> Financing, not demand, is now the main limit on gigawatt-scale builds by companies other than the hyperscalers.</div>
+  <div class="src"><a href="https://www.heise.de/en/news/AI-data-center-Nscale-halts-construction-for-Anthropic-11556328.html" target="_blank" rel="noopener">Source →</a> (heise online, in the Dec 11 report) · <a href="https://www.datacenterdynamics.com/en/news/bloomberg-intelligence-revises-neocloud-spending-forecasts-down-by-40/" target="_blank" rel="noopener">Neocloud forecast cut</a> · <a href="https://www.disruptionbanking.com/2026/12/07/why-is-jane-street-putting-another-3-billion-into-coreweave/" target="_blank" rel="noopener">Jane Street–CoreWeave</a> · <a href="https://www.globenewswire.com/news-release/2026/12/09/3418274/0/en/giga-energy-raises-465m-to-deliver-turnkey-ai-data-centers-faster-and-accelerate-time-to-intelligence.html" target="_blank" rel="noopener">Giga Energy</a> · <a href="https://www.sec.gov/Archives/edgar/data/1144879/000149315226055870/form8-k.htm" target="_blank" rel="noopener">Applied Digital notes</a></div>
+</div>
+
+<div class="card">
+  <div class="card-top"><span class="rank">18</span><h2><a href="https://trendforce.com/news/2026/12/11/news-nvidia-eyes-shift-to-ai-hardware-rentals-for-regional-clouds-whats-at-stake-for-neoclouds-and-team-green" target="_blank" rel="noopener">Nvidia&#x27;s rough week: it will keep ownership of Vera Rubin systems for regional clouds, after a late filing and a China server-diversion probe</a></h2></div>
+  <div class="tags"><span class="tag t-tech">Tech</span><span class="tag t-finance">Finance</span><span class="tag t-policy">Policy</span></div>
+  <p>Nvidia plans to supply regional cloud providers with integrated Vera Rubin systems it owns for their working life, with end-user disclosure, on-site inspections and software checks on where the GPUs are; hyperscalers are not affected. It also disclosed $32B of conditional cloud-purchase commitments and up to $118B of financing guarantees. Earlier, its shares fell 5.7% after it delayed its quarterly filing and disclosed material weaknesses in financial controls, and Jensen Huang faced a classified House Intelligence hearing after DOJ charges over a scheme to divert Nvidia servers to China.</p>
+  <div class="why"><strong>Why it matters:</strong> Neoclouds could no longer pledge GPUs as loan collateral, which changes how a large share of new AI capacity gets financed.</div>
+  <div class="src"><a href="https://trendforce.com/news/2026/12/11/news-nvidia-eyes-shift-to-ai-hardware-rentals-for-regional-clouds-whats-at-stake-for-neoclouds-and-team-green" target="_blank" rel="noopener">Source →</a> (TrendForce, in the Dec 13 report) · <a href="https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-nvidia-falls-after-delayed-10-q-filing-discloses-material-internal-control-weaknesses/" target="_blank" rel="noopener">Delayed 10-Q</a> · <a href="https://www.cnbc.com/2026/12/09/house-intel-crawford-jensen-huang-chinese-espionage-nvidia.html" target="_blank" rel="noopener">House Intelligence hearing</a></div>
+</div>
+
+<div class="card">
+  <div class="card-top"><span class="rank">19</span><h2><a href="https://stockanalysis.com/news/avgo-q4-fy2026-earnings-beat/" target="_blank" rel="noopener">Broadcom&#x27;s AI chip revenue jumps 245% to $22.3B, and Dell&#x27;Oro says global data centre capex rose 95% in Q3</a></h2></div>
+  <div class="tags"><span class="tag t-tech">Tech</span><span class="tag t-finance">Finance</span></div>
+  <p>Broadcom&#x27;s fiscal Q4 revenue rose 97% to $35.44B, and it guides to about $26B of AI chip revenue next quarter, mostly custom accelerators and networking for hyperscalers. Dell&#x27;Oro says the top four US cloud providers raised data centre spending 85% year over year, with power availability and memory supply emerging as constraints, and expects worldwide data centre IT load to exceed 30 GW in 2026.</p>
+  <div class="why"><strong>Why it matters:</strong> Hyperscaler spending is still accelerating despite financing worries elsewhere, although part of the jump reflects higher component prices rather than more capacity.</div>
+  <div class="src"><a href="https://stockanalysis.com/news/avgo-q4-fy2026-earnings-beat/" target="_blank" rel="noopener">Source →</a> (StockAnalysis, in the Dec 12 report) · <a href="https://www.delloro.com/newsroom/data-center-capex-surges-ai-infrastructure-investments/" target="_blank" rel="noopener">Dell&#x27;Oro capex</a></div>
+</div>
+
+<div class="card">
+  <div class="card-top"><span class="rank">20</span><h2><a href="https://letsdatascience.com/news/data-center-coalition-makes-six-standards-a-condition-of-mem-ece56cd9" target="_blank" rel="noopener">The industry answers the backlash: Data Center Coalition members must &quot;build, bring or buy&quot; their own power, as Meta ends NDAs and local pauses spread</a></h2></div>
+  <div class="tags"><span class="tag t-policy">Policy</span><span class="tag t-energy">Energy</span></div>
+  <p>The trade group, whose members include AWS, Google, Microsoft, Meta and OpenAI, made six standards a condition of membership: cover their own power and grid costs, disclose annual water use, stop asking officials to sign NDAs, limit noise and light, prioritize local hiring and work with utilities on reliability. Meta separately ended its active NDAs with local officials, following Microsoft and Amazon. The new federal BAAJA law already requires new data centres to pay the full cost of grid connections. Local pauses kept spreading anyway: Okaloosa County, Florida; Halifax County and Fayetteville, North Carolina; and Boulder County, Colorado, capped new sites at 50 kW, while Amazon dropped an Ohio project after St. Clair Township banned data centres.</p>
+  <div class="why"><strong>Why it matters:</strong> Paying your own way and being open about it is becoming the price of entry, but the voluntary standards have no numeric targets and weak enforcement.</div>
+  <div class="src"><a href="https://letsdatascience.com/news/data-center-coalition-makes-six-standards-a-condition-of-mem-ece56cd9" target="_blank" rel="noopener">Source →</a> (Let&#x27;s Data Science, in the Dec 12 report) · <a href="https://www.gadgetreview.com/meta-abandons-ndas-for-ai-data-center-construction-as-secretive-projects-face-growing-community-backlash" target="_blank" rel="noopener">Meta ends NDAs</a> · <a href="https://www.datacenterknowledge.com/regulations/trump-signs-baaja-putting-new-power-costs-on-data-centers" target="_blank" rel="noopener">BAAJA</a> · <a href="https://midbaynews.com/post/okaloosa-bcc-approves-temporary-freeze-on-large-scale-data-centers" target="_blank" rel="noopener">Okaloosa</a> · <a href="https://kgnu.org/boulder-county-set-a-50-kilowatt-cap-on-new-data-centers-what-does-that-actually-mean/" target="_blank" rel="noopener">Boulder County</a> · <a href="https://local12.com/news/local/township-bans-data-centers-amazon-ends-project-tied-annexation-plan-annex-st-clair-township-banning-voters-voting-electricty-tech-technology-generators-water-air-quality-cincinnati-ohio" target="_blank" rel="noopener">St. Clair Township</a></div>
+</div>
+
+<footer>
+  Compiled by Claude from the daily reports of Dec 8, 9, 10, 11, 12, 13 and 14, 2026. Stories that ran on several days, or that covered the same theme, are merged into one card with every original source linked. Stories already covered in the Dec 1–7 overview are left out unless there was a new development; the C$1B AI Compute Access Fund&#x27;s health-sector call (statements of interest due December 17) is noted here but not ranked.<br>
+  Ranking weighted toward: new technology · energy and power deals · Canadian news · investment scale and market impact. Six Canadian stories are included.
+</footer>
+</div>
+<script>
+(function(){
+  var bar=document.getElementById('catfilter');
+  if(!bar)return;
+  bar.addEventListener('click',function(e){
+    var b=e.target.closest('button');if(!b)return;
+    bar.querySelectorAll('button').forEach(function(x){x.classList.remove('active')});
+    b.classList.add('active');
+    var cat=b.getAttribute('data-cat');
+    document.querySelectorAll('.card').forEach(function(c){
+      if(cat==='all'){c.style.display='';return;}
+      var tags=Array.prototype.map.call(c.querySelectorAll('.tag'),function(t){return t.textContent.trim()});
+      c.style.display=tags.indexOf(cat)>=0?'':'none';
+    });
+  });
+})();
+</script>
+</body>
+</html>
