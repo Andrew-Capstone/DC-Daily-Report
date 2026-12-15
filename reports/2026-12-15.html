@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Data Centre Daily Report — December 15, 2026</title>
+<style>
+  :root{
+    --bg:#0d1117; --card:#161b22; --card-hover:#1c2330; --border:#2d333b;
+    --text:#e6edf3; --muted:#8b949e; --accent:#58a6ff; --gold:#d4a72c;
+    --energy:#3fb950; --canada:#f85149; --tech:#a371f7; --policy:#d29922; --build:#58a6ff; --finance:#39c5cf;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.55;padding:32px 20px 60px}
+  .wrap{max-width:860px;margin:0 auto}
+  header{margin-bottom:28px;border-bottom:1px solid var(--border);padding-bottom:20px}
+  .kicker{color:var(--accent);font-size:13px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;margin-bottom:6px}
+  h1{font-size:28px;font-weight:700;margin-bottom:4px}
+  .date{color:var(--muted);font-size:15px}
+  .summary{background:var(--card);border:1px solid var(--border);border-left:3px solid var(--accent);border-radius:8px;padding:16px 20px;margin-bottom:28px;font-size:15px;color:#c9d1d9}
+  .card{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:20px 22px;margin-bottom:14px;transition:background .15s}
+  .card:hover{background:var(--card-hover)}
+  .card-top{display:flex;align-items:baseline;gap:12px;margin-bottom:8px;flex-wrap:wrap}
+  .rank{font-size:22px;font-weight:800;color:var(--gold);min-width:34px}
+  .card h2{font-size:17px;font-weight:650;flex:1}
+  .card h2 a{color:var(--text);text-decoration:none}
+  .card h2 a:hover{color:var(--accent)}
+  .tags{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px;margin-left:46px}
+  .tag{font-size:11px;font-weight:600;padding:2px 9px;border-radius:20px;letter-spacing:.3px}
+  .t-energy{background:rgba(63,185,80,.15);color:var(--energy)}
+  .t-canada{background:rgba(248,81,73,.15);color:var(--canada)}
+  .t-tech{background:rgba(163,113,247,.15);color:var(--tech)}
+  .t-policy{background:rgba(210,153,34,.15);color:var(--policy)}
+  .t-build{background:rgba(88,166,255,.15);color:var(--build)}
+  .t-finance{background:rgba(57,197,207,.15);color:var(--finance)}
+  .card p{margin-left:46px;font-size:14.5px;color:#c9d1d9;margin-bottom:8px}
+  .why{margin-left:46px;font-size:13.5px;color:var(--muted)}
+  .why strong{color:var(--gold);font-weight:600}
+  .src{margin-left:46px;margin-top:10px;font-size:13px}
+  .src a{color:var(--accent);text-decoration:none}
+  .src a:hover{text-decoration:underline}
+  footer{margin-top:36px;color:var(--muted);font-size:12.5px;text-align:center;border-top:1px solid var(--border);padding-top:18px}
+</style>
+
+<style>
+#catfilter{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:24px}
+#catfilter .flabel{font-size:12px;color:#8b949e;margin-right:2px}
+.fbtn{font-size:12px;font-weight:600;padding:4px 12px;border-radius:20px;letter-spacing:.3px;border:1px solid transparent;cursor:pointer;font-family:inherit}
+.fbtn:hover{filter:brightness(1.25)}
+.fbtn.active{border-color:currentColor}
+.fbtn-all{background:rgba(88,166,255,.15);color:#58a6ff}
+</style>
+<style>
+#briefaudio{display:flex;align-items:center;gap:12px;margin-top:14px;padding:8px 12px;
+background:#0d1117;border:1px solid #2d333b;border-radius:8px}
+#briefaudio .pbtn{width:34px;height:34px;border-radius:50%;border:none;cursor:pointer;flex:none;
+background:rgba(88,166,255,.15);color:#58a6ff;font-size:13px;font-family:inherit}
+#briefaudio .pbtn:hover{filter:brightness(1.3)}
+#briefaudio .ptrack{flex:1;height:6px;border-radius:3px;background:#2d333b;cursor:pointer;position:relative}
+#briefaudio .pfill{height:100%;width:0%;border-radius:3px;background:#58a6ff}
+#briefaudio .ptime{font-size:12px;color:#8b949e;min-width:72px;text-align:right;font-variant-numeric:tabular-nums}
+#briefaudio .prate{border:1px solid #2d333b;background:none;color:#8b949e;font-size:11.5px;font-weight:600;
+padding:3px 8px;border-radius:12px;cursor:pointer;font-family:inherit;flex:none}
+#briefaudio .prate:hover{color:#58a6ff;border-color:#58a6ff}
+</style>
+</head>
+
+<body>
+<nav style="max-width:860px;margin:0 auto 24px;display:flex;gap:18px;font-size:14px;
+  border-bottom:1px solid #2d333b;padding-bottom:12px;flex-wrap:wrap">
+  <a href="../index.html" style="color:#8b949e;text-decoration:none">Today</a>
+  <a href="../archive.html" style="color:#58a6ff;text-decoration:none;font-weight:600">Daily Archive</a>
+  <a href="../weekly/index.html" style="color:#8b949e;text-decoration:none">Weekly</a>
+  <a href="../monthly/index.html" style="color:#8b949e;text-decoration:none">Monthly</a>
+</nav>
+<div class="wrap">
+<header>
+  <div class="kicker">Data Centre Daily Report</div>
+  <h1>Top 18 Stories</h1>
+  <div class="date">Tuesday, December 15, 2026 · North America focus · 18 verified stories</div>
+</header>
+<div class="summary">
+  <strong>Morning brief:</strong> Nuclear and lower-carbon gas lead today. Texas regulators approved Amazon’s plan to draw up to 1.2 GW directly from Vistra’s Comanche Peak nuclear plant, with strict ERCOT curtailment conditions. In Illinois, the Google-backed 400 MW Broadwing gas plant with carbon capture reached final investment decision and began construction. Oracle’s quarterly capex jumped to $30.8B as it reported its 832 MW Abilene campus fully delivered, and free cash flow was negative $24.4B. In Canada, Burlington gave a conditional nod to a 20 MW air-cooled facility, Alberta farmers are funding a community-owned data centre near Lomond, a Pembina study warns that data centres could raise electricity emissions by up to 65% by 2030, and Equinix warns that US neoclouds could take capacity Canadian users need. On the money side, Black Box announced a $500M+ US deal, Edged US lined up $1.7B, and global colocation revenue topped $20B in a quarter for the first time. In policy, GOP leaders are pushing back on Sen. Hawley’s federal moratorium bill, Botetourt County is heading toward a do-over hearing for Google’s voided agreement, the MHA Nation banned industrial-scale data centres on its reservation, and Panola County, Mississippi rejected a pause.
+<div id="briefaudio"><button class="pbtn" aria-label="Play">▶</button><div class="ptrack"><div class="pfill"></div></div><span class="ptime">0:00 / 0:00</span><button class="prate" aria-label="Playback speed">1×</button><audio preload="metadata" src="../audio/2026-12-15.mp3"></audio></div></div>
+<div id="catfilter"><span class="flabel">Filter:</span><button class="fbtn fbtn-all active" data-cat="all">All</button><button class="fbtn tag t-energy" data-cat="Energy">Energy</button><button class="fbtn tag t-policy" data-cat="Policy">Policy</button><button class="fbtn tag t-tech" data-cat="Tech">Tech</button><button class="fbtn tag t-build" data-cat="Construction">Construction</button><button class="fbtn tag t-finance" data-cat="Finance">Finance</button><button class="fbtn tag t-canada" data-cat="Canada">Canada</button></div>
+<div class="card">
+  <div class="card-top"><span class="rank">1</span><h2><a href="https://energynewsbeat.co/ai/texas-puc-approves-amazons-1200-mw-data-center-deal-at-the-comanche-peak-nuclear-plant/" target="_blank" rel="noopener">Texas regulators approve AWS plan to draw up to 1.2 GW directly from Vistra’s Comanche Peak nuclear plant</a></h2></div>
+  <div class="tags"><span class="tag t-energy">Energy</span><span class="tag t-policy">Policy</span></div>
+  <p>On December 11 the Public Utility Commission of Texas approved a net metering arrangement (Docket 59399) that lets Amazon Data Services run a data centre of about 1,200 MW next to Comanche Peak, the roughly 2,400 MW two-unit plant in Somervell County. Luminant will sell the power. The load ramps from about 100 MW around October 2027 to 1,200 MW around October 2031. The commission kept all six ERCOT conditions: Amazon must cut load within 30 minutes of an ERCOT instruction (10 minutes if certified) and cannot enrol the load in demand response.</p>
+  <div class="why"><strong>Why it matters:</strong> This is the first large approval in Texas for a data centre to sit behind the meter at a nuclear plant, and it sets the conditions that other co-location deals there will be measured against.</div>
+  <div class="src"><a href="https://energynewsbeat.co/ai/texas-puc-approves-amazons-1200-mw-data-center-deal-at-the-comanche-peak-nuclear-plant/" target="_blank" rel="noopener">Source →</a> (Energy News Beat, Dec 12 (PUCT order signed Dec 11))</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">2</span><h2><a href="https://www.powermag.com/google-backed-400-mw-natural-gas-power-plant-with-integrated-ccs-reaches-fid-starts-full-construction/" target="_blank" rel="noopener">Google-backed 400 MW Broadwing gas plant with carbon capture reaches final investment decision in Illinois</a></h2></div>
+  <div class="tags"><span class="tag t-energy">Energy</span><span class="tag t-tech">Tech</span><span class="tag t-build">Construction</span></div>
+  <p>Low Carbon Infrastructure, backed by I Squared Capital, has reached final investment decision, closed bank financing and started full construction of the Broadwing plant in Decatur, Illinois. The plant pairs one Mitsubishi M501JAC turbine with Mitsubishi Heavy Industries’ amine carbon capture system. It is designed to capture more than 90% of its CO₂, over 2 million tonnes a year, for storage in ADM’s Class VI wells. Google buys most of the power through MISO under an October 2025 PPA. Kiewit leads construction, with commercial operation targeted for early 2030.</p>
+  <div class="why"><strong>Why it matters:</strong> It is the first US gas plant with integrated carbon capture built mainly to supply data centres, which makes it a test of whether lower-carbon firm power from gas can be financed at scale.</div>
+  <div class="src"><a href="https://www.powermag.com/google-backed-400-mw-natural-gas-power-plant-with-integrated-ccs-reaches-fid-starts-full-construction/" target="_blank" rel="noopener">Source →</a> (POWER Magazine, Dec 9)</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">3</span><h2><a href="https://news.apps.myallies.com/story/209088/oracle-doubles-quarterly-capital-expenditures-to-30-8-billion-amid-ai" target="_blank" rel="noopener">Oracle’s quarterly capex jumps to $30.8B as its 832 MW Abilene campus is fully delivered</a></h2></div>
+  <div class="tags"><span class="tag t-finance">Finance</span><span class="tag t-build">Construction</span></div>
+  <p>Oracle reported fiscal Q2 2027 results after the market closed on Monday. Capital spending was $30.8 billion, up from $12.0 billion a year earlier. First-half capex of $59.3 billion already exceeds Oracle’s total for fiscal 2026. Free cash flow was negative $24.4 billion for the quarter. Oracle reaffirmed full-year capex guidance of $90 billion to $95 billion. It says the Abilene, Texas campus is fully delivered, with 455,000 GB200 GPUs across 832 MW of IT load. About $110 billion of contracts use customer prepayments, customer-supplied hardware and vendor financing to defer upfront cash costs.</p>
+  <div class="why"><strong>Why it matters:</strong> Oracle is the most heavily debt-funded of the AI cloud builders, so its spending pace and financing structures are a key signal for the wider data centre credit market.</div>
+  <div class="src"><a href="https://news.apps.myallies.com/story/209088/oracle-doubles-quarterly-capital-expenditures-to-30-8-billion-amid-ai" target="_blank" rel="noopener">Source →</a> (MyAllies News, Dec 15 (results reported Dec 14))</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">4</span><h2><a href="https://canada.constructconnect.com/dcn/news/projects/2026/12/burlington-city-council-gives-conditional-nod-to-proposed-data-centre" target="_blank" rel="noopener">Canada: Burlington council gives a conditional nod to a 20 MW data centre on the former Tucker’s Marketplace site</a></h2></div>
+  <div class="tags"><span class="tag t-canada">Canada</span><span class="tag t-build">Construction</span></div>
+  <p>The proposal is a two-storey, 55,600 sq ft building at 3110 South Service Road, reportedly to be operated by Gliese AI. It would be air-cooled, use about as much water as a typical commercial building, and target 45–50 dBA at the property line. Two dedicated Burlington Hydro feeders and battery storage are planned. Burlington Hydro, Hydro One and the IESO are reviewing upgrade needs, and the owner would pay for project-specific upgrades. Council attached conditions on traffic, parking, stormwater, lighting and noise, and staff report back in Q1 2027.</p>
+  <div class="why"><strong>Why it matters:</strong> Burlington is approving a mid-sized facility while Toronto, Oakville and Mississauga have paused large data centres, which shows Ontario municipalities splitting on how to handle the sector.</div>
+  <div class="src"><a href="https://canada.constructconnect.com/dcn/news/projects/2026/12/burlington-city-council-gives-conditional-nod-to-proposed-data-centre" target="_blank" rel="noopener">Source →</a> (Daily Commercial News, Dec 15)</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">5</span><h2><a href="https://www.ctvnews.ca/sci-tech/article/can-data-centres-get-public-buy-in-one-alberta-farmer-thinks-hes-found-a-way/" target="_blank" rel="noopener">Canada: Alberta farmers fund the first phase of a community-designed data centre near Lomond</a></h2></div>
+  <div class="tags"><span class="tag t-canada">Canada</span><span class="tag t-finance">Finance</span></div>
+  <p>A Canadian Press feature profiles Eric Steeves, a farmer and the developer behind the proposed Palliser Grid data centre near Lomond, Alberta. About 20 local farmers have put seed money into the project’s first phase, with the aim of winning community support by giving residents a financial stake. The project still faces pushback, including a legal challenge from residents against the county’s rezoning.</p>
+  <div class="why"><strong>Why it matters:</strong> Local ownership is a new way to try to win approval as Alberta’s data centre queue grows and rural opposition rises.</div>
+  <div class="src"><a href="https://www.ctvnews.ca/sci-tech/article/can-data-centres-get-public-buy-in-one-alberta-farmer-thinks-hes-found-a-way/" target="_blank" rel="noopener">Source →</a> (The Canadian Press via CTV News, Dec 15)</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">6</span><h2><a href="https://www.nationalobserver.com/2026/12/07/news/canada-data-centres-carbon-emissions-oilsands-study" target="_blank" rel="noopener">Canada: Study finds data centres could raise national electricity emissions by up to 65% by 2030, with most proposals running on fossil fuels</a></h2></div>
+  <div class="tags"><span class="tag t-canada">Canada</span><span class="tag t-energy">Energy</span><span class="tag t-policy">Policy</span></div>
+  <p>A Pembina Institute report, covered by Canada’s National Observer, models a worst case in which every proposed Canadian data centre is approved. In that case, electricity-sector emissions would rise 65% by 2030, a total the report compares with emissions from Suncor’s oilsands operations. It finds that 93% of proposed Canadian data centres would burn fossil fuels, mainly gas, for their power.</p>
+  <div class="why"><strong>Why it matters:</strong> The report adds to pressure on Alberta, Ontario and the federal government to attach clean-power conditions to data centre approvals.</div>
+  <div class="src"><a href="https://www.nationalobserver.com/2026/12/07/news/canada-data-centres-carbon-emissions-oilsands-study" target="_blank" rel="noopener">Source →</a> (Canada’s National Observer, Dec 7)</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">7</span><h2><a href="https://www.datacenterknowledge.com/build-design/data-center-world-canada-2026-ai-ambitions-hinge-on-who-gets-data-center-capacity" target="_blank" rel="noopener">Canada: Equinix warns that US neoclouds could take Canada’s data centre capacity, leaving domestic banks and governments short</a></h2></div>
+  <div class="tags"><span class="tag t-canada">Canada</span><span class="tag t-policy">Policy</span></div>
+  <p>At Data Center World Canada in Toronto, Equinix Canada’s Marc Mondesir said the company could fill all 13 of its Canadian data centres with demand from American neocloud providers. He warned that this could leave Canadian banks and governments without capacity for their own AI workloads. He also criticized Ontario’s plan to charge data centres higher electricity rates. EllisDon and WZMH executives said customers now ask early whether zoning or municipal approvals could block a project, not just whether power is available.</p>
+  <div class="why"><strong>Why it matters:</strong> This raises a sovereignty question in Canada’s AI strategy: building capacity does not guarantee that Canadian users will get access to it.</div>
+  <div class="src"><a href="https://www.datacenterknowledge.com/build-design/data-center-world-canada-2026-ai-ambitions-hinge-on-who-gets-data-center-capacity" target="_blank" rel="noopener">Source →</a> (Data Center Knowledge, Dec 2)</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">8</span><h2><a href="https://www.bloomberg.com/news/articles/2026-12-14/india-s-black-box-announces-500-million-us-data-center-deal" target="_blank" rel="noopener">India’s Black Box announces a $500M+ US data centre infrastructure deal, the largest in its history</a></h2></div>
+  <div class="tags"><span class="tag t-finance">Finance</span><span class="tag t-build">Construction</span></div>
+  <p>Black Box disclosed the deal with an unnamed global company for a large US data centre infrastructure project in a stock exchange filing on Monday. About $200 million of previously booked orders will become a definitive contract, and the deal adds more than $300 million of new business. The company previously announced a $131 million order from a US hyperscaler in August.</p>
+  <div class="why"><strong>Why it matters:</strong> Overseas contractors are winning large US fit-out work as the buildout runs into domestic labour and supply-chain limits.</div>
+  <div class="src"><a href="https://www.bloomberg.com/news/articles/2026-12-14/india-s-black-box-announces-500-million-us-data-center-deal" target="_blank" rel="noopener">Source →</a> (Bloomberg, Dec 14)</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">9</span><h2><a href="https://dealroom.co/news/179930-edged-us-lands-1-7b-in-debt-for-ai-data-centers/" target="_blank" rel="noopener">Edged US lines up $1.7B in new financing, though power delays push its CoreWeave-leased Chicago project to 2028</a></h2></div>
+  <div class="tags"><span class="tag t-finance">Finance</span></div>
+  <p>The package includes a $395 million upsized revolver and a $950 million letter of credit facility, both led by MUFG, plus a $330 million upsize to Edged’s project finance facility led by Deutsche Bank and TD Securities. Each facility can grow by another $1 billion. The deal brings Edged’s 2026 commitments to $3.6 billion across nine US markets. Dealroom notes that Edged’s credit ratings were cut the week before because power delays pushed its CoreWeave-leased Chicago project to 2028.</p>
+  <div class="why"><strong>Why it matters:</strong> Lenders are still backing waterless-cooled AI campuses, but grid delays are now affecting credit ratings, not just schedules.</div>
+  <div class="src"><a href="https://dealroom.co/news/179930-edged-us-lands-1-7b-in-debt-for-ai-data-centers/" target="_blank" rel="noopener">Source →</a> (Dealroom, Dec 8 (company announcement))</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">10</span><h2><a href="https://www.ciodive.com/news/colocation-revenues-boom-hyperscaler-demand/876742/" target="_blank" rel="noopener">Synergy: Global colocation revenue tops $20B in a quarter for the first time, and hyperscalers now make up 42% of the market</a></h2></div>
+  <div class="tags"><span class="tag t-finance">Finance</span></div>
+  <p>Synergy Research Group says Q3 2026 colocation revenue reached about $20.3 billion, up 18% year over year. Growth averaged 17% over the past four quarters, compared with about 10% a year over the past decade. Hyperscalers’ share is rising by more than a percentage point each quarter. Equinix leads with 12% of the market, followed by Digital Realty at 11%. Synergy expects hyperscalers to own two-thirds of data centre capacity by 2031.</p>
+  <div class="why"><strong>Why it matters:</strong> Colocation is turning into a wholesale business serving hyperscalers, which squeezes retail enterprise customers on price and availability.</div>
+  <div class="src"><a href="https://www.ciodive.com/news/colocation-revenues-boom-hyperscaler-demand/876742/" target="_blank" rel="noopener">Source →</a> (CIO Dive, Dec 8)</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">11</span><h2><a href="https://thehill.com/homenews/senate/6272121-gop-critical-hawley-ai-bill/" target="_blank" rel="noopener">Republican leaders push back on Sen. Hawley’s one-year federal moratorium on AI data centres</a></h2></div>
+  <div class="tags"><span class="tag t-policy">Policy</span></div>
+  <p>Hawley’s Moratorium on AI Data Centers Act would pause data centre construction and upgrades for a year, until Congress passes guarantees against rate increases for ratepayers. He is the first GOP senator to back a moratorium. Other Republican lawmakers argue it would harm US industry. A spokesperson for Majority Leader John Thune said there are no imminent plans to bring data centre bills to the floor. A pause would also likely face a veto from President Trump.</p>
+  <div class="why"><strong>Why it matters:</strong> The bill is unlikely to pass, but it shows that local opposition to data centres now has a Republican voice in the Senate ahead of the 2026 midterms.</div>
+  <div class="src"><a href="https://thehill.com/homenews/senate/6272121-gop-critical-hawley-ai-bill/" target="_blank" rel="noopener">Source →</a> (The Hill, Dec 2026)</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">12</span><h2><a href="https://cardinalnews.org/2026/12/14/botetourt-moves-toward-do-over-public-hearing-on-data-center-agreement/" target="_blank" rel="noopener">Botetourt County moves toward a do-over public hearing on Dec 28 for Google’s voided Virginia data centre agreement</a></h2></div>
+  <div class="tags"><span class="tag t-policy">Policy</span></div>
+  <p>A judge ruled on Nov 23 that the county broke Virginia’s Freedom of Information Act when it approved the performance agreement for Google’s multi-billion-dollar campus in June 2025. He voided the agreement and halted work on Dec 1. Google’s developer, Helio Capital, may only do stabilization work until a new hearing and vote. On Tuesday the board will consider an appeal and a 6 p.m. hearing on Dec 28 on an amended agreement. Critics say a hearing during the holiday week would limit turnout.</p>
+  <div class="why"><strong>Why it matters:</strong> The case is a warning that procedural shortcuts in local approvals can freeze hyperscale projects in court.</div>
+  <div class="src"><a href="https://cardinalnews.org/2026/12/14/botetourt-moves-toward-do-over-public-hearing-on-data-center-agreement/" target="_blank" rel="noopener">Source →</a> (Cardinal News, Dec 14)</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">13</span><h2><a href="https://kfgo.com/2026/12/11/mandan-hidatsa-and-arikara-nation-officials-ban-data-centers-on-the-fort-berthold-reservation/" target="_blank" rel="noopener">Mandan, Hidatsa and Arikara Nation bans industrial-scale data centres on North Dakota’s Fort Berthold Reservation</a></h2></div>
+  <div class="tags"><span class="tag t-policy">Policy</span></div>
+  <p>The Three Affiliated Tribes’ Business Council passed the ban 4–3, with three members abstaining. Chairman Darwin Williams said the tribe is “setting a powerful precedent for the protection of our lands, water, air, and generations yet to come,” and called the vote an exercise of sovereign authority. The vote is separate from today’s Mandan city ballot on banning data centres of 25 MW or more.</p>
+  <div class="why"><strong>Why it matters:</strong> Tribal nations control large areas of energy-rich land in the northern Plains, so a sovereign ban removes potential sites near Bakken gas.</div>
+  <div class="src"><a href="https://kfgo.com/2026/12/11/mandan-hidatsa-and-arikara-nation-officials-ban-data-centers-on-the-fort-berthold-reservation/" target="_blank" rel="noopener">Source →</a> (KFGO, Dec 11)</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">14</span><h2><a href="https://www.actionnews5.com/2026/12/15/panola-county-supervisors-vote-down-data-center-moratorium-request/" target="_blank" rel="noopener">Mississippi’s Panola County rejects a 180-day data centre moratorium 3–2, keeping an 8-square-mile industrial park on track</a></h2></div>
+  <div class="tags"><span class="tag t-policy">Policy</span><span class="tag t-build">Construction</span></div>
+  <p>On Monday the Board of Supervisors voted 3–2 against a 180-day pause requested by a local farmer. The pause targeted a proposed industrial park that would turn thousands of acres of farmland into an industrial zone of nearly 8 square miles aimed at data centres. The majority cited the economic benefits, including jobs and tax revenue.</p>
+  <div class="why"><strong>Why it matters:</strong> Panola County is one of the few recent places to reject a moratorium, which keeps the Mid-South open as SpaceX and others expand near Memphis.</div>
+  <div class="src"><a href="https://www.actionnews5.com/2026/12/15/panola-county-supervisors-vote-down-data-center-moratorium-request/" target="_blank" rel="noopener">Source →</a> (Action News 5, Dec 14–15)</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">15</span><h2><a href="https://www.stlpr.org/government-politics-issues/2026-12-07/st-louis-voters-data-center-fee-solar-panels" target="_blank" rel="noopener">St. Louis aldermen weigh a 3% tax on data centre gross receipts to fund rooftop solar and batteries for residents</a></h2></div>
+  <div class="tags"><span class="tag t-policy">Policy</span><span class="tag t-finance">Finance</span></div>
+  <p>Board President Megan Green’s revised bill switched from an energy-use fee to a 3% business licence tax on gross receipts after city lawyers raised legal concerns. The tax would cover the city’s roughly dozen existing data centres as well as future ones. About 2.5 points would go to an energy affordability fund for residential solar, storage and efficiency, and the rest to a fund for monitoring and enforcement. If aldermen pass it, the tax goes to voters in April 2027.</p>
+  <div class="why"><strong>Why it matters:</strong> It is an early city-level model for taxing data centres to offset residents’ energy bills rather than relying only on rate design.</div>
+  <div class="src"><a href="https://www.stlpr.org/government-politics-issues/2026-12-07/st-louis-voters-data-center-fee-solar-panels" target="_blank" rel="noopener">Source →</a> (St. Louis Public Radio, Dec 7)</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">16</span><h2><a href="https://www.bhpioneer.com/local_news/butte-county-commission-votes-to-place-a-5-year-moratorium-on-data-centers/article_0fb7c3db-a45e-4912-8152-c746576b5d51.html" target="_blank" rel="noopener">South Dakota’s Butte County adopts a five-year data centre moratorium instead of the outright ban 78% of voters approved</a></h2></div>
+  <div class="tags"><span class="tag t-policy">Policy</span></div>
+  <p>Initiated Measure A passed 2,005 to 564 on June 2, but the County Commission rewrote it as a five-year moratorium, citing “the risk of lawsuits.” State’s Attorney John Fitzgerald said absolute bans raise legal concerns.</p>
+  <div class="why"><strong>Why it matters:</strong> Voter-approved bans are running into legal limits, so long moratoriums may become the strongest tool counties can use without being sued.</div>
+  <div class="src"><a href="https://www.bhpioneer.com/local_news/butte-county-commission-votes-to-place-a-5-year-moratorium-on-data-centers/article_0fb7c3db-a45e-4912-8152-c746576b5d51.html" target="_blank" rel="noopener">Source →</a> (Black Hills Pioneer, Dec 2026)</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">17</span><h2><a href="https://www.fox17online.com/news/local-news/barry/barry-county-pauses-data-center-approvals-for-one-year" target="_blank" rel="noopener">Michigan’s Barry County pauses data centre approvals for a year to write rules before any developer arrives</a></h2></div>
+  <div class="tags"><span class="tag t-policy">Policy</span></div>
+  <p>The pause covers the 11 of the county’s 16 townships where the county handles zoning, and runs to Dec 8, 2027, unless new rules are ready sooner. The county has received no application. Officials will study setbacks from homes and roads, noise, environmental effects, and impacts on residents’ water and electricity bills.</p>
+  <div class="why"><strong>Why it matters:</strong> More counties in the Great Lakes are pausing approvals before any project is proposed, which narrows the land available as developers move into MISO.</div>
+  <div class="src"><a href="https://www.fox17online.com/news/local-news/barry/barry-county-pauses-data-center-approvals-for-one-year" target="_blank" rel="noopener">Source →</a> (FOX 17, Dec 2026)</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">18</span><h2><a href="https://www.datacenterdynamics.com/en/news/two-more-buildings-topped-out-at-project-jupiter-campus-in-new-mexico/" target="_blank" rel="noopener">Two more buildings top out at the Project Jupiter AI campus in New Mexico</a></h2></div>
+  <div class="tags"><span class="tag t-build">Construction</span></div>
+  <p>Two more structures at the Project Jupiter campus in New Mexico have reached their highest structural point, following the first building, which topped out in October.</p>
+  <div class="why"><strong>Why it matters:</strong> Project Jupiter is one of the largest AI campuses under construction in the Southwest, and steady structural progress shows that build schedules are holding there.</div>
+  <div class="src"><a href="https://www.datacenterdynamics.com/en/news/two-more-buildings-topped-out-at-project-jupiter-campus-in-new-mexico/" target="_blank" rel="noopener">Source →</a> (DatacenterDynamics, Dec 2026)</div>
+</div>
+<footer>
+  Compiled by Claude · Sources: Energy News Beat, POWER Magazine, MyAllies News, Daily Commercial News, The Canadian Press / CTV News, Canada’s National Observer, Data Center Knowledge, Bloomberg, Dealroom, CIO Dive, The Hill, Cardinal News, KFGO, Action News 5, St. Louis Public Radio, Black Hills Pioneer, FOX 17, DatacenterDynamics · Story dates Dec 2 to Dec 15, 2026. The window was widened to the past two weeks, and stories already in this week’s earlier reports were left out. We published 18 well-sourced stories rather than padding the list to 20.<br>
+  Ranking weighted toward: new technology · energy and power deals · Canadian news · general importance. Four Canadian stories are included (Burlington, Alberta’s Palliser Grid, the Pembina emissions study and Equinix’s capacity warning).
+</footer>
+</div>
+<script>
+(function(){
+  var bar=document.getElementById('catfilter');
+  if(!bar)return;
+  bar.addEventListener('click',function(e){
+    var b=e.target.closest('button');if(!b)return;
+    bar.querySelectorAll('button').forEach(function(x){x.classList.remove('active')});
+    b.classList.add('active');
+    var cat=b.getAttribute('data-cat');
+    document.querySelectorAll('.card').forEach(function(c){
+      if(cat==='all'){c.style.display='';return;}
+      var tags=Array.prototype.map.call(c.querySelectorAll('.tag'),function(t){return t.textContent.trim()});
+      c.style.display=tags.indexOf(cat)>=0?'':'none';
+    });
+  });
+})();
+</script>
+<script>
+(function(){
+  var w=document.getElementById('briefaudio');
+  if(!w)return;
+  var a=w.querySelector('audio'),btn=w.querySelector('.pbtn'),
+      track=w.querySelector('.ptrack'),fill=w.querySelector('.pfill'),
+      time=w.querySelector('.ptime'),rate=w.querySelector('.prate');
+  var rates=[1,1.25,1.5,2],ri=0;
+  function fmt(s){if(!isFinite(s))return'0:00';s=Math.floor(s);return Math.floor(s/60)+':'+('0'+s%60).slice(-2);}
+  function upd(){fill.style.width=(a.duration?100*a.currentTime/a.duration:0)+'%';
+    time.textContent=fmt(a.currentTime)+' / '+fmt(a.duration);}
+  a.addEventListener('error',function(){
+    w.innerHTML='<span style="font-size:12.5px;color:#8b949e">Audio unavailable</span>';});
+  btn.addEventListener('click',function(){a.paused?a.play():a.pause();});
+  a.addEventListener('play',function(){btn.textContent='\u275A\u275A';});
+  a.addEventListener('pause',function(){btn.textContent='\u25B6';});
+  a.addEventListener('ended',function(){btn.textContent='\u25B6';a.currentTime=0;});
+  a.addEventListener('timeupdate',upd);
+  a.addEventListener('loadedmetadata',upd);
+  track.addEventListener('click',function(e){
+    var r=track.getBoundingClientRect();
+    if(a.duration)a.currentTime=a.duration*(e.clientX-r.left)/r.width;});
+  rate.addEventListener('click',function(){ri=(ri+1)%rates.length;a.playbackRate=rates[ri];
+    rate.textContent=rates[ri]+'\u00D7';});
+})();
+</script>
+</body>
+</html>
