@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Data Centre Daily Report — December 16, 2026</title>
+<style>
+  :root{
+    --bg:#0d1117; --card:#161b22; --card-hover:#1c2330; --border:#2d333b;
+    --text:#e6edf3; --muted:#8b949e; --accent:#58a6ff; --gold:#d4a72c;
+    --energy:#3fb950; --canada:#f85149; --tech:#a371f7; --policy:#d29922; --build:#58a6ff; --finance:#39c5cf;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.55;padding:32px 20px 60px}
+  .wrap{max-width:860px;margin:0 auto}
+  header{margin-bottom:28px;border-bottom:1px solid var(--border);padding-bottom:20px}
+  .kicker{color:var(--accent);font-size:13px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;margin-bottom:6px}
+  h1{font-size:28px;font-weight:700;margin-bottom:4px}
+  .date{color:var(--muted);font-size:15px}
+  .summary{background:var(--card);border:1px solid var(--border);border-left:3px solid var(--accent);border-radius:8px;padding:16px 20px;margin-bottom:28px;font-size:15px;color:#c9d1d9}
+  .card{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:20px 22px;margin-bottom:14px;transition:background .15s}
+  .card:hover{background:var(--card-hover)}
+  .card-top{display:flex;align-items:baseline;gap:12px;margin-bottom:8px;flex-wrap:wrap}
+  .rank{font-size:22px;font-weight:800;color:var(--gold);min-width:34px}
+  .card h2{font-size:17px;font-weight:650;flex:1}
+  .card h2 a{color:var(--text);text-decoration:none}
+  .card h2 a:hover{color:var(--accent)}
+  .tags{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px;margin-left:46px}
+  .tag{font-size:11px;font-weight:600;padding:2px 9px;border-radius:20px;letter-spacing:.3px}
+  .t-energy{background:rgba(63,185,80,.15);color:var(--energy)}
+  .t-canada{background:rgba(248,81,73,.15);color:var(--canada)}
+  .t-tech{background:rgba(163,113,247,.15);color:var(--tech)}
+  .t-policy{background:rgba(210,153,34,.15);color:var(--policy)}
+  .t-build{background:rgba(88,166,255,.15);color:var(--build)}
+  .t-finance{background:rgba(57,197,207,.15);color:var(--finance)}
+  .card p{margin-left:46px;font-size:14.5px;color:#c9d1d9;margin-bottom:8px}
+  .why{margin-left:46px;font-size:13.5px;color:var(--muted)}
+  .why strong{color:var(--gold);font-weight:600}
+  .src{margin-left:46px;margin-top:10px;font-size:13px}
+  .src a{color:var(--accent);text-decoration:none}
+  .src a:hover{text-decoration:underline}
+  footer{margin-top:36px;color:var(--muted);font-size:12.5px;text-align:center;border-top:1px solid var(--border);padding-top:18px}
+</style>
+
+<style>
+#catfilter{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:24px}
+#catfilter .flabel{font-size:12px;color:#8b949e;margin-right:2px}
+.fbtn{font-size:12px;font-weight:600;padding:4px 12px;border-radius:20px;letter-spacing:.3px;border:1px solid transparent;cursor:pointer;font-family:inherit}
+.fbtn:hover{filter:brightness(1.25)}
+.fbtn.active{border-color:currentColor}
+.fbtn-all{background:rgba(88,166,255,.15);color:#58a6ff}
+</style>
+<style>
+#briefaudio{display:flex;align-items:center;gap:12px;margin-top:14px;padding:8px 12px;
+background:#0d1117;border:1px solid #2d333b;border-radius:8px}
+#briefaudio .pbtn{width:34px;height:34px;border-radius:50%;border:none;cursor:pointer;flex:none;
+background:rgba(88,166,255,.15);color:#58a6ff;font-size:13px;font-family:inherit}
+#briefaudio .pbtn:hover{filter:brightness(1.3)}
+#briefaudio .ptrack{flex:1;height:6px;border-radius:3px;background:#2d333b;cursor:pointer;position:relative}
+#briefaudio .pfill{height:100%;width:0%;border-radius:3px;background:#58a6ff}
+#briefaudio .ptime{font-size:12px;color:#8b949e;min-width:72px;text-align:right;font-variant-numeric:tabular-nums}
+#briefaudio .prate{border:1px solid #2d333b;background:none;color:#8b949e;font-size:11.5px;font-weight:600;
+padding:3px 8px;border-radius:12px;cursor:pointer;font-family:inherit;flex:none}
+#briefaudio .prate:hover{color:#58a6ff;border-color:#58a6ff}
+</style>
+</head>
+
+<body>
+<nav style="max-width:860px;margin:0 auto 24px;display:flex;gap:18px;font-size:14px;
+  border-bottom:1px solid #2d333b;padding-bottom:12px;flex-wrap:wrap">
+  <a href="../index.html" style="color:#8b949e;text-decoration:none">Today</a>
+  <a href="../archive.html" style="color:#58a6ff;text-decoration:none;font-weight:600">Daily Archive</a>
+  <a href="../weekly/index.html" style="color:#8b949e;text-decoration:none">Weekly</a>
+  <a href="../monthly/index.html" style="color:#8b949e;text-decoration:none">Monthly</a>
+</nav>
+<div class="wrap">
+<header>
+  <div class="kicker">Data Centre Daily Report</div>
+  <h1>Top 16 Stories</h1>
+  <div class="date">Wednesday, December 16, 2026 · North America focus · 16 verified stories</div>
+</header>
+<div class="summary">
+  <strong>Morning brief:</strong> Power costs lead today. PJM’s 2029/2030 capacity auction closed despite five states trying to strip data centres from the forecast, with results due Dec 22. Colorado regulators cut Xcel’s large-load tariff threshold to 25 MW, and Deutsche Bank warns US capacity could fall well short of AI chip demand by 2030 because of power limits. In Canada, Telehouse’s Toronto retrofit, which pairs direct-to-chip cooling with deep-lake water cooling, won DCD’s Project of the Year with PUE down to 1.26, while industry experts say billions in Ontario projects are stalled waiting for provincial clarity. On the tech side, Perimeter raised $41M to put GPUs in existing buildings, and an IDC survey finds 75% of US operators expect cooling capex to rise. In finance, CoreWeave closed a $4.35B GPU loan and Nscale’s reverse-merger talks with Ionic collapsed. In policy, Mandan voters backed a ban on large data centres by about 80%, Adams County and Bay County paused approvals, Rockford passed zoning rules, a centrist Democratic group launched an $11M pro-data-centre ad campaign, and the Kraft Group’s 900 MW Sutton campus faces a Jan 4 town vote.
+<div id="briefaudio"><button class="pbtn" aria-label="Play">▶</button><div class="ptrack"><div class="pfill"></div></div><span class="ptime">0:00 / 0:00</span><button class="prate" aria-label="Playback speed">1×</button><audio preload="metadata" src="../audio/2026-12-16.mp3"></audio></div></div>
+<div id="catfilter"><span class="flabel">Filter:</span><button class="fbtn fbtn-all active" data-cat="all">All</button><button class="fbtn tag t-energy" data-cat="Energy">Energy</button><button class="fbtn tag t-policy" data-cat="Policy">Policy</button><button class="fbtn tag t-canada" data-cat="Canada">Canada</button><button class="fbtn tag t-tech" data-cat="Tech">Tech</button><button class="fbtn tag t-build" data-cat="Construction">Construction</button><button class="fbtn tag t-finance" data-cat="Finance">Finance</button></div>
+<div class="card">
+  <div class="card-top"><span class="rank">1</span><h2><a href="https://www.wypr.org/wypr-news/2026-12-15/pjm-closes-power-auction-for-maryland-mid-atlantic-states-hope-feds-still-curb-data-center-costs" target="_blank" rel="noopener">PJM’s capacity auction closes despite a push by five states to strip data centres from the demand forecast</a></h2></div>
+  <div class="tags"><span class="tag t-energy">Energy</span><span class="tag t-policy">Policy</span></div>
+  <p>PJM’s capacity auction for the 2029/2030 delivery year closed Tuesday, Dec 15, after running from Dec 9. Consumer advocates from Maryland, Ohio, Pennsylvania, Delaware and Illinois had asked PJM to delay it or remove data centres from the demand curve. PJM refused, and FERC declined to fast-track the states’ complaint. The complaint alleges that if the auction clears at the price cap, consumers could pay $5B to $10B more. The price collar used in the last three auctions still applies, and PJM expects to post results on Dec 22.</p>
+  <div class="why"><strong>Why it matters:</strong> This is the largest test yet of whether households pay for data centre load growth on the biggest US grid, and the Dec 22 results will feed directly into utility bills.</div>
+  <div class="src"><a href="https://www.wypr.org/wypr-news/2026-12-15/pjm-closes-power-auction-for-maryland-mid-atlantic-states-hope-feds-still-curb-data-center-costs" target="_blank" rel="noopener">Source →</a> (WYPR, Dec 15)</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">2</span><h2><a href="https://mgrid.org/2026/12/14/colorado-regulators-approve-xcels-large-load-tariff-cut-the-threshold-to-25-mw-and-set-a-2-per-mwh-charge/" target="_blank" rel="noopener">Colorado regulators approve Xcel’s large-load tariff, cutting the data centre threshold to 25 MW</a></h2></div>
+  <div class="tags"><span class="tag t-energy">Energy</span><span class="tag t-policy">Policy</span></div>
+  <p>On Dec 11 the Colorado Public Utilities Commission approved Xcel Energy’s large-load tariff and lowered the threshold from 50 MW to 25 MW. Load added in steps counts cumulatively, so customers cannot stay below the threshold by growing in small increments. Large-load customers that do not take the resource optimization pathway pay an initial $2/MWh system optimization charge; advocates had sought $10/MWh. A working group of Commission staff, the Colorado Energy Office, the Utility Consumer Advocate and Xcel will decide which resources qualify for the clean transition pathway.</p>
+  <div class="why"><strong>Why it matters:</strong> Colorado has one of the lowest large-load thresholds in the US, and that threshold now applies alongside new moratoriums in the Denver metro area.</div>
+  <div class="src"><a href="https://mgrid.org/2026/12/14/colorado-regulators-approve-xcels-large-load-tariff-cut-the-threshold-to-25-mw-and-set-a-2-per-mwh-charge/" target="_blank" rel="noopener">Source →</a> (mGrid, Dec 14 (PUC vote Dec 11))</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">3</span><h2><a href="https://www.financialcontent.com/article/bizwire-2026-12-15-telehouse-canada-wins-editors-choice-data-center-project-of-the-year-at-2026-dcd-awards" target="_blank" rel="noopener">Canada: Telehouse Toronto retrofit wins DCD’s Project of the Year, pairing direct-to-chip cooling with Enwave’s deep-lake water cooling</a></h2></div>
+  <div class="tags"><span class="tag t-canada">Canada</span><span class="tag t-tech">Tech</span><span class="tag t-energy">Energy</span></div>
+  <p>Telehouse Canada’s downtown Toronto retrofit won the Editor’s Choice Data Center Project of the Year at the 2026 DCD Awards. It adds 5 MW of direct liquid-to-chip cooling, supporting up to 120 kW per rack, and ties into Enwave’s Deep Lake Water Cooling system for heat recovery. Telehouse reports cooling electricity down about 35% at the white-space level and PUE improved from 1.54 to 1.26. It also reports water use cut by more than 90%, or about 109,000 m³ a year, and more than 40 million kWh of recoverable heat a year.</p>
+  <div class="why"><strong>Why it matters:</strong> The project shows that an existing urban facility can be upgraded for AI-density racks with lake-water cooling, just as Toronto pauses new hyperscale builds.</div>
+  <div class="src"><a href="https://www.financialcontent.com/article/bizwire-2026-12-15-telehouse-canada-wins-editors-choice-data-center-project-of-the-year-at-2026-dcd-awards" target="_blank" rel="noopener">Source →</a> (Business Wire via FinancialContent, Dec 15)</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">4</span><h2><a href="https://canada.constructconnect.com/dcn/news/projects/2026/12/billions-in-data-centre-projects-on-hold-as-developers-await-policy-clarifications-experts" target="_blank" rel="noopener">Canada: Billions in Ontario data centre projects are on hold while developers wait for clear provincial rules, experts say</a></h2></div>
+  <div class="tags"><span class="tag t-canada">Canada</span><span class="tag t-policy">Policy</span><span class="tag t-build">Construction</span></div>
+  <p>At the Toronto Buildings Show, Core Data Centers’ Bill Henneberry said he is working on 10 to 15 deals. He said developers cannot get answers on how to secure power because Ontario’s process isn’t spelled out, and he warned that capital will move to Alberta if the province doesn’t act. Arcadis’ Adrian Sluga called Canada’s approvals fragmented, and CBRE’s Scott Harper said opposition rests on misunderstandings. Colliers counts 1,415 MW commissioned in Canada and at least 5.5 GW planned or under construction. Ontario’s Data Centre Playbook, released Nov 30, proposes higher rates for facilities above 1 MW.</p>
+  <div class="why"><strong>Why it matters:</strong> Ontario now has municipal moratoriums and an unclear provincial process at the same time, which risks pushing Canadian AI capacity west or south.</div>
+  <div class="src"><a href="https://canada.constructconnect.com/dcn/news/projects/2026/12/billions-in-data-centre-projects-on-hold-as-developers-await-policy-clarifications-experts" target="_blank" rel="noopener">Source →</a> (Daily Commercial News, Dec 16)</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">5</span><h2><a href="https://www.cnbc.com/2026/12/15/startup-raises-41-million-to-help-deploy-mini-data-centers.html" target="_blank" rel="noopener">Perimeter raises a $41M seed round to put GPU “inference hubs” in office buildings, hotels and warehouses using their spare power</a></h2></div>
+  <div class="tags"><span class="tag t-tech">Tech</span><span class="tag t-finance">Finance</span></div>
+  <p>Prelude Ventures led the round, with earlier support from Montauk Capital, which incubated the company. Perimeter fits GPU systems into existing buildings using their spare power and cooling, so it needs no new grid connection or greenfield construction. It pays building owners rent, sometimes shares revenue, and can supply hot water from its cooling systems. The company plans four buildings in four US markets by Q1 2027 and is targeting about 1 GW of US capacity within three years.</p>
+  <div class="why"><strong>Why it matters:</strong> Placing inference compute in existing urban buildings with spare power avoids the interconnection queue, which is now the industry’s tightest bottleneck.</div>
+  <div class="src"><a href="https://www.cnbc.com/2026/12/15/startup-raises-41-million-to-help-deploy-mini-data-centers.html" target="_blank" rel="noopener">Source →</a> (CNBC, Dec 15)</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">6</span><h2><a href="https://cryptobriefing.com/us-data-center-capacity-may-fall-short-of-ai-chip-demand-by-2030-deutsche-bank/" target="_blank" rel="noopener">Deutsche Bank warns US data centre capacity may fall short of AI chip demand by 2030 as power limits stall projects</a></h2></div>
+  <div class="tags"><span class="tag t-energy">Energy</span><span class="tag t-finance">Finance</span></div>
+  <p>Deutsche Bank research argues that the main AI bottleneck is moving from chip supply to data centre capacity, held back by power and grid connections. Coverage of the note says nearly 7 GW of planned US capacity has already been delayed or cancelled because of power shortages, and it projects a shortfall of more than 15 GW by the end of the decade. Other summaries of the same research cite a larger upper-bound gap of about 20 GW by 2030.</p>
+  <div class="why"><strong>Why it matters:</strong> If chips ship faster than powered halls are built, GPU rental prices rise and capital moves to developers that already have power secured.</div>
+  <div class="src"><a href="https://cryptobriefing.com/us-data-center-capacity-may-fall-short-of-ai-chip-demand-by-2030-deutsche-bank/" target="_blank" rel="noopener">Source →</a> (Crypto Briefing, Dec 14–15 (Deutsche Bank research))</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">7</span><h2><a href="https://www.sec.gov/Archives/edgar/data/1769628/000176962826000496/crwv-20261211.htm" target="_blank" rel="noopener">CoreWeave closes a $4.35B delayed-draw term loan to fund GPUs for a single customer contract</a></h2></div>
+  <div class="tags"><span class="tag t-finance">Finance</span></div>
+  <p>An 8-K filed Dec 14 shows that CoreWeave’s DDTL 4.5 facility totals $4.347B. Morgan Stanley is administrative agent, and MUFG and Morgan Stanley are lead arrangers. The facility funds GPU servers and infrastructure “primarily to finance capital expenditures required to perform a customer contract.” Loans price at SOFR plus 3.00%, can be drawn until Sept 30, 2027, and mature in Dec 2032. The debt is secured by the borrower’s assets, CoreWeave’s parent guarantee is limited to specified “bad acts,” and a 1.15x debt-service coverage covenant applies. Nasdaq separately said it will drop CoreWeave from the Nasdaq-100 on Dec 21.</p>
+  <div class="why"><strong>Why it matters:</strong> Contract-backed GPU debt at SOFR+300 shows that lenders are still funding the neocloud model even as public investors grow wary of it.</div>
+  <div class="src"><a href="https://www.sec.gov/Archives/edgar/data/1769628/000176962826000496/crwv-20261211.htm" target="_blank" rel="noopener">Source →</a> (SEC Form 8-K, Dec 14)</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">8</span><h2><a href="https://www.kfyrtv.com/2026/12/16/mandan-special-election-vote-large-scale-data-centers/" target="_blank" rel="noopener">Mandan, North Dakota votes about 80% in favour of banning data centres of 25 MW or more</a></h2></div>
+  <div class="tags"><span class="tag t-policy">Policy</span></div>
+  <p>Unofficial results from Tuesday’s special election show the measure passing with about 80% of the vote, with nearly 4,000 residents voting. A citizen petition with 500 signatures forced the election. The measure restricts data centres of 25 MW or more in the city. The developer behind Stark Power’s proposed 300 MW project had spent about $290,000 opposing it, and the mayor also opposed it. The canvassing board certifies the result on Dec 22.</p>
+  <div class="why"><strong>Why it matters:</strong> A lopsided result in an energy-producing state shows that local resistance now crosses party lines and can defeat a well-funded developer campaign.</div>
+  <div class="src"><a href="https://www.kfyrtv.com/2026/12/16/mandan-special-election-vote-large-scale-data-centers/" target="_blank" rel="noopener">Source →</a> (KFYR-TV, Dec 16)</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">9</span><h2><a href="https://finance.yahoo.com/energy/articles/lg-electronics-shares-idc-findings-073000465.html" target="_blank" rel="noopener">IDC survey of 153 US operators: 75% expect cooling capex to rise as 50–100 kW racks are set to double by 2028</a></h2></div>
+  <div class="tags"><span class="tag t-tech">Tech</span></div>
+  <p>In IDC’s AI Datacenter Energy Optimization Survey, sponsored by LG Electronics, 41% of US operators say air cooling is struggling or worse. 32% already use direct-to-chip liquid cooling, and another 19% plan to adopt it within 12 months. The share running 50–100 kW racks is expected to double from 24% to 48% by 2028. Half cite facility upgrade costs as the main barrier, and 72% are interested in or already use prefabricated or modular infrastructure. Only 9% report no community or legislative resistance.</p>
+  <div class="why"><strong>Why it matters:</strong> The data shows how quickly US facilities are moving to liquid cooling, and that opposition is now a planning factor for almost every operator.</div>
+  <div class="src"><a href="https://finance.yahoo.com/energy/articles/lg-electronics-shares-idc-findings-073000465.html" target="_blank" rel="noopener">Source →</a> (LG Electronics / IDC via PR Newswire, Dec 15 (vendor-sponsored))</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">10</span><h2><a href="https://www.globalbankingandfinance.com/exclusive-nscale-explored-ionic-digital-merger-recent-days/" target="_blank" rel="noopener">Nscale explored a reverse merger with Nasdaq-listed Ionic Digital to go public, but the talks collapsed</a></h2></div>
+  <div class="tags"><span class="tag t-finance">Finance</span></div>
+  <p>Reuters reported that Nscale, the Nvidia-backed AI cloud company, considered combining with Ionic Digital to get a faster listing and fresh cash before the talks ended. Ionic has about $561M in cash, no debt, and a Texas site leased to Nscale for $1.95B over 126 months. Nscale lost $1.69B in the first nine months of 2026, holds $3.6B in cash against $5.5B in debt, and has put its $45B West Virginia campus on hold. Nscale said the idea “was simply an idea brought to us by bankers.”</p>
+  <div class="why"><strong>Why it matters:</strong> Nscale’s search for funding is the clearest sign of financing stress among neoclouds, and it puts at risk the Anthropic-anchored Monarch campus.</div>
+  <div class="src"><a href="https://www.globalbankingandfinance.com/exclusive-nscale-explored-ionic-digital-merger-recent-days/" target="_blank" rel="noopener">Source →</a> (Reuters via Global Banking & Finance, Dec 14)</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">11</span><h2><a href="https://www.datacenterknowledge.com/data-center-construction/texas-firms-eye-data-center-upside-amid-cost-pressures" target="_blank" rel="noopener">Texas has 31 large AI campuses under construction, more than Virginia, Georgia and Oklahoma combined, as contractors compete for electricians</a></h2></div>
+  <div class="tags"><span class="tag t-build">Construction</span></div>
+  <p>Metro Colo Advisory counts 31 large AI campuses under construction in Texas. Turner &amp; Townsend puts Dallas build costs at $10.51/W, compared with $15.01/W in Silicon Valley. Only about a quarter of North American respondents to its survey said contractor capacity is sufficient. Metro Colo says contractors are “all hiring from the same short list of electricians.” It also counts $1.14 trillion in future payments on signed but not-yet-started leases at Microsoft, Meta, Oracle and Alphabet. The Texas PUC takes up ERCOT’s Batch Zero audit on Dec 17.</p>
+  <div class="why"><strong>Why it matters:</strong> Texas has a large cost advantage, but its labour pool and grid queue will decide how much of that $1.14T lease backlog gets built.</div>
+  <div class="src"><a href="https://www.datacenterknowledge.com/data-center-construction/texas-firms-eye-data-center-upside-amid-cost-pressures" target="_blank" rel="noopener">Source →</a> (Data Center Knowledge, Dec 15)</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">12</span><h2><a href="https://www.datacenterfrontier.com/hyperscale/article/55424810/robert-krafts-16-billion-data-center-and-the-limits-of-corporate-goodwill" target="_blank" rel="noopener">Kraft Group’s $16.75B, 900 MW campus in Sutton, Massachusetts faces a Jan 4 town vote on a moratorium and a ban</a></h2></div>
+  <div class="tags"><span class="tag t-build">Construction</span><span class="tag t-policy">Policy</span></div>
+  <p>The Kraft family’s UGPG proposes ten buildings of about 90 MW each on its Unified Parkway industrial land south of Worcester, with a first 180 MW phase targeted for 2029. At a Special Town Meeting on Jan 4, residents will vote on a moratorium through Aug 16, 2028 and on a citizen-sponsored townwide prohibition.</p>
+  <div class="why"><strong>Why it matters:</strong> It would be New England’s largest data centre project, and a town-meeting vote could decide it.</div>
+  <div class="src"><a href="https://www.datacenterfrontier.com/hyperscale/article/55424810/robert-krafts-16-billion-data-center-and-the-limits-of-corporate-goodwill" target="_blank" rel="noopener">Source →</a> (Data Center Frontier, Dec 14)</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">13</span><h2><a href="https://commondreams.org/news/corporate-democrat-data-center" target="_blank" rel="noopener">Centrist Democratic group New Democracy plans an $11M ad campaign promoting data centres as job creators</a></h2></div>
+  <div class="tags"><span class="tag t-policy">Policy</span></div>
+  <p>The New York Times reported that New Democracy, an affiliate of the Progressive Policy Institute, will run an $11 million campaign to shape the Democratic Party’s AI debate ahead of the presidential race. The campaign runs against strong public opposition. An August Embold Research poll found 75% of Americans oppose AI data centres in their area, and in the 2026 midterms voters approved 98% of ballot measures limiting data centre construction.</p>
+  <div class="why"><strong>Why it matters:</strong> Democrats are now split on data centres, which complicates the party’s 2028 message and federal moratorium proposals.</div>
+  <div class="src"><a href="https://commondreams.org/news/corporate-democrat-data-center" target="_blank" rel="noopener">Source →</a> (Common Dreams, Dec 15 (citing The New York Times))</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">14</span><h2><a href="https://www.denvergazette.com/2026/12/15/adams-county-passes-temporary-data-center-moratorium/" target="_blank" rel="noopener">Adams County, Colorado imposes a nine-month data centre moratorium until Sept 1, 2027</a></h2></div>
+  <div class="tags"><span class="tag t-policy">Policy</span></div>
+  <p>Commissioners voted unanimously to stop accepting data centre applications and granting land-use approvals in unincorporated Adams County while they write comprehensive rules. Accessory data centres serving offices, banks, hospitals or research facilities are exempt. A Nov 17 code overhaul had made data centres a conditional use in all industrial districts with a 100-acre minimum. The county has no data centres and no pending applications.</p>
+  <div class="why"><strong>Why it matters:</strong> The Denver metro area, including Aurora, where AWS and Microsoft are assembling sites, is tightening rules just as Colorado’s new tariff takes effect.</div>
+  <div class="src"><a href="https://www.denvergazette.com/2026/12/15/adams-county-passes-temporary-data-center-moratorium/" target="_blank" rel="noopener">Source →</a> (Denver Gazette, Dec 15)</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">15</span><h2><a href="https://www.rockfordnewsfirst.com/2026/12/15/rockford-city-council-approves-data-center-zoning-regulations-after-protest/" target="_blank" rel="noopener">Rockford, Illinois approves data centre zoning rules 12–2 as Microsoft weighs a south-side site</a></h2></div>
+  <div class="tags"><span class="tag t-policy">Policy</span></div>
+  <p>After No Data Centers Rockford marched to City Hall, the council rejected a 45-day delay for an outside environmental review and passed the amendments. The new rules don’t apply to property under contract to Monarch Energy. Microsoft, which is evaluating a site under existing annexation agreements, has said it will comply. Aldermen are still pushing for decommissioning bonds and special-use permits.</p>
+  <div class="why"><strong>Why it matters:</strong> Midwestern cities are choosing to regulate rather than ban data centres, which keeps hyperscaler sites viable but subject to conditions.</div>
+  <div class="src"><a href="https://www.rockfordnewsfirst.com/2026/12/15/rockford-city-council-approves-data-center-zoning-regulations-after-protest/" target="_blank" rel="noopener">Source →</a> (Rockford News First, Dec 15)</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">16</span><h2><a href="https://www.wjhg.com/2026/12/16/data-centers-hold-bay-county/" target="_blank" rel="noopener">Florida’s Bay County extends its data centre pause from six months to a year</a></h2></div>
+  <div class="tags"><span class="tag t-policy">Policy</span></div>
+  <p>Commissioners voted to extend the pause. The county will not consider data centre proposals for at least six months while its Planning and Zoning Board studies the issue and reports back. “We need the six months to do homework,” said District 1 Commissioner Daniel Raffield.</p>
+  <div class="why"><strong>Why it matters:</strong> Florida’s Panhandle is joining the state’s growing list of county pauses, which narrows site options in the Southeast.</div>
+  <div class="src"><a href="https://www.wjhg.com/2026/12/16/data-centers-hold-bay-county/" target="_blank" rel="noopener">Source →</a> (WJHG, Dec 15)</div>
+</div>
+<footer>
+  Compiled by Claude · Sources: WYPR, mGrid, Business Wire, Daily Commercial News, CNBC, Crypto Briefing, SEC EDGAR, KFYR-TV, LG Electronics/IDC (PR Newswire), Reuters via Global Banking &amp; Finance, Data Center Knowledge, Data Center Frontier, Common Dreams, Denver Gazette, Rockford News First, WJHG · Story dates Dec 11 to Dec 16, 2026. Stories already in this week’s earlier reports were left out. We published 16 well-sourced stories rather than padding the list to 20.<br>
+  Ranking weighted toward: new technology · energy and power deals · Canadian news · general importance. Two Canadian stories are included (Telehouse Toronto’s retrofit and the Ontario approvals backlog).
+</footer>
+</div>
+<script>
+(function(){
+  var bar=document.getElementById('catfilter');
+  if(!bar)return;
+  bar.addEventListener('click',function(e){
+    var b=e.target.closest('button');if(!b)return;
+    bar.querySelectorAll('button').forEach(function(x){x.classList.remove('active')});
+    b.classList.add('active');
+    var cat=b.getAttribute('data-cat');
+    document.querySelectorAll('.card').forEach(function(c){
+      if(cat==='all'){c.style.display='';return;}
+      var tags=Array.prototype.map.call(c.querySelectorAll('.tag'),function(t){return t.textContent.trim()});
+      c.style.display=tags.indexOf(cat)>=0?'':'none';
+    });
+  });
+})();
+</script>
+<script>
+(function(){
+  var w=document.getElementById('briefaudio');
+  if(!w)return;
+  var a=w.querySelector('audio'),btn=w.querySelector('.pbtn'),
+      track=w.querySelector('.ptrack'),fill=w.querySelector('.pfill'),
+      time=w.querySelector('.ptime'),rate=w.querySelector('.prate');
+  var rates=[1,1.25,1.5,2],ri=0;
+  function fmt(s){if(!isFinite(s))return'0:00';s=Math.floor(s);return Math.floor(s/60)+':'+('0'+s%60).slice(-2);}
+  function upd(){fill.style.width=(a.duration?100*a.currentTime/a.duration:0)+'%';
+    time.textContent=fmt(a.currentTime)+' / '+fmt(a.duration);}
+  a.addEventListener('error',function(){
+    w.innerHTML='<span style="font-size:12.5px;color:#8b949e">Audio unavailable</span>';});
+  btn.addEventListener('click',function(){a.paused?a.play():a.pause();});
+  a.addEventListener('play',function(){btn.textContent='\u275A\u275A';});
+  a.addEventListener('pause',function(){btn.textContent='\u25B6';});
+  a.addEventListener('ended',function(){btn.textContent='\u25B6';a.currentTime=0;});
+  a.addEventListener('timeupdate',upd);
+  a.addEventListener('loadedmetadata',upd);
+  track.addEventListener('click',function(e){
+    var r=track.getBoundingClientRect();
+    if(a.duration)a.currentTime=a.duration*(e.clientX-r.left)/r.width;});
+  rate.addEventListener('click',function(){ri=(ri+1)%rates.length;a.playbackRate=rates[ri];
+    rate.textContent=rates[ri]+'\u00D7';});
+})();
+</script>
+</body>
+</html>
