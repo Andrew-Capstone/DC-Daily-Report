@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Data Centre Daily Report — December 20, 2026</title>
+<style>
+  :root{
+    --bg:#0d1117; --card:#161b22; --card-hover:#1c2330; --border:#2d333b;
+    --text:#e6edf3; --muted:#8b949e; --accent:#58a6ff; --gold:#d4a72c;
+    --energy:#3fb950; --canada:#f85149; --tech:#a371f7; --policy:#d29922; --build:#58a6ff; --finance:#39c5cf;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.55;padding:32px 20px 60px}
+  .wrap{max-width:860px;margin:0 auto}
+  header{margin-bottom:28px;border-bottom:1px solid var(--border);padding-bottom:20px}
+  .kicker{color:var(--accent);font-size:13px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;margin-bottom:6px}
+  h1{font-size:28px;font-weight:700;margin-bottom:4px}
+  .date{color:var(--muted);font-size:15px}
+  .summary{background:var(--card);border:1px solid var(--border);border-left:3px solid var(--accent);border-radius:8px;padding:16px 20px;margin-bottom:28px;font-size:15px;color:#c9d1d9}
+  .card{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:20px 22px;margin-bottom:14px;transition:background .15s}
+  .card:hover{background:var(--card-hover)}
+  .card-top{display:flex;align-items:baseline;gap:12px;margin-bottom:8px;flex-wrap:wrap}
+  .rank{font-size:22px;font-weight:800;color:var(--gold);min-width:34px}
+  .card h2{font-size:17px;font-weight:650;flex:1}
+  .card h2 a{color:var(--text);text-decoration:none}
+  .card h2 a:hover{color:var(--accent)}
+  .tags{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px;margin-left:46px}
+  .tag{font-size:11px;font-weight:600;padding:2px 9px;border-radius:20px;letter-spacing:.3px}
+  .t-energy{background:rgba(63,185,80,.15);color:var(--energy)}
+  .t-canada{background:rgba(248,81,73,.15);color:var(--canada)}
+  .t-tech{background:rgba(163,113,247,.15);color:var(--tech)}
+  .t-policy{background:rgba(210,153,34,.15);color:var(--policy)}
+  .t-build{background:rgba(88,166,255,.15);color:var(--build)}
+  .t-finance{background:rgba(57,197,207,.15);color:var(--finance)}
+  .card p{margin-left:46px;font-size:14.5px;color:#c9d1d9;margin-bottom:8px}
+  .why{margin-left:46px;font-size:13.5px;color:var(--muted)}
+  .why strong{color:var(--gold);font-weight:600}
+  .src{margin-left:46px;margin-top:10px;font-size:13px}
+  .src a{color:var(--accent);text-decoration:none}
+  .src a:hover{text-decoration:underline}
+  footer{margin-top:36px;color:var(--muted);font-size:12.5px;text-align:center;border-top:1px solid var(--border);padding-top:18px}
+</style>
+
+<style>
+#catfilter{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:24px}
+#catfilter .flabel{font-size:12px;color:#8b949e;margin-right:2px}
+.fbtn{font-size:12px;font-weight:600;padding:4px 12px;border-radius:20px;letter-spacing:.3px;border:1px solid transparent;cursor:pointer;font-family:inherit}
+.fbtn:hover{filter:brightness(1.25)}
+.fbtn.active{border-color:currentColor}
+.fbtn-all{background:rgba(88,166,255,.15);color:#58a6ff}
+</style>
+<style>
+#briefaudio{display:flex;align-items:center;gap:12px;margin-top:14px;padding:8px 12px;
+background:#0d1117;border:1px solid #2d333b;border-radius:8px}
+#briefaudio .pbtn{width:34px;height:34px;border-radius:50%;border:none;cursor:pointer;flex:none;
+background:rgba(88,166,255,.15);color:#58a6ff;font-size:13px;font-family:inherit}
+#briefaudio .pbtn:hover{filter:brightness(1.3)}
+#briefaudio .ptrack{flex:1;height:6px;border-radius:3px;background:#2d333b;cursor:pointer;position:relative}
+#briefaudio .pfill{height:100%;width:0%;border-radius:3px;background:#58a6ff}
+#briefaudio .ptime{font-size:12px;color:#8b949e;min-width:72px;text-align:right;font-variant-numeric:tabular-nums}
+#briefaudio .prate{border:1px solid #2d333b;background:none;color:#8b949e;font-size:11.5px;font-weight:600;
+padding:3px 8px;border-radius:12px;cursor:pointer;font-family:inherit;flex:none}
+#briefaudio .prate:hover{color:#58a6ff;border-color:#58a6ff}
+</style>
+</head>
+
+<body>
+<nav style="max-width:860px;margin:0 auto 24px;display:flex;gap:18px;font-size:14px;
+  border-bottom:1px solid #2d333b;padding-bottom:12px;flex-wrap:wrap">
+  <a href="../index.html" style="color:#8b949e;text-decoration:none">Today</a>
+  <a href="../archive.html" style="color:#58a6ff;text-decoration:none;font-weight:600">Daily Archive</a>
+  <a href="../weekly/index.html" style="color:#8b949e;text-decoration:none">Weekly</a>
+  <a href="../monthly/index.html" style="color:#8b949e;text-decoration:none">Monthly</a>
+</nav>
+<div class="wrap">
+<header>
+  <div class="kicker">Data Centre Daily Report</div>
+  <h1>Top 15 Stories</h1>
+  <div class="date">Sunday, December 20, 2026 · North America focus · 15 verified stories</div>
+</header>
+<div class="summary">
+  <strong>Morning brief:</strong> Technology leads a quieter Sunday edition. UL certified Eaton’s NeoCore as the first medium-voltage solid-state transformer under its AI data centre power program, an important step toward 800-volt DC racks. STMicroelectronics signed a second multibillion-dollar deal to supply AWS with indium phosphide lasers for AI optics. In Canada, N.B. Power says 11 data centre projects from seven companies are proposed across six New Brunswick communities, after first citing requests of about 1,400 MW. On power, Core Scientific started building its Texas campus for AMD after ERCOT approved 431 MW as base load, while ERCOT plans to push Batch Zero study results back to October 2027. Goldman Sachs now expects about 92 GW of US data centre capacity by the end of 2027 and 52 GW of additions in 2028. TeraWulf delivered 168 MW for Anthropic in New York in under a year. On policy, Ohio sent Gov. DeWine a bill tying tax breaks to power offsets, Loudoun County rejected a substation needed for Stack’s campus, and New Jersey residents are suing over on-site gas generators. Lansing (NY), Union (OH) and Santa Clara (CA) are all testing local limits.
+<div id="briefaudio"><button class="pbtn" aria-label="Play">▶</button><div class="ptrack"><div class="pfill"></div></div><span class="ptime">0:00 / 0:00</span><button class="prate" aria-label="Playback speed">1×</button><audio preload="metadata" src="../audio/2026-12-20.mp3"></audio></div></div>
+<div id="catfilter"><span class="flabel">Filter:</span><button class="fbtn fbtn-all active" data-cat="all">All</button><button class="fbtn tag t-tech" data-cat="Tech">Tech</button><button class="fbtn tag t-energy" data-cat="Energy">Energy</button><button class="fbtn tag t-finance" data-cat="Finance">Finance</button><button class="fbtn tag t-canada" data-cat="Canada">Canada</button><button class="fbtn tag t-policy" data-cat="Policy">Policy</button><button class="fbtn tag t-build" data-cat="Construction">Construction</button></div>
+<div class="card">
+  <div class="card-top"><span class="rank">1</span><h2><a href="https://www.ul.com/news/ul-solutions-certifies-first-medium-voltage-solid-state-transformer-under-ai-data-center-0" target="_blank" rel="noopener">UL certifies Eaton’s NeoCore, the first medium-voltage solid-state transformer cleared under its AI data centre power program</a></h2></div>
+  <div class="tags"><span class="tag t-tech">Tech</span><span class="tag t-energy">Energy</span></div>
+  <p>UL Solutions certified Eaton’s NeoCore medium-voltage solid-state transformer platform to the 6th edition of UL 2877. It is the first MV solid-state transformer UL has certified to that standard and the first product through its new program for emerging AI data centre power equipment. It is also the first power distribution product certified with liquid immersion cooling, and the updated standard is referenced in the US National Electrical Code.</p>
+  <div class="why"><strong>Why it matters:</strong> Code-recognized certification removes a key barrier for inspectors to approve solid-state transformers, which are central to the 800 VDC power designs coming for AI racks.</div>
+  <div class="src"><a href="https://www.ul.com/news/ul-solutions-certifies-first-medium-voltage-solid-state-transformer-under-ai-data-center-0" target="_blank" rel="noopener">Source →</a> (UL Solutions, Dec 16)</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">2</span><h2><a href="https://www.unite.ai/stmicroelectronics-to-supply-inp-lasers-for-aws-ai-data-centers/" target="_blank" rel="noopener">STMicroelectronics signs a second multibillion-dollar deal to supply AWS with indium phosphide lasers for AI data centre optics</a></h2></div>
+  <div class="tags"><span class="tag t-tech">Tech</span><span class="tag t-finance">Finance</span></div>
+  <p>ST will develop and supply indium phosphide continuous-wave lasers at scale for the optical interconnects in AWS’s AI data centres. AWS gets warrants for up to 13.6 million ST shares at $40.7966, vesting as it buys lasers, over seven years. To build capacity, ST is acquiring laser technology from France’s Almae Technologies and preparing high-volume production in Tours. The contract value was not disclosed.</p>
+  <div class="why"><strong>Why it matters:</strong> Optical links are becoming a bottleneck in AI clusters, and AWS is locking in laser supply the way hyperscalers locked in GPUs.</div>
+  <div class="src"><a href="https://www.unite.ai/stmicroelectronics-to-supply-inp-lasers-for-aws-ai-data-centers/" target="_blank" rel="noopener">Source →</a> (Unite.AI, Dec 16)</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">3</span><h2><a href="https://energynow.ca/2026/12/11-data-centres-proposed-for-several-locations-in-new-brunswick-n-b-power-says/" target="_blank" rel="noopener">Canada: N.B. Power says 11 data centre projects from seven companies are proposed across six New Brunswick communities</a></h2></div>
+  <div class="tags"><span class="tag t-canada">Canada</span><span class="tag t-energy">Energy</span><span class="tag t-policy">Policy</span></div>
+  <p>N.B. Power first cited 12 grid applications needing 1,400 MW, then revised the count to 11 without giving a new power figure. Four are in Lorneville in west Saint John and three in Miramichi; the others are in Bathurst, Fredericton, St. Stephen and Saint-André. The utility says the requests are at the feasibility stage and are “not finalized agreements.” Most municipalities said they did not know about the projects, and Green Party Leader Megan Mitton repeated her call for a moratorium.</p>
+  <div class="why"><strong>Why it matters:</strong> Requests of about 1,400 MW would be several times the 400 MW of new capacity N.B. Power says the province needs by 2028.</div>
+  <div class="src"><a href="https://energynow.ca/2026/12/11-data-centres-proposed-for-several-locations-in-new-brunswick-n-b-power-says/" target="_blank" rel="noopener">Source →</a> (EnergyNow / CBC News, Dec 18)</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">4</span><h2><a href="https://www.datacenterfrontier.com/machine-learning/article/55421340/core-scientific-starts-work-on-texas-ai-data-center-campus-for-amd" target="_blank" rel="noopener">Core Scientific starts building its Hunt County, Texas campus for AMD after ERCOT approves 431 MW as base load</a></h2></div>
+  <div class="tags"><span class="tag t-build">Construction</span><span class="tag t-energy">Energy</span></div>
+  <p>Core Scientific has begun construction in Hunt County, where AMD leases 110 MW of IT capacity. ERCOT approved the site’s planned 431 MW load as base load under Batch Zero, though it is not yet energized. A state filing puts the first 341,326 sq ft building at $1.3 billion, with completion in September 2028. Core Scientific says it will finish exiting bitcoin mining by year-end and plans project bonds in early 2027.</p>
+  <div class="why"><strong>Why it matters:</strong> Another former bitcoin miner is turning its power position into a chipmaker-backed AI campus, one of the first to clear ERCOT’s new process.</div>
+  <div class="src"><a href="https://www.datacenterfrontier.com/machine-learning/article/55421340/core-scientific-starts-work-on-texas-ai-data-center-campus-for-amd" target="_blank" rel="noopener">Source →</a> (Data Center Frontier, Dec 18)</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">5</span><h2><a href="https://www.aninews.in/news/business/us-data-center-power-capacity-likely-to-rise-by-28-gw-in-2027-goldman-sachs20261219091131/" target="_blank" rel="noopener">Goldman Sachs raises its outlook to 92 GW of US data centre capacity by end-2027 and sees 52 GW of additions in 2028</a></h2></div>
+  <div class="tags"><span class="tag t-energy">Energy</span><span class="tag t-finance">Finance</span></div>
+  <p>Goldman Sachs Research now expects US data centre power capacity to reach about 92 GW by the end of 2027, up from its earlier 90 GW estimate, after a 28 GW rise next year. Current schedules point to 52 GW of new capacity in 2028, with Virginia and Texas making up 36% and PJM, ERCOT and MISO 68%. Data centres added about 9 GW of demand in the year to August 2026, more than a third of US power demand growth. The bank flags local opposition and post-midterm policy changes as the main risks.</p>
+  <div class="why"><strong>Why it matters:</strong> These figures feed straight into utility planning and capacity markets, which are already under strain in PJM and ERCOT.</div>
+  <div class="src"><a href="https://www.aninews.in/news/business/us-data-center-power-capacity-likely-to-rise-by-28-gw-in-2027-goldman-sachs20261219091131/" target="_blank" rel="noopener">Source →</a> (ANI, Dec 19)</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">6</span><h2><a href="https://datacenterdynamics.com/en/news/ercot-pushes-texas-data-center-grid-connection-study-results-back-to-october-2027" target="_blank" rel="noopener">ERCOT plans to push Batch Zero large-load study results back six months, to October 2027</a></h2></div>
+  <div class="tags"><span class="tag t-energy">Energy</span><span class="tag t-policy">Policy</span></div>
+  <p>ERCOT set out plans to delay publication of its Batch Zero large-load interconnection study results by six months, to October 2027. Batch Zero was created to handle a queue that ERCOT said held about 474,000 MW of large loads, roughly 90% of them data centres and crypto miners. Studies were paused in August after Gov. Abbott ordered a statewide audit.</p>
+  <div class="why"><strong>Why it matters:</strong> Projects without confirmed base-load status face another half-year of uncertainty about when they can connect to the Texas grid.</div>
+  <div class="src"><a href="https://datacenterdynamics.com/en/news/ercot-pushes-texas-data-center-grid-connection-study-results-back-to-october-2027" target="_blank" rel="noopener">Source →</a> (DatacenterDynamics, Dec 2026)</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">7</span><h2><a href="https://investors.terawulf.com/news-events/press-releases/detail/151/terawulf-delivers-168-mw-ai-data-center-at-lake-mariner-increasing-average-annual-run-rate-lease-revenue-to-approximately-500-million" target="_blank" rel="noopener">TeraWulf delivers the 168 MW CB-4 building at Lake Mariner, New York, for Anthropic in under 12 months</a></h2></div>
+  <div class="tags"><span class="tag t-build">Construction</span><span class="tag t-finance">Finance</span></div>
+  <p>TeraWulf completed CB-4, four 42 MW data halls that run Anthropic workloads under Fluidstack leases, less than a year after vertical construction began. It says the building came within its guidance of $8 million to $10 million per critical IT MW and adds about $320 million in yearly contracted rent. Lake Mariner now has 270 MW earning revenue, and CB-5 (168 MW) is due by the end of Q1 2027. The milestones unlock another $1.2 billion of Google credit support.</p>
+  <div class="why"><strong>Why it matters:</strong> Delivering 168 MW in under a year at a disclosed cost per MW gives the market a rare benchmark for AI build speed and cost.</div>
+  <div class="src"><a href="https://investors.terawulf.com/news-events/press-releases/detail/151/terawulf-delivers-168-mw-ai-data-center-at-lake-mariner-increasing-average-annual-run-rate-lease-revenue-to-approximately-500-million" target="_blank" rel="noopener">Source →</a> (TeraWulf, Dec 16)</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">8</span><h2><a href="https://www.wvxu.org/ohio-news/2026-12-17/ohio-bill-that-regulates-data-centers-locks-in-tax-breaks-off-to-dewine" target="_blank" rel="noopener">Ohio sends DeWine a data centre bill that ties tax breaks to power offsets and voids local NDAs</a></h2></div>
+  <div class="tags"><span class="tag t-policy">Policy</span><span class="tag t-finance">Finance</span></div>
+  <p>Ohio’s Senate passed HB 646 21–11, and before 4 a.m. Thursday the House passed a new version, HB 176, 53–40. The bill makes a 50% sales tax break automatic for facilities that offset their electricity use or locate on brownfields, former mines or vacant sites. It caps county property tax abatements at 50% and makes existing NDAs unenforceable. DeWine has 10 days to sign or veto it, and incoming Gov. Amy Acton has called for a conditional moratorium.</p>
+  <div class="why"><strong>Why it matters:</strong> One of the biggest data centre markets in the Midwest would make tax breaks depend on bringing your own power.</div>
+  <div class="src"><a href="https://www.wvxu.org/ohio-news/2026-12-17/ohio-bill-that-regulates-data-centers-locks-in-tax-breaks-off-to-dewine" target="_blank" rel="noopener">Source →</a> (WVXU / Statehouse News Bureau, Dec 17)</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">9</span><h2><a href="https://www.datacenterdigest.net/loudoun-supervisors-reject-substation-needed-for-stacks-144mw-data-center-campus/" target="_blank" rel="noopener">Loudoun supervisors reject a 300 MW NOVEC substation needed for Stack’s 144 MW Brambleton campus</a></h2></div>
+  <div class="tags"><span class="tag t-energy">Energy</span><span class="tag t-policy">Policy</span></div>
+  <p>Loudoun County’s Board of Supervisors voted 7–1–1 to uphold the Planning Commission’s denial of the 300 MW substation, after residents objected to how close it would be to homes and how it would look. Stack’s planned two-building, 144 MW campus already has conditional site plan approval, and Stack has sued to get the substation and site plan approved. The vote came less than a month after the county paused legislative approvals for data centres and substations for up to 12 months.</p>
+  <div class="why"><strong>Why it matters:</strong> Northern Virginia, the world’s largest data centre market, is now blocking the grid connections new campuses depend on.</div>
+  <div class="src"><a href="https://www.datacenterdigest.net/loudoun-supervisors-reject-substation-needed-for-stacks-144mw-data-center-campus/" target="_blank" rel="noopener">Source →</a> (Data Center Digest, Dec 17 (via DCD))</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">10</span><h2><a href="https://www.datacenterdigest.net/microsoft-linked-data-centers-in-new-jersey-and-france-draw-lawsuits/" target="_blank" rel="noopener">Vineland, New Jersey residents sue Nebius, Microsoft and DataOne over noise from 62 on-site gas generators</a></h2></div>
+  <div class="tags"><span class="tag t-energy">Energy</span><span class="tag t-policy">Policy</span></div>
+  <p>A class action filed Dec 2 alleges noise and vibration from the gas-powered generators at the DataOne campus. The campus is being built for Nebius under its $17.4 billion GPU deal with Microsoft and is planned at 300 MW. By June 2026, 62 temporary generators were running there; they are meant to be replaced by permanent fuel cells. The suit seeks compensation and noise reductions.</p>
+  <div class="why"><strong>Why it matters:</strong> The bridge power that lets AI campuses open early is starting to bring legal liability for operators and their hyperscale customers.</div>
+  <div class="src"><a href="https://www.datacenterdigest.net/microsoft-linked-data-centers-in-new-jersey-and-france-draw-lawsuits/" target="_blank" rel="noopener">Source →</a> (Data Center Digest, Dec 18 (via DCD))</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">11</span><h2><a href="https://finance.yahoo.com/technology/articles/chinese-shipments-keep-arriving-ohio-001000244.html" target="_blank" rel="noopener">Hunterbrook: more than 10,000 tonnes of Chinese modular data centre gear has arrived at SoftBank’s Lordstown, Ohio site</a></h2></div>
+  <div class="tags"><span class="tag t-policy">Policy</span><span class="tag t-build">Construction</span></div>
+  <p>Hunterbrook Media matched more than 830 modular data centre units to the former Foxconn site, which is owned by SoftBank’s Crescent Dune. Shipping records list SkyVault AI as the recipient and link the containers to a subsidiary of a Pentagon-designated Chinese military company. Lordstown has banned new data centre construction through the end of 2026. The report notes that the allegations do not show the shipments broke any law.</p>
+  <div class="why"><strong>Why it matters:</strong> Expect more scrutiny of where AI infrastructure hardware comes from as export controls and national security reviews tighten.</div>
+  <div class="src"><a href="https://finance.yahoo.com/technology/articles/chinese-shipments-keep-arriving-ohio-001000244.html" target="_blank" rel="noopener">Source →</a> (Yahoo Finance, Dec 19)</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">12</span><h2><a href="https://www.reuters.com/business/retail-consumer/nvidia-offers-amazon-up-year-pay-ai-chips-ft-reports-2026-12-15/" target="_blank" rel="noopener">Nvidia reportedly offers Amazon up to a year to pay for some advanced AI chips</a></h2></div>
+  <div class="tags"><span class="tag t-finance">Finance</span><span class="tag t-tech">Tech</span></div>
+  <p>The Financial Times reported that Nvidia offered Amazon up to a year to pay for certain advanced GPUs. Reuters said it could not independently verify the report. The terms add to a pattern of vendor financing in the AI buildout, alongside Oracle’s disclosed supplier loan and Nvidia’s reported role in Anthropic’s chip financing.</p>
+  <div class="why"><strong>Why it matters:</strong> Chipmakers lending to customers spreads AI build-out risk onto supplier balance sheets.</div>
+  <div class="src"><a href="https://www.reuters.com/business/retail-consumer/nvidia-offers-amazon-up-year-pay-ai-chips-ft-reports-2026-12-15/" target="_blank" rel="noopener">Source →</a> (Reuters, Dec 15)</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">13</span><h2><a href="https://ithacavoice.org/2026/12/lansings-data-center-ban-was-rescinded-now-town-officials-are-reconsidering-a-moratorium/" target="_blank" rel="noopener">Lansing, New York rescinds its data centre ban after a TeraWulf-backed petition, then turns to a moratorium</a></h2></div>
+  <div class="tags"><span class="tag t-policy">Policy</span></div>
+  <p>The Lansing Town Board voted 4–1 to rescind the zoning ban on data centres and crypto mining. A verified petition with 71 signatures, introduced by TeraWulf, triggered a supermajority requirement that the ban’s original 3–2 vote did not meet. The board told its attorneys to draft moratorium language within about two months, possibly aligned with Gov. Hochul’s statewide hyperscale moratorium.</p>
+  <div class="why"><strong>Why it matters:</strong> Developers are using procedural tools to overturn local bans, and towns are answering with moratoriums.</div>
+  <div class="src"><a href="https://ithacavoice.org/2026/12/lansings-data-center-ban-was-rescinded-now-town-officials-are-reconsidering-a-moratorium/" target="_blank" rel="noopener">Source →</a> (Ithaca Voice, Dec 17)</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">14</span><h2><a href="https://dayton247now.com/news/local/union-council-advances-180-day-data-center-moratorium-sets-charter-vote-timeline" target="_blank" rel="noopener">Union, Ohio advances a 180-day data centre moratorium as Panattoni says its project is already vested</a></h2></div>
+  <div class="tags"><span class="tag t-policy">Policy</span><span class="tag t-build">Construction</span></div>
+  <p>At a tense special meeting, Union’s council moved ahead with a 180-day moratorium and a special election on a charter amendment. Panattoni Data Centers president Adam Kramer said the company has an approved site plan and grading permit, that its industrial zoning allows data centres by right, and that earthmoving was set to begin Friday. Residents raised concerns that Panattoni could sue if the moratorium passes.</p>
+  <div class="why"><strong>Why it matters:</strong> It is a test of whether late moratoriums can stop projects that already have permits.</div>
+  <div class="src"><a href="https://dayton247now.com/news/local/union-council-advances-180-day-data-center-moratorium-sets-charter-vote-timeline" target="_blank" rel="noopener">Source →</a> (Dayton 24/7 Now, Dec 18)</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">15</span><h2><a href="https://santaclaranews.org/2026/12/16/council-votes-4-3-to-consider-data-center-moratorium-jain-dozes-off-during-vote/" target="_blank" rel="noopener">Santa Clara, California, a major Silicon Valley data centre hub, votes 4–3 to consider a 45-day moratorium</a></h2></div>
+  <div class="tags"><span class="tag t-policy">Policy</span></div>
+  <p>Santa Clara’s council voted 4–3 only to put a proposed 45-day pause on new data centre development on a future agenda. The city attorney said adopting it needs six of seven votes under state law. Data centres brought the city’s General Fund $35.2 million last fiscal year, about 9% of the total.</p>
+  <div class="why"><strong>Why it matters:</strong> Even long-time data centre hubs that rely on the revenue are now debating pauses.</div>
+  <div class="src"><a href="https://santaclaranews.org/2026/12/16/council-votes-4-3-to-consider-data-center-moratorium-jain-dozes-off-during-vote/" target="_blank" rel="noopener">Source →</a> (Santa Clara News, Dec 16)</div>
+</div>
+<footer>
+  Compiled by Claude · Sources: UL Solutions, Unite.AI, EnergyNow/CBC News, Data Center Frontier, ANI, DatacenterDynamics, TeraWulf, WVXU/Statehouse News Bureau, Data Center Digest, Yahoo Finance/Hunterbrook, Reuters, Ithaca Voice, Dayton 24/7 Now, Santa Clara News · Story dates Dec 15 to Dec 19, 2026. Only 15 stories are included because there was little new weekend news. Stories already in this week’s earlier reports (for example EverWind’s Point Tupper contract, CoreWeave’s Indiantown campus, Meta’s Louisiana gas approval and Anthropic’s chip loan) were left out rather than repeated.<br>
+  Ranking weighted toward: new technology · energy and power deals · Canadian news · general importance. One Canadian story is included (New Brunswick’s 11 proposed data centres).
+</footer>
+</div>
+<script>
+(function(){
+  var bar=document.getElementById('catfilter');
+  if(!bar)return;
+  bar.addEventListener('click',function(e){
+    var b=e.target.closest('button');if(!b)return;
+    bar.querySelectorAll('button').forEach(function(x){x.classList.remove('active')});
+    b.classList.add('active');
+    var cat=b.getAttribute('data-cat');
+    document.querySelectorAll('.card').forEach(function(c){
+      if(cat==='all'){c.style.display='';return;}
+      var tags=Array.prototype.map.call(c.querySelectorAll('.tag'),function(t){return t.textContent.trim()});
+      c.style.display=tags.indexOf(cat)>=0?'':'none';
+    });
+  });
+})();
+</script>
+<script>
+(function(){
+  var w=document.getElementById('briefaudio');
+  if(!w)return;
+  var a=w.querySelector('audio'),btn=w.querySelector('.pbtn'),
+      track=w.querySelector('.ptrack'),fill=w.querySelector('.pfill'),
+      time=w.querySelector('.ptime'),rate=w.querySelector('.prate');
+  var rates=[1,1.25,1.5,2],ri=0;
+  function fmt(s){if(!isFinite(s))return'0:00';s=Math.floor(s);return Math.floor(s/60)+':'+('0'+s%60).slice(-2);}
+  function upd(){fill.style.width=(a.duration?100*a.currentTime/a.duration:0)+'%';
+    time.textContent=fmt(a.currentTime)+' / '+fmt(a.duration);}
+  a.addEventListener('error',function(){
+    w.innerHTML='<span style="font-size:12.5px;color:#8b949e">Audio unavailable</span>';});
+  btn.addEventListener('click',function(){a.paused?a.play():a.pause();});
+  a.addEventListener('play',function(){btn.textContent='\u275A\u275A';});
+  a.addEventListener('pause',function(){btn.textContent='\u25B6';});
+  a.addEventListener('ended',function(){btn.textContent='\u25B6';a.currentTime=0;});
+  a.addEventListener('timeupdate',upd);
+  a.addEventListener('loadedmetadata',upd);
+  track.addEventListener('click',function(e){
+    var r=track.getBoundingClientRect();
+    if(a.duration)a.currentTime=a.duration*(e.clientX-r.left)/r.width;});
+  rate.addEventListener('click',function(){ri=(ri+1)%rates.length;a.playbackRate=rates[ri];
+    rate.textContent=rates[ri]+'\u00D7';});
+})();
+</script>
+</body>
+</html>
