@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Data Centre Daily Report — December 25, 2026</title>
+<style>
+  :root{
+    --bg:#0d1117; --card:#161b22; --card-hover:#1c2330; --border:#2d333b;
+    --text:#e6edf3; --muted:#8b949e; --accent:#58a6ff; --gold:#d4a72c;
+    --energy:#3fb950; --canada:#f85149; --tech:#a371f7; --policy:#d29922; --build:#58a6ff; --finance:#39c5cf;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.55;padding:32px 20px 60px}
+  .wrap{max-width:860px;margin:0 auto}
+  header{margin-bottom:28px;border-bottom:1px solid var(--border);padding-bottom:20px}
+  .kicker{color:var(--accent);font-size:13px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;margin-bottom:6px}
+  h1{font-size:28px;font-weight:700;margin-bottom:4px}
+  .date{color:var(--muted);font-size:15px}
+  .summary{background:var(--card);border:1px solid var(--border);border-left:3px solid var(--accent);border-radius:8px;padding:16px 20px;margin-bottom:28px;font-size:15px;color:#c9d1d9}
+  .card{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:20px 22px;margin-bottom:14px;transition:background .15s}
+  .card:hover{background:var(--card-hover)}
+  .card-top{display:flex;align-items:baseline;gap:12px;margin-bottom:8px;flex-wrap:wrap}
+  .rank{font-size:22px;font-weight:800;color:var(--gold);min-width:34px}
+  .card h2{font-size:17px;font-weight:650;flex:1}
+  .card h2 a{color:var(--text);text-decoration:none}
+  .card h2 a:hover{color:var(--accent)}
+  .tags{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px;margin-left:46px}
+  .tag{font-size:11px;font-weight:600;padding:2px 9px;border-radius:20px;letter-spacing:.3px}
+  .t-energy{background:rgba(63,185,80,.15);color:var(--energy)}
+  .t-canada{background:rgba(248,81,73,.15);color:var(--canada)}
+  .t-tech{background:rgba(163,113,247,.15);color:var(--tech)}
+  .t-policy{background:rgba(210,153,34,.15);color:var(--policy)}
+  .t-build{background:rgba(88,166,255,.15);color:var(--build)}
+  .t-finance{background:rgba(57,197,207,.15);color:var(--finance)}
+  .card p{margin-left:46px;font-size:14.5px;color:#c9d1d9;margin-bottom:8px}
+  .why{margin-left:46px;font-size:13.5px;color:var(--muted)}
+  .why strong{color:var(--gold);font-weight:600}
+  .src{margin-left:46px;margin-top:10px;font-size:13px}
+  .src a{color:var(--accent);text-decoration:none}
+  .src a:hover{text-decoration:underline}
+  footer{margin-top:36px;color:var(--muted);font-size:12.5px;text-align:center;border-top:1px solid var(--border);padding-top:18px}
+</style>
+
+</head>
+
+<body>
+<div class="wrap">
+<header>
+  <div class="kicker">Data Centre Daily Report</div>
+  <h1>Top 20 Stories</h1>
+  <div class="date">Friday, December 25, 2026 · North America focus</div>
+</header>
+<div class="summary">
+  <strong>Morning brief:</strong> New York’s data centre law is now confirmed. Governor Kathy Hochul signed a compromise that freezes new sites of 36 MW or more through the end of 2027, though lawmakers must still pass the agreed amendments in January. President Trump says he will sign the AI chip export bill, and China is weighing rare earth limits in response. The independent monitor for PJM, the largest US grid, says it should stop connecting data centres it cannot reliably serve. In Canada, grid records show a new 830 MW request that is likely tied to Meta’s Alberta campus, and Cohere closed its merger with Germany’s Aleph Alpha. In energy, Fervo has a conditional US loan of up to $4.8B for 1 GW of geothermal power, with Google as the main buyer. In technology, SK hynix is reportedly building a test data centre in San Jose to tune its memory for Nvidia and AMD chips.
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">1</span><h2><a href="https://gothamist.com/news/ny-gov-hochul-cuts-deal-to-sign-data-center-moratorium-bill" target="_blank">New York’s data centre law is confirmed: new sites of 36 MW or more are frozen through the end of 2027</a></h2></div>
+  <div class="tags"><span class="tag t-policy">Policy</span><span class="tag t-energy">Energy</span></div>
+  <p>Governor Hochul signed the bill just before Wednesday’s midnight deadline, after a deal that set the threshold between the legislature’s 20 MW and her own 50 MW. Projects must pay $1 million per megawatt into community funds. Sites above 20 MW lose state sales tax breaks and discounted hydropower, and must use 70% renewable energy by 2040. Lawmakers still have to pass the agreed amendments in January.</p>
+  <div class="why"><strong>Why it matters:</strong> This settles yesterday’s open question about the law’s scope, and gives other states a detailed model to copy.</div>
+  <div class="src"><a href="https://gothamist.com/news/ny-gov-hochul-cuts-deal-to-sign-data-center-moratorium-bill" target="_blank">Source →</a> (Gothamist, Dec 24) · <a href="https://www.yahoo.com/news/politics/articles/hochul-signs-data-center-moratorium-150152636.html" target="_blank">Politico via Yahoo →</a></div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">2</span><h2><a href="https://www.upi.com/Top_News/US/2026/12/24/trump-will-sign-export-control-bill/7491798143013" target="_blank">Trump says he will sign the AI chip export bill, as China weighs new limits on rare earths</a></h2></div>
+  <div class="tags"><span class="tag t-tech">Tech</span><span class="tag t-policy">Policy</span></div>
+  <p>The president told NBC News on Thursday that he will not veto the Export Controls Modernization Act, which Congress passed unanimously. Earlier in the week he had warned it could start a trade war. Reuters reported that Beijing is considering broad rare earth export restrictions, possibly a full ban, if the bill becomes law. It could not confirm that any decision has been made.</p>
+  <div class="why"><strong>Why it matters:</strong> Rare earths go into chipmaking equipment, so retaliation could reach the supply chain for North American data centres.</div>
+  <div class="src"><a href="https://www.upi.com/Top_News/US/2026/12/24/trump-will-sign-export-control-bill/7491798143013" target="_blank">Source →</a> (UPI, Dec 24) · <a href="https://www.unite.ai/china-weighs-rare-earth-retaliation-over-us-ai-chip-export-bill/" target="_blank">Unite.AI on the Reuters report →</a></div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">3</span><h2><a href="https://thecompanychronicle.com/story/pjm-monitor-stop-data-center-hookups-december-23-2026" target="_blank">PJM’s independent watchdog says the grid should stop connecting large data centres it cannot reliably serve</a></h2></div>
+  <div class="tags"><span class="tag t-energy">Energy</span><span class="tag t-policy">Policy</span></div>
+  <p>Monitoring Analytics president Joseph Bowring called the 16.3 GW shortfall in this week’s capacity auction “a predictable self-inflicted wound.” The monitor says data centre growth added $7.52 billion to capacity costs in the first 11 months of 2026. PJM’s reserve margin came in at 8% against a 20.4% target. The statement is a recommendation, and no PJM reply to it had been found.</p>
+  <div class="why"><strong>Why it matters:</strong> If PJM or federal regulators act on it, new data centres in 13 states could have to bring their own power supply.</div>
+  <div class="src"><a href="https://thecompanychronicle.com/story/pjm-monitor-stop-data-center-hookups-december-23-2026" target="_blank">Source →</a> (The Company Chronicle, Dec 23) · <a href="https://www.datacenterknowledge.com/ai-data-centers/pjm-auction-falls-16-3-gw-short-of-needed-power-as-data-center-demand-grows" target="_blank">Data Center Knowledge on the auction →</a></div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">4</span><h2><a href="https://albertadatacentrewatch.ca/weekly/" target="_blank">Canada: Grid records show a second request, for 830 MW, likely linked to Meta’s Alberta campus</a></h2></div>
+  <div class="tags"><span class="tag t-canada">Canada</span><span class="tag t-energy">Energy</span></div>
+  <p>The weekly tracker found the new Greenlight request in the Alberta grid operator’s records. It says the request is probably tied to Meta’s site in Sturgeon County, which already holds a 970 MW grid contract. No signed contract for the additional power has been verified. The tracker also lists two 74.9 MW requests, one in northeast Calgary and one near Brooks.</p>
+  <div class="why"><strong>Why it matters:</strong> If confirmed, it would point to a large expansion of what is already one of Canada’s biggest data centre projects.</div>
+  <div class="src"><a href="https://albertadatacentrewatch.ca/weekly/" target="_blank">Source →</a> (Alberta Data Centre Watch, Dec 23)</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">5</span><h2><a href="https://www.powermag.com/doe-offers-fervo-4-8b-in-conditional-financing-for-1-gw-of-enhanced-geothermal-expansion/" target="_blank">The US Energy Department offers Fervo up to $4.8B for 1 GW of geothermal power, with Google as the main buyer</a></h2></div>
+  <div class="tags"><span class="tag t-energy">Energy</span><span class="tag t-tech">Tech</span><span class="tag t-finance">Finance</span></div>
+  <p>The conditional loan would fund the expansion of Cape Station in Utah. It is the department’s first commitment to enhanced geothermal, which drills and fractures hot rock to create its own reservoirs. Google has a 15-year contract for 396 MW starting in 2028 and an option on about 600 MW more. The loan has not closed, and its terms could change.</p>
+  <div class="why"><strong>Why it matters:</strong> It could take a new source of round-the-clock clean power from pilot scale to the size of a large nuclear reactor.</div>
+  <div class="src"><a href="https://www.powermag.com/doe-offers-fervo-4-8b-in-conditional-financing-for-1-gw-of-enhanced-geothermal-expansion/" target="_blank">Source →</a> (POWER, on a Dec 16 announcement) · <a href="https://www.energy.gov/articles/energy-department-announces-43-billion-loan-fervo-energy-worlds-largest-enhanced" target="_blank">US Department of Energy →</a></div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">6</span><h2><a href="https://businessmirror.com.ph/2026/12/23/commerce-readies-rule-to-bar-chinese-firms-from-us-cloud-access/" target="_blank">Washington prepares a rule to bar Chinese firms from renting AI computing inside US data centres</a></h2></div>
+  <div class="tags"><span class="tag t-policy">Policy</span><span class="tag t-tech">Tech</span></div>
+  <p>Commerce Secretary Howard Lutnick says the rule should come out within weeks, and a draft is under White House review. November’s rule covered only overseas data centres, so renting chips located in the United States remains legal. One estimate says US sites supply about 13% of China’s overseas computing. It is unclear which legal authority the department would use.</p>
+  <div class="why"><strong>Why it matters:</strong> US cloud and colocation operators could face new customer checks and lose some tenants.</div>
+  <div class="src"><a href="https://businessmirror.com.ph/2026/12/23/commerce-readies-rule-to-bar-chinese-firms-from-us-cloud-access/" target="_blank">Source →</a> (Bloomberg via BusinessMirror, Dec 23) · <a href="https://www.yahoo.com/news/politics/articles/loophole-lets-chinese-firms-access-193024462.html" target="_blank">CBS News via Yahoo →</a></div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">7</span><h2><a href="https://www.trendforce.com/news/2026/12/24/news-sk-hynix-reportedly-builds-u-s-testbed-to-validate-memory-with-nvidia-amd-ai-chips-amid-custom-hbm-push" target="_blank">SK hynix is reportedly building a test data centre in San Jose to tune its memory for Nvidia and AMD chips</a></h2></div>
+  <div class="tags"><span class="tag t-tech">Tech</span><span class="tag t-build">Construction</span></div>
+  <p>Industry reports say the site will grow in phases to between 1 and 5 MW and run live AI workloads. Engineers will measure how memory size and layout affect response times and throughput. The company reportedly bought the building in April for $49.5 million. SK hynix has not formally announced the project.</p>
+  <div class="why"><strong>Why it matters:</strong> High-bandwidth memory is becoming a custom part, and memory supply already limits how fast AI servers can be built.</div>
+  <div class="src"><a href="https://www.trendforce.com/news/2026/12/24/news-sk-hynix-reportedly-builds-u-s-testbed-to-validate-memory-with-nvidia-amd-ai-chips-amid-custom-hbm-push" target="_blank">Source →</a> (TrendForce, Dec 24) · <a href="https://www.digitimes.com/news/a20261223PD233/sk-hynix-data-center-silicon-valley-ai-chip-performance.html" target="_blank">DIGITIMES →</a></div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">8</span><h2><a href="https://datacentre.ca/2026/12/24/cohere-completes-aleph-alpha-merger/" target="_blank">Canada: Cohere completes its merger with Germany’s Aleph Alpha to expand sovereign AI</a></h2></div>
+  <div class="tags"><span class="tag t-canada">Canada</span><span class="tag t-tech">Tech</span><span class="tag t-finance">Finance</span></div>
+  <p>The combined company keeps the Cohere name and its Canadian headquarters. Ottawa said in October it would invest up to $1.6 billion in Cohere. The company has committed at least $1.7 billion more to Canadian computing infrastructure by 2030, along with at least 1,000 technical jobs. The merger announcement included no new data centre sites.</p>
+  <div class="why"><strong>Why it matters:</strong> Cohere is one of the main Canadian customers for domestic AI computing, so its growth supports demand for local capacity.</div>
+  <div class="src"><a href="https://datacentre.ca/2026/12/24/cohere-completes-aleph-alpha-merger/" target="_blank">Source →</a> (DataCentre.ca, Dec 24)</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">9</span><h2><a href="https://www.sec.gov/Archives/edgar/data/0000886128/000110465926138076/fcel-ex99d1.htm" target="_blank">FuelCell Energy reaches a 100 MW annual production rate and signs a reservation for a 75 MW Texas data centre</a></h2></div>
+  <div class="tags"><span class="tag t-energy">Energy</span><span class="tag t-tech">Tech</span></div>
+  <p>The Connecticut plant reached the rate this month. The company also delivered 8.75 MW of a planned 30 MW first phase for Fit Energy, which has options for up to 350 MW more. Its awarded backlog of $2.85 billion is not yet backed by final agreements. The Texas deal reserves capacity and is not a firm order.</p>
+  <div class="why"><strong>Why it matters:</strong> Fuel cells are one of the few on-site power options that avoid the long wait for gas turbines.</div>
+  <div class="src"><a href="https://www.sec.gov/Archives/edgar/data/0000886128/000110465926138076/fcel-ex99d1.htm" target="_blank">Source →</a> (FuelCell Energy filing, Dec 17)</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">10</span><h2><a href="https://www.kvoa.com/news/cochisecounty/spacex-data-center-in-cochise-co-faces-4-appeals/article_72c60368-43df-40c0-8b54-049374398cb5.html" target="_blank">SpaceX’s 6 GW Arizona campus now faces four appeals, sending the decision to county supervisors</a></h2></div>
+  <div class="tags"><span class="tag t-policy">Policy</span><span class="tag t-build">Construction</span></div>
+  <p>One appeal, from the Sierra Club, other groups and residents, argues that the Cochise County planning commission lacked authority and broke public notice rules. The development area has grown from 747 acres to more than 1,300. A supervisor has proposed a special meeting around January 15. The project also needs a development agreement before any building permits.</p>
+  <div class="why"><strong>Why it matters:</strong> The $50 billion Colossus 3 project is among the largest proposed in the US, and elected officials will now have to vote on it.</div>
+  <div class="src"><a href="https://www.kvoa.com/news/cochisecounty/spacex-data-center-in-cochise-co-faces-4-appeals/article_72c60368-43df-40c0-8b54-049374398cb5.html" target="_blank">Source →</a> (KVOA, Dec 24) · <a href="https://www.kvoa.com/news/cochisecounty/spacex-data-center-approval-faces-appeal-from-environmental-groups/article_bb8f1226-8340-4b8c-85a9-f699d1ac29c8.html" target="_blank">KVOA on the first appeals →</a></div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">11</span><h2><a href="https://grist.org/business/gas-plants-planned-for-us-data-centers-could-rival-canadas-emissions/" target="_blank">Report counts 130 gas projects planned for US data centres, totalling 191 GW and up 76% since April</a></h2></div>
+  <div class="tags"><span class="tag t-energy">Energy</span><span class="tag t-policy">Policy</span></div>
+  <p>The Environmental Integrity Project says the plants could emit as much greenhouse gas in a year as Canada did in 2024. That assumes all of them are built and run at full output, which is unlikely. A BloombergNEF study projects about half those emissions. About four in ten projects are in Texas.</p>
+  <div class="why"><strong>Why it matters:</strong> It shows how far developers have shifted toward building their own gas power instead of waiting for the grid.</div>
+  <div class="src"><a href="https://grist.org/business/gas-plants-planned-for-us-data-centers-could-rival-canadas-emissions/" target="_blank">Source →</a> (Grist, Dec 18) · <a href="https://interestingengineering.com/energy/us-ai-gas-plants-data-centers-do-you-like-this" target="_blank">Interesting Engineering →</a></div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">12</span><h2><a href="https://www.sec.gov/Archives/edgar/data/0001046179/000104617926000878/a20261217.htm" target="_blank">TSMC will build a $22.6B, 2-nanometre chip plant in Brazos County, Texas</a></h2></div>
+  <div class="tags"><span class="tag t-tech">Tech</span><span class="tag t-build">Construction</span></div>
+  <p>It would be the company’s third US manufacturing location, after Washington state and Arizona. TSMC has started buying land and ordering specialised equipment. It expects more than 2,000 permanent jobs. The company broke ground on its fifth Arizona plant earlier this month.</p>
+  <div class="why"><strong>Why it matters:</strong> TSMC makes most of the leading AI chips, so more US production would reduce the risk of overseas supply disruptions.</div>
+  <div class="src"><a href="https://www.sec.gov/Archives/edgar/data/0001046179/000104617926000878/a20261217.htm" target="_blank">Source →</a> (TSMC filing, Dec 17) · <a href="https://pr.tsmc.com/english/news/3358" target="_blank">TSMC on Arizona →</a></div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">13</span><h2><a href="https://english.dotdotnews.com/a/202612/24/AP6b2c9050e4b03172c0a8276d.html" target="_blank">Canada: About 30 GW of data centres are planned or under construction, roughly eight times current capacity</a></h2></div>
+  <div class="tags"><span class="tag t-canada">Canada</span><span class="tag t-build">Construction</span></div>
+  <p>The roundup lists Meta’s 1 GW Alberta campus, Bell’s 1.2 GW plan near Regina and Anthropic’s 95 MW lease in Nova Scotia. It also covers growing resistance. Toronto, Oakville, Mississauga and Sault Ste. Marie have all paused or restricted large projects.</p>
+  <div class="why"><strong>Why it matters:</strong> Much of the 30 GW is still only proposed, and provincial power rules and local votes will decide how much gets built.</div>
+  <div class="src"><a href="https://english.dotdotnews.com/a/202612/24/AP6b2c9050e4b03172c0a8276d.html" target="_blank">Source →</a> (Dot Dot News, Dec 24, citing The Wall Street Journal)</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">14</span><h2><a href="https://ca.finance.yahoo.com/news/fights-over-building-power-lines-120036949.html" target="_blank">Entergy sues to cross 14 properties in Louisiana with a power line tied to Meta’s Hyperion campus</a></h2></div>
+  <div class="tags"><span class="tag t-energy">Energy</span><span class="tag t-policy">Policy</span></div>
+  <p>The 500-kilovolt line would run nearly 60 miles and need a right of way more than 200 feet wide. One farming family turned down an offer of less than $2,000. Landowners say a 2006 state constitutional amendment bars taking land for economic development. Entergy says the line will benefit all Louisiana customers.</p>
+  <div class="why"><strong>Why it matters:</strong> A ruling could help decide whether utilities can use eminent domain for lines that mainly serve one data centre.</div>
+  <div class="src"><a href="https://ca.finance.yahoo.com/news/fights-over-building-power-lines-120036949.html" target="_blank">Source →</a> (AP via Yahoo Finance, Dec 22) · <a href="https://www.tomshardware.com/tech-industry/data-centers/utility-sues-14-landowners-to-power-metas-usd50-billion-hyperion-ai-data-center-entergy-initially-offered-farmers-less-than-usd2-000-for-power-lines" target="_blank">Tom’s Hardware →</a></div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">15</span><h2><a href="https://finance.yahoo.com/markets/stocks/articles/why-broadcom-stepping-lenders-tighten-121829652.html" target="_blank">Broadcom will reportedly guarantee most of the financing for OpenAI’s own Jalapeño AI chip</a></h2></div>
+  <div class="tags"><span class="tag t-finance">Finance</span><span class="tag t-tech">Tech</span></div>
+  <p>The size of the guarantee was not disclosed, and neither company has confirmed the report. Lenders reportedly want OpenAI’s chip loans repaid in as little as three years instead of five. Broadcom expects its guarantees of this type to grow from $1.5 billion to about $50 billion by the end of fiscal 2027.</p>
+  <div class="why"><strong>Why it matters:</strong> Chip suppliers are taking on their customers’ credit risk, which would spread the damage if AI demand slows.</div>
+  <div class="src"><a href="https://finance.yahoo.com/markets/stocks/articles/why-broadcom-stepping-lenders-tighten-121829652.html" target="_blank">Source →</a> (24/7 Wall St. via Yahoo Finance, Dec 21, citing the Financial Times)</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">16</span><h2><a href="https://www.tokenpost.com/news/business/79338" target="_blank">Investment-grade AI bond sales have stopped for more than six weeks as borrowers turn to costlier debt</a></h2></div>
+  <div class="tags"><span class="tag t-finance">Finance</span></div>
+  <p>Dollar-denominated AI debt had reached $658 billion by December 17. Junk bond issuance has grown 51% since mid-September and leveraged loans 81%. TeraWulf recently paid a 10.25% coupon on $5.25 billion of data centre bonds. Separate figures show US data centre securitizations down about 14% from 2025.</p>
+  <div class="why"><strong>Why it matters:</strong> Higher borrowing costs hit smaller developers first and could delay projects that do not have a large tenant.</div>
+  <div class="src"><a href="https://www.tokenpost.com/news/business/79338" target="_blank">Source →</a> (TokenPost, Dec 21) · <a href="https://irei.com/news/u-s-data-center-securitization-volume-declines-14-in-2026/" target="_blank">IREI on securitization →</a></div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">17</span><h2><a href="https://ktxs.com/news/local/abilene-meeting-tonight-at-mcmurry-university-on-permits-for-1300-mw-gas-plant" target="_blank">Texas holds a public meeting on Crusoe’s 1.3 GW gas plant for the Stargate campus in Abilene</a></h2></div>
+  <div class="tags"><span class="tag t-energy">Energy</span><span class="tag t-policy">Policy</span></div>
+  <p>The plant would supply Buildings 9 and 10 of the campus. Crusoe is seeking three air permits, and state regulators have prepared a draft. No final decision has been made. The meeting was scheduled for Monday evening; we found no coverage of what was said there.</p>
+  <div class="why"><strong>Why it matters:</strong> It is one of the largest single gas plants proposed for an AI campus, and a permit would clear a major step in Stargate’s expansion.</div>
+  <div class="src"><a href="https://ktxs.com/news/local/abilene-meeting-tonight-at-mcmurry-university-on-permits-for-1300-mw-gas-plant" target="_blank">Source →</a> (KTXS, Dec 21)</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">18</span><h2><a href="https://www.themarylandwire.com/p/data-center-tax-breaks" target="_blank">Maryland’s data centre tax break cost $121.5M last year, and the governor wants it repealed</a></h2></div>
+  <div class="tags"><span class="tag t-policy">Policy</span><span class="tag t-finance">Finance</span></div>
+  <p>State analysts project the sales tax exemption will cost between $3.15 billion and $14.21 billion over the next two decades. The House speaker says repeal is on the table. Lawmakers return January 13 facing a $2.3 billion shortfall. Industry, counties and the state commerce department defeated a repeal attempt last year.</p>
+  <div class="why"><strong>Why it matters:</strong> With New York ending its breaks this week, tax incentives are becoming a main target in state budgets.</div>
+  <div class="src"><a href="https://www.themarylandwire.com/p/data-center-tax-breaks" target="_blank">Source →</a> (The Maryland Wire, Dec 25)</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">19</span><h2><a href="https://www.wweek.com/news/2026/12/24/voters-picked-candidates-who-pledged-to-change-the-states-relationship-with-data-centers/" target="_blank">Oregon representative-elect plans a bill for a three-year pause on large data centres</a></h2></div>
+  <div class="tags"><span class="tag t-policy">Policy</span></div>
+  <p>Tammy Carpenter, a Beaverton Democrat, announced the proposal after a November election in which voters backed candidates promising a tougher approach. Governor Tina Kotek has already issued moratoriums, in September and October. Oregon spent about two decades attracting data centres with incentives, cheap land and cheap power.</p>
+  <div class="why"><strong>Why it matters:</strong> Oregon was a top-10 state for data centres, so a long pause would push demand to other markets.</div>
+  <div class="src"><a href="https://www.wweek.com/news/2026/12/24/voters-picked-candidates-who-pledged-to-change-the-states-relationship-with-data-centers/" target="_blank">Source →</a> (Willamette Week, Dec 24)</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">20</span><h2><a href="https://alaskapublic.org/2026-12-24/petersburg-borough-assembly-adopts-temporary-data-center-moratorium" target="_blank">Petersburg, Alaska pauses all data centre permits for nine months, while a California county falls one vote short</a></h2></div>
+  <div class="tags"><span class="tag t-policy">Policy</span></div>
+  <p>Petersburg’s assembly voted 5–2 for a moratorium through September 30, 2027. It affects a small waterfront project planned by Mazzella Alaska. In San Luis Obispo County, a 45-day pause won 3–1 support on December 18 but needed four votes. Supervisors there will take it up again on January 5.</p>
+  <div class="why"><strong>Why it matters:</strong> Even places with few or no large proposals are now writing rules before developers arrive.</div>
+  <div class="src"><a href="https://alaskapublic.org/2026-12-24/petersburg-borough-assembly-adopts-temporary-data-center-moratorium" target="_blank">Source →</a> (Alaska Public Media, Dec 24) · <a href="https://www.newtimesslo.com/peschong-blocks-data-center-moratorium/" target="_blank">New Times on San Luis Obispo →</a></div>
+</div>
+<footer>
+  Compiled by Claude · Sources are linked on each card. Stories date from Dec 16 to Dec 25, 2026, with the most recent preferred; holiday news volume was light. Some sources are paywalled or block automated reading; for those, details come from search summaries or second sources.<br>
+  Ranking weighted toward: new technology · energy and power deals · Canadian news · general importance. Stories covered earlier this week were left out unless there was a new development.
+</footer>
+</div>
+</body>
+</html>
