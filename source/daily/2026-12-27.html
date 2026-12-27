@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Data Centre Daily Report — December 27, 2026</title>
+<style>
+  :root{
+    --bg:#0d1117; --card:#161b22; --card-hover:#1c2330; --border:#2d333b;
+    --text:#e6edf3; --muted:#8b949e; --accent:#58a6ff; --gold:#d4a72c;
+    --energy:#3fb950; --canada:#f85149; --tech:#a371f7; --policy:#d29922; --build:#58a6ff; --finance:#39c5cf;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.55;padding:32px 20px 60px}
+  .wrap{max-width:860px;margin:0 auto}
+  header{margin-bottom:28px;border-bottom:1px solid var(--border);padding-bottom:20px}
+  .kicker{color:var(--accent);font-size:13px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;margin-bottom:6px}
+  h1{font-size:28px;font-weight:700;margin-bottom:4px}
+  .date{color:var(--muted);font-size:15px}
+  .summary{background:var(--card);border:1px solid var(--border);border-left:3px solid var(--accent);border-radius:8px;padding:16px 20px;margin-bottom:28px;font-size:15px;color:#c9d1d9}
+  .card{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:20px 22px;margin-bottom:14px;transition:background .15s}
+  .card:hover{background:var(--card-hover)}
+  .card-top{display:flex;align-items:baseline;gap:12px;margin-bottom:8px;flex-wrap:wrap}
+  .rank{font-size:22px;font-weight:800;color:var(--gold);min-width:34px}
+  .card h2{font-size:17px;font-weight:650;flex:1}
+  .card h2 a{color:var(--text);text-decoration:none}
+  .card h2 a:hover{color:var(--accent)}
+  .tags{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px;margin-left:46px}
+  .tag{font-size:11px;font-weight:600;padding:2px 9px;border-radius:20px;letter-spacing:.3px}
+  .t-energy{background:rgba(63,185,80,.15);color:var(--energy)}
+  .t-canada{background:rgba(248,81,73,.15);color:var(--canada)}
+  .t-tech{background:rgba(163,113,247,.15);color:var(--tech)}
+  .t-policy{background:rgba(210,153,34,.15);color:var(--policy)}
+  .t-build{background:rgba(88,166,255,.15);color:var(--build)}
+  .t-finance{background:rgba(57,197,207,.15);color:var(--finance)}
+  .card p{margin-left:46px;font-size:14.5px;color:#c9d1d9;margin-bottom:8px}
+  .why{margin-left:46px;font-size:13.5px;color:var(--muted)}
+  .why strong{color:var(--gold);font-weight:600}
+  .src{margin-left:46px;margin-top:10px;font-size:13px}
+  .src a{color:var(--accent);text-decoration:none}
+  .src a:hover{text-decoration:underline}
+  footer{margin-top:36px;color:var(--muted);font-size:12.5px;text-align:center;border-top:1px solid var(--border);padding-top:18px}
+</style>
+
+</head>
+
+<body>
+<div class="wrap">
+<header>
+  <div class="kicker">Data Centre Daily Report</div>
+  <h1>Top 20 Stories</h1>
+  <div class="date">Sunday, December 27, 2026 · North America focus</div>
+</header>
+<div class="summary">
+  <strong>Morning brief:</strong> AI memory leads today. SK hynix has started mass production of HBM4E, the next generation of the memory used in AI servers, ahead of schedule. In energy, PJM told US regulators that data centres should not escape its backstop power charge by contracting with existing plants, and Texas published a plan giving sites with backup power 30 minutes to leave the grid in an emergency. In Canada, seven Ontario municipalities have now paused data centres, and Capital Power is planning 250 MW of off-grid gas engines at Genesee, Alberta to attract a tenant. SpaceX reportedly plans to buy about $250B of Nvidia chips in 2027. North American data centre deals reached a record $321B this year, though banks are getting more selective. Google faces two local votes tomorrow, on tax rebates in Utah and on a revised agreement in Virginia. We found no report that President Trump has signed the AI chip export bill.
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">1</span><h2><a href="https://news.skhynix.com/en/mass-production-hbm4e/" target="_blank">SK hynix starts mass production of HBM4E, the next generation of AI memory, ahead of schedule</a></h2></div>
+  <div class="tags"><span class="tag t-tech">Tech</span></div>
+  <p>The company announced it today. The first product is an eight-layer, 32 GB stack that moves more than 16 gigabits per second per pin and is more than 20% more power-efficient than HBM4, by the company’s figures. SK hynix says it has passed qualification with major Big Tech customers. Seoul Economic Daily reports it is meant for Nvidia’s Rubin Ultra.</p>
+  <div class="why"><strong>Why it matters:</strong> Memory is one of the tightest limits on AI servers, so an early start could help the next Nvidia generation ship on time.</div>
+  <div class="src"><a href="https://news.skhynix.com/en/mass-production-hbm4e/" target="_blank">Source →</a> (SK hynix, Dec 27) · <a href="https://www.koreatimes.co.kr/business/companies/20261227/sk-hynix-begins-mass-production-of-hbm4e" target="_blank">Korea Times →</a> · <a href="https://en.sedaily.com/business/2026/12/27/sk-hynix-starts-worlds-first-hbm4e-output-targeting-big" target="_blank">Seoul Economic Daily →</a></div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">2</span><h2><a href="https://mgrid.org/2026/12/27/pjm-tells-ferc-that-data-centers-cannot-use-existing-power-plants-to-avoid-its-6831-mw-backstop-bill/" target="_blank">PJM tells regulators that data centres should not escape its backstop power charge by signing up existing plants</a></h2></div>
+  <div class="tags"><span class="tag t-energy">Energy</span><span class="tag t-policy">Policy</span></div>
+  <p>In a December 22 filing, the largest US grid operator said “only new capacity should count.” It plans a one-time purchase of up to 6,831 MW, with contracts of up to 15 years. Talen and Constellation want some existing plants to qualify. PJM wants a federal ruling by January 29 so that bidding can open March 1.</p>
+  <div class="why"><strong>Why it matters:</strong> If regulators agree, deals with existing nuclear or gas plants would not shield data centres in PJM from paying for new supply.</div>
+  <div class="src"><a href="https://mgrid.org/2026/12/27/pjm-tells-ferc-that-data-centers-cannot-use-existing-power-plants-to-avoid-its-6831-mw-backstop-bill/" target="_blank">Source →</a> (MGRID, Dec 27)</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">3</span><h2><a href="https://www.cp24.com/local/hamilton/2026/12/27/a-wave-of-local-moratoriums-is-testing-ontarios-ai-data-centre-push/" target="_blank">Canada: Seven Ontario municipalities have now paused data centres, testing the province’s AI plans</a></h2></div>
+  <div class="tags"><span class="tag t-canada">Canada</span><span class="tag t-policy">Policy</span><span class="tag t-energy">Energy</span></div>
+  <p>Oakville was first in August, and Toronto followed this month. Energy Minister Stephen Lecce called Toronto’s vote a “historic mistake.” A US real estate company and a Toronto investment firm are challenging Mississauga’s pause, with a first tribunal hearing in January. The grid operator’s draft forecast puts large data centres at 179 MW next year and as much as 3,769 MW by 2050.</p>
+  <div class="why"><strong>Why it matters:</strong> Ontario wants at least five new hyperscale sites within five years, and the January case will help show whether cities can stand in the way.</div>
+  <div class="src"><a href="https://www.cp24.com/local/hamilton/2026/12/27/a-wave-of-local-moratoriums-is-testing-ontarios-ai-data-centre-push/" target="_blank">Source →</a> (The Canadian Press via CP24, Dec 27)</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">4</span><h2><a href="https://mgrid.org/2026/12/26/ercot-plan-gives-data-centers-with-backup-power-30-minutes-to-leave-the-grid-in-an-emergency-but-none-qualify-yet/" target="_blank">Texas would give data centres with backup power 30 minutes to leave the grid in an emergency</a></h2></div>
+  <div class="tags"><span class="tag t-energy">Energy</span><span class="tag t-policy">Policy</span></div>
+  <p>The interim plan from grid operator ERCOT covers sites of 75 MW or more whose backup can run at least half their load and cannot export power. ERCOT would call on them at the second of its three emergency levels. It has not yet found a site that qualifies. A workshop is set for January 13, and there is no date for permanent rules.</p>
+  <div class="why"><strong>Why it matters:</strong> It turns a 2025 state law into an operating procedure, and new Texas sites will need to design their backup systems around it.</div>
+  <div class="src"><a href="https://mgrid.org/2026/12/26/ercot-plan-gives-data-centers-with-backup-power-30-minutes-to-leave-the-grid-in-an-emergency-but-none-qualify-yet/" target="_blank">Source →</a> (MGRID, Dec 26)</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">5</span><h2><a href="https://americanbazaaronline.com/2026/12/23/spacex-plans-250b-nvidia-chip-purchase-in-2027-report-says-495232/" target="_blank">SpaceX reportedly plans to buy about $250B of Nvidia chips in 2027</a></h2></div>
+  <div class="tags"><span class="tag t-tech">Tech</span><span class="tag t-finance">Finance</span></div>
+  <p>The New York Times report says that would equal about a third of Nvidia’s projected sales for the year and could make SpaceX its largest customer. SpaceX already runs about two million advanced Nvidia chips and leases computing to Anthropic and Google. The report also describes discounts and priority access. Nvidia denies giving any customer preference, and neither company has confirmed the figure.</p>
+  <div class="why"><strong>Why it matters:</strong> An order that size would tie up a large share of chip supply and need a great deal of new power and building space.</div>
+  <div class="src"><a href="https://americanbazaaronline.com/2026/12/23/spacex-plans-250b-nvidia-chip-purchase-in-2027-report-says-495232/" target="_blank">Source →</a> (American Bazaar on the New York Times report, Dec 23) · <a href="https://finance.yahoo.com/technology/ai/articles/spacex-reportedly-plans-buy-250-174430370.html" target="_blank">Yahoo Finance →</a></div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">6</span><h2><a href="https://www.capitalpower.com/wp-content/uploads/2026/11/November-2026-Proposed-Genesee-Energy-Campus-East-Project-Specific-Information-Package.pdf" target="_blank">Canada: Capital Power plans 250 MW of off-grid gas engines at Genesee to attract a data centre</a></h2></div>
+  <div class="tags"><span class="tag t-canada">Canada</span><span class="tag t-energy">Energy</span><span class="tag t-build">Construction</span></div>
+  <p>The Alberta project would use up to 131 trailer-mounted Caterpillar engines on a reclaimed part of the Genesee coal mine. The company’s November project notice says it expected to apply to the provincial regulator before the end of 2026. We could not confirm that it has filed. No data centre customer is signed. Construction could start in early Q2 2027 and finish by year-end.</p>
+  <div class="why"><strong>Why it matters:</strong> Capital Power would be building the power first and finding the tenant later, using small engines because large turbines take too long to get.</div>
+  <div class="src"><a href="https://www.capitalpower.com/wp-content/uploads/2026/11/November-2026-Proposed-Genesee-Energy-Campus-East-Project-Specific-Information-Package.pdf" target="_blank">Source →</a> (Capital Power, November 2026 (PDF)) · <a href="https://albertadatacentrewatch.ca/weekly/" target="_blank">Alberta Data Centre Watch →</a></div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">7</span><h2><a href="https://www.fox13now.com/news/politics/critics-question-utahs-6-1-billion-tax-deal-for-google-data-center-project" target="_blank">Utah decides tomorrow on up to $6.1B in tax rebates for Google’s geothermal-powered campus</a></h2></div>
+  <div class="tags"><span class="tag t-energy">Energy</span><span class="tag t-policy">Policy</span><span class="tag t-finance">Finance</span></div>
+  <p>We first covered this on December 23. The state port authority’s director now says Google would get the full amount only if it invests $600 billion over as long as 73 years. An opposition coalition is gathering signatures asking Governor Spencer Cox to step in. It wants the vote to wait until lawmakers take up data centre bills in January.</p>
+  <div class="why"><strong>Why it matters:</strong> The vote is an early test of whether states will still offer very large incentives as public opposition grows.</div>
+  <div class="src"><a href="https://www.fox13now.com/news/politics/critics-question-utahs-6-1-billion-tax-deal-for-google-data-center-project" target="_blank">Source →</a> (FOX 13) · <a href="https://www.sltrib.com/news/environment/2026/12/22/utah-inland-port-authority-set/" target="_blank">Salt Lake Tribune, Dec 22 →</a></div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">8</span><h2><a href="https://stockanalysis.com/news/intel-china-ai-chip-commitments-crescent-island/" target="_blank">Chinese tech companies reportedly commit to more than 2 million Intel AI chips</a></h2></div>
+  <div class="tags"><span class="tag t-tech">Tech</span></div>
+  <p>Reuters sources name ByteDance, Alibaba and Tencent as buyers of Crescent Island, a chip built for running AI models. At $8,000 to $11,000 each, the commitments would be worth $16 billion to $22 billion. Sources disagree on whether any firm orders exist. Mass production is due in the second quarter of 2027, and filling the demand could take two to four years.</p>
+  <div class="why"><strong>Why it matters:</strong> It would give Intel a real foothold in AI chips, but the export bill awaiting President Trump’s signature could affect these sales.</div>
+  <div class="src"><a href="https://stockanalysis.com/news/intel-china-ai-chip-commitments-crescent-island/" target="_blank">Source →</a> (Stock Analysis on the Reuters report, Dec 22) · <a href="https://www.scmp.com/tech/tech-war/article/3378992/bytedance-alibaba-tencent-pledge-buy-2-million-intel-ai-chips-nvidia-falters" target="_blank">South China Morning Post →</a></div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">9</span><h2><a href="https://mgrid.org/2026/12/26/ares-to-buy-xplrs-10-gw-renewables-portfolio-and-nextera-gets-5-3-gw-of-spare-grid-connections-for-400-million/" target="_blank">NextEra will pay about $400M for 5.3 GW of spare grid connections as Ares buys XPLR</a></h2></div>
+  <div class="tags"><span class="tag t-energy">Energy</span><span class="tag t-finance">Finance</span></div>
+  <p>An Ares fund is buying the public units of XPLR Infrastructure, which holds a stake in about 10 GW of US wind, solar and batteries. As part of the deal, NextEra gets unused capacity on existing grid connections, where it could add plants or batteries. The sites are not named, and the announcement does not mention data centres. Closing is expected in the second quarter of 2027.</p>
+  <div class="why"><strong>Why it matters:</strong> Grid access is the scarce item for new power supply, and this puts a price on it of roughly $75,000 per MW, by our calculation.</div>
+  <div class="src"><a href="https://mgrid.org/2026/12/26/ares-to-buy-xplrs-10-gw-renewables-portfolio-and-nextera-gets-5-3-gw-of-spare-grid-connections-for-400-million/" target="_blank">Source →</a> (MGRID, Dec 26)</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">10</span><h2><a href="https://ionanalytics.com/insights/infralogic/data-center-boom-gives-way-to-flight-to-quality-in-2027/" target="_blank">North American data centre deals reach a record $321B in 2026, but banks are getting more selective</a></h2></div>
+  <div class="tags"><span class="tag t-finance">Finance</span></div>
+  <p>Infralogic’s total covers acquisitions and project financing through December 22. Banks are struggling to resell their data centre loans, so private credit, insurers and sovereign wealth funds are expected to do more. Separately, US bonds backed by data centres fell 14% to $23.2 billion. Infralogic expects a “flight to quality” in 2027.</p>
+  <div class="why"><strong>Why it matters:</strong> Developers with permits, power and strong tenants should still find money, while smaller ones may have to sell or take on partners.</div>
+  <div class="src"><a href="https://ionanalytics.com/insights/infralogic/data-center-boom-gives-way-to-flight-to-quality-in-2027/" target="_blank">Source →</a> (ION Analytics, Dec 24) · <a href="https://irei.com/news/u-s-data-center-securitization-volume-declines-14-in-2026/" target="_blank">IREI on bond volumes, Dec 23 →</a></div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">11</span><h2><a href="https://www.vlsi.kr/en/daily-silicon-2026-12-26-en/" target="_blank">Memory makers reportedly stretch supply contracts to seven years, and TSMC’s top lines run near full</a></h2></div>
+  <div class="tags"><span class="tag t-tech">Tech</span></div>
+  <p>Samsung and SK hynix have moved from a five-year maximum, which locks in some supply through 2033. SK hynix has committed more than half of its 2027 and 2028 output. An industry estimate puts TSMC’s most advanced lines at 97% of capacity, with wafer prices due to rise 5% to 10% on January 1. TSMC has not confirmed the estimate.</p>
+  <div class="why"><strong>Why it matters:</strong> Large buyers are locking up supply for years, which leaves smaller cloud and data centre operators exposed to higher prices.</div>
+  <div class="src"><a href="https://www.vlsi.kr/en/daily-silicon-2026-12-26-en/" target="_blank">Source →</a> (VLSI Korea, Dec 26)</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">12</span><h2><a href="https://cardinalnews.org/2026/12/15/botetourt-board-sets-date-for-new-public-hearing-on-data-center-project/" target="_blank">Virginia’s Botetourt County votes tomorrow on a revised Google data centre agreement</a></h2></div>
+  <div class="tags"><span class="tag t-policy">Policy</span><span class="tag t-build">Construction</span></div>
+  <p>A judge halted construction after ruling that the county broke open-records law when it approved the first agreement. The new draft includes $10 million from Google for community projects, up from $4 million. The county is also preparing an appeal, with a December 31 target for filing. No one spoke in support at the December 15 meeting.</p>
+  <div class="why"><strong>Why it matters:</strong> It shows that skipping a step in the public process can stop even a Google project after approval.</div>
+  <div class="src"><a href="https://cardinalnews.org/2026/12/15/botetourt-board-sets-date-for-new-public-hearing-on-data-center-project/" target="_blank">Source →</a> (Cardinal News, Dec 15) · <a href="https://roanoke.com/news/local/business/development/article_b0a9f1e4-7bf1-45db-9ed5-f99cd6babf94.html" target="_blank">Roanoke Times, five things to know →</a></div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">13</span><h2><a href="https://www.texasconstructionhub.com/stories/anchor-twin-sisters-688m-hockley-data-center" target="_blank">Eight data centre buildings totalling 4.6 million square feet are planned northwest of Houston</a></h2></div>
+  <div class="tags"><span class="tag t-build">Construction</span></div>
+  <p>State filings registered on December 24 put the Anchor Twin Sisters project in Hockley at about $688 million. The Houston Chronicle’s headline figure is $628 million. The buildings are spread over three sites. A separate environmental filing links the project to a company called Quality Infratech Intelligence. No tenant or power supply is named in the coverage we found.</p>
+  <div class="why"><strong>Why it matters:</strong> Developers are still filing large Texas projects weeks before a governor who wants a moratorium takes office.</div>
+  <div class="src"><a href="https://www.texasconstructionhub.com/stories/anchor-twin-sisters-688m-hockley-data-center" target="_blank">Source →</a> (Texas Construction Hub, Dec 25) · <a href="https://www.chron.com/news/article/texas-data-center-anchor-twin-sisters-22597334.php" target="_blank">Houston Chronicle →</a></div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">14</span><h2><a href="https://pivot.quebec/2026/12/16/megacentre-donnees-sherbrooke-moratoire/" target="_blank">Canada: Quebec’s planned data centre power rate may not reach customers of city-owned utilities</a></h2></div>
+  <div class="tags"><span class="tag t-canada">Canada</span><span class="tag t-energy">Energy</span><span class="tag t-policy">Policy</span></div>
+  <p>Hydro-Québec wants to charge large data centres about 13 cents per kWh, roughly double the current large-power rate. At the regulator’s hearing, it said it cannot set rates for the customers of its own customers, such as Hydro-Sherbrooke. The Canadian Federation of Independent Business asked the regulator to close the gap. A decision is expected in early 2027.</p>
+  <div class="why"><strong>Why it matters:</strong> Cities with their own utilities, such as Sherbrooke, could become a cheaper way into Quebec, unless the regulator steps in.</div>
+  <div class="src"><a href="https://pivot.quebec/2026/12/16/megacentre-donnees-sherbrooke-moratoire/" target="_blank">Source →</a> (Pivot, in French, Dec 16)</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">15</span><h2><a href="https://www.dailysignal.com/2026/12/26/georgia-lawmakers-weigh-data-center-rules-2027/" target="_blank">Georgia’s Senate finance chair will push to end a data centre tax break he says costs $1.6B a year</a></h2></div>
+  <div class="tags"><span class="tag t-policy">Policy</span><span class="tag t-finance">Finance</span></div>
+  <p>Republican Chuck Hufstetler plans three bills for the session that opens in January. The others would keep data centre power costs off household bills and create a consumer advocate for utility cases. He opposes the statewide pause that Governor-elect Keisha Lance Bottoms wants. More than 20 data centre bills failed in 2026.</p>
+  <div class="why"><strong>Why it matters:</strong> Ending the tax break appears to be the idea most likely to win votes from both parties in one of the largest US markets.</div>
+  <div class="src"><a href="https://www.dailysignal.com/2026/12/26/georgia-lawmakers-weigh-data-center-rules-2027/" target="_blank">Source →</a> (The Daily Signal, Dec 26) · <a href="https://www.newsbreak.com/rome-news-tribune-1598303/5091486813444-data-center-battles-teeing-up-hufstetler-to-revive-protection-bills-in-ga-general-assembly-session" target="_blank">Rome News-Tribune via NewsBreak →</a></div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">16</span><h2><a href="https://www.bhfs.com/insight/what-californias-new-data-center-laws-mean-for-developers-and-operators/" target="_blank">California’s new data centre laws start taking effect on January 1</a></h2></div>
+  <div class="tags"><span class="tag t-policy">Policy</span><span class="tag t-energy">Energy</span></div>
+  <p>Local governments will not be able to approve a new site without a water supply assessment. Operators must also give their water supplier a usage estimate under penalty of perjury before seeking a first licence or permit. Another law sets up energy reporting for sites of 10 MW or more. New power rates with early exit fees are due by January 2028.</p>
+  <div class="why"><strong>Why it matters:</strong> Water disclosure moves to the front of the approval process in a major US data centre market.</div>
+  <div class="src"><a href="https://www.bhfs.com/insight/what-californias-new-data-center-laws-mean-for-developers-and-operators/" target="_blank">Source →</a> (Brownstein) · <a href="https://www.hklaw.com/en/insights/publications/2026/10/californias-2026-data-center-laws-what-you-need-to-know" target="_blank">Holland &amp; Knight →</a></div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">17</span><h2><a href="https://seattlered.com/legislature/washington-sb-5135-data-center-electricity-fee" target="_blank">Washington state bill would charge data centres 2 cents for every kilowatt-hour they use</a></h2></div>
+  <div class="tags"><span class="tag t-energy">Energy</span><span class="tag t-policy">Policy</span></div>
+  <p>The fee would start October 1, 2027 and has no minimum size. It would apply to power generated on site as well as grid power. The money would go to help with household energy bills, weatherization and home upgrades. The bill has no revenue estimate yet and awaits a hearing in January.</p>
+  <div class="why"><strong>Why it matters:</strong> By our calculation, a site running steadily at 100 MW would owe about $17.5 million a year.</div>
+  <div class="src"><a href="https://seattlered.com/legislature/washington-sb-5135-data-center-electricity-fee" target="_blank">Source →</a> (Seattle Red, Dec 21)</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">18</span><h2><a href="https://albertadatacentrewatch.ca/weekly/" target="_blank">Canada: A 74.9 MW grid request appears to match a proposed data centre site in northeast Calgary</a></h2></div>
+  <div class="tags"><span class="tag t-canada">Canada</span><span class="tag t-energy">Energy</span><span class="tag t-build">Construction</span></div>
+  <p>Alberta Data Centre Watch has now linked this request, which we noted on December 25, to land in an existing rezoning application near Redstone. The grid applicant has not been publicly confirmed. The rezoning would allow a data centre and its own power generation. The city has asked for more studies, and council is separately pursuing a pause on large projects.</p>
+  <div class="why"><strong>Why it matters:</strong> The request falls just under 75 MW, the size that has long triggered Alberta’s tougher rules for large projects.</div>
+  <div class="src"><a href="https://albertadatacentrewatch.ca/weekly/" target="_blank">Source →</a> (Alberta Data Centre Watch, Dec 23) · <a href="https://livewirecalgary.com/2026/10/28/temporary-moratorium-large-scale-calgary-data-centre/" target="_blank">LiveWire Calgary on the rezoning, Oct 28 →</a></div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">19</span><h2><a href="https://www.tokenpost.com/news/technology/82580" target="_blank">AI companies are hiring local liaisons at up to $295,000 a year to win over data centre neighbours</a></h2></div>
+  <div class="tags"><span class="tag t-policy">Policy</span></div>
+  <p>Anthropic has listed five US community manager jobs paying $265,000 to $295,000, plus one each in Canada, Australia and the UK. The work includes attending public hearings and dealing with residents and officials. OpenAI has similar roles in Texas and the Southeast at $177,000 to $251,000 plus equity.</p>
+  <div class="why"><strong>Why it matters:</strong> Local approval has become a big enough risk that companies now staff for it from site selection onward.</div>
+  <div class="src"><a href="https://www.tokenpost.com/news/technology/82580" target="_blank">Source →</a> (TokenPost, Dec 26)</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">20</span><h2><a href="https://www.postandcourier.com/education-lab/google-dorchester-county-schools-tax-incentives/article_813fd54d-1522-41dc-88fd-ad15e5504bd9.html" target="_blank">Google’s South Carolina data centres will bring schools new money, but tax breaks blur how much</a></h2></div>
+  <div class="tags"><span class="tag t-policy">Policy</span><span class="tag t-finance">Finance</span></div>
+  <p>Google will pay a fixed 4% property tax rate for at least 40 years at its two Dorchester County sites, compared with 10.5% for most manufacturers and utilities. Most of its payments will be shared among local bodies, including two school districts. A critic citing 2025 audits says county tax breaks of all kinds cost those districts about $15.8 million.</p>
+  <div class="why"><strong>Why it matters:</strong> It is a clear example of the trade-off that more counties are now being asked to explain in public.</div>
+  <div class="src"><a href="https://www.postandcourier.com/education-lab/google-dorchester-county-schools-tax-incentives/article_813fd54d-1522-41dc-88fd-ad15e5504bd9.html" target="_blank">Source →</a> (Post and Courier, Dec 27)</div>
+</div>
+<footer>
+  Compiled by Claude · Sources are linked on each card. Most stories were published between Dec 15 and Dec 27, 2026, with the most recent preferred; holiday news volume was light, so some older items are included. Some sources are paywalled or block automated reading; for those, details come from search summaries or second sources.<br>
+  Ranking weighted toward: new technology · energy and power deals · Canadian news · general importance. Stories covered earlier were left out unless there was a new development.
+</footer>
+</div>
+</body>
+</html>
