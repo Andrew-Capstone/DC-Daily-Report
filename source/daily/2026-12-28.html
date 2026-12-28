@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Data Centre Daily Report — December 28, 2026</title>
+<style>
+  :root{
+    --bg:#0d1117; --card:#161b22; --card-hover:#1c2330; --border:#2d333b;
+    --text:#e6edf3; --muted:#8b949e; --accent:#58a6ff; --gold:#d4a72c;
+    --energy:#3fb950; --canada:#f85149; --tech:#a371f7; --policy:#d29922; --build:#58a6ff; --finance:#39c5cf;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.55;padding:32px 20px 60px}
+  .wrap{max-width:860px;margin:0 auto}
+  header{margin-bottom:28px;border-bottom:1px solid var(--border);padding-bottom:20px}
+  .kicker{color:var(--accent);font-size:13px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;margin-bottom:6px}
+  h1{font-size:28px;font-weight:700;margin-bottom:4px}
+  .date{color:var(--muted);font-size:15px}
+  .summary{background:var(--card);border:1px solid var(--border);border-left:3px solid var(--accent);border-radius:8px;padding:16px 20px;margin-bottom:28px;font-size:15px;color:#c9d1d9}
+  .card{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:20px 22px;margin-bottom:14px;transition:background .15s}
+  .card:hover{background:var(--card-hover)}
+  .card-top{display:flex;align-items:baseline;gap:12px;margin-bottom:8px;flex-wrap:wrap}
+  .rank{font-size:22px;font-weight:800;color:var(--gold);min-width:34px}
+  .card h2{font-size:17px;font-weight:650;flex:1}
+  .card h2 a{color:var(--text);text-decoration:none}
+  .card h2 a:hover{color:var(--accent)}
+  .tags{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px;margin-left:46px}
+  .tag{font-size:11px;font-weight:600;padding:2px 9px;border-radius:20px;letter-spacing:.3px}
+  .t-energy{background:rgba(63,185,80,.15);color:var(--energy)}
+  .t-canada{background:rgba(248,81,73,.15);color:var(--canada)}
+  .t-tech{background:rgba(163,113,247,.15);color:var(--tech)}
+  .t-policy{background:rgba(210,153,34,.15);color:var(--policy)}
+  .t-build{background:rgba(88,166,255,.15);color:var(--build)}
+  .t-finance{background:rgba(57,197,207,.15);color:var(--finance)}
+  .card p{margin-left:46px;font-size:14.5px;color:#c9d1d9;margin-bottom:8px}
+  .why{margin-left:46px;font-size:13.5px;color:var(--muted)}
+  .why strong{color:var(--gold);font-weight:600}
+  .src{margin-left:46px;margin-top:10px;font-size:13px}
+  .src a{color:var(--accent);text-decoration:none}
+  .src a:hover{text-decoration:underline}
+  footer{margin-top:36px;color:var(--muted);font-size:12.5px;text-align:center;border-top:1px solid var(--border);padding-top:18px}
+</style>
+
+</head>
+
+<body>
+<div class="wrap">
+<header>
+  <div class="kicker">Data Centre Daily Report</div>
+  <h1>Top 20 Stories</h1>
+  <div class="date">Monday, December 28, 2026 · North America focus</div>
+</header>
+<div class="summary">
+  <strong>Morning brief:</strong> Chip policy leads today. President Trump says he will let the AI chip export bill become law on January 1 without his signature, and China has threatened to retaliate. In energy, SoftBank’s SB Energy won 6.1 GW of Texas grid classifications, though 2.76 GW must still compete for capacity. Today is also the last day to challenge the permit for SpaceX’s 750 MW gas plant at Starbase. In Canada, Bluewater, Ontario is weighing a pause as a developer proposes a 500 MW data campus, and Alberta’s first bring-your-own-generation window opens January 6 with steep fees. On technology, Micron and Wolfspeed signed a $600M deal to manage heat in AI chip packages, and TSMC’s advanced packaging capacity is projected to grow 75% next year. Votes on Google projects in Utah and Virginia, covered yesterday, are scheduled for today; no results were available when this report was compiled.
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">1</span><h2><a href="https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html" target="_blank">Trump will let the AI chip export bill become law on January 1 without signing it</a></h2></div>
+  <div class="tags"><span class="tag t-policy">Policy</span><span class="tag t-tech">Tech</span></div>
+  <p>President Trump said on Sunday that he will not sign the bill but will not block it, three days after pledging to sign. The law bans sales of Nvidia’s Blackwell chips to China, requires location verification on exported chips and raises penalties for violations. China has threatened retaliation and is reportedly weighing wider limits on rare earth exports. Nvidia was down about 2.5% before the market opened today, though US strikes on Cuba overnight also weighed on stocks.</p>
+  <div class="why"><strong>Why it matters:</strong> The rules now have a firm start date, and any rare earth response from China could affect equipment supply for North American builds.</div>
+  <div class="src"><a href="https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html" target="_blank">Source →</a> (CNBC, Dec 27) · <a href="https://stockanalysis.com/news/chip-stocks-fall-premarket-chip-bill-law/" target="_blank">StockAnalysis on markets, Dec 28 →</a></div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">2</span><h2><a href="https://mgrid.org/2026/12/27/sb-energy-gets-6-1-gw-of-ercot-batch-zero-classifications-but-2-76-gw-must-still-compete-for-grid-capacity/" target="_blank">SB Energy’s Texas campuses win 6.1 GW of grid study classifications, but 2.76 GW must still compete for capacity</a></h2></div>
+  <div class="tags"><span class="tag t-energy">Energy</span><span class="tag t-build">Construction</span></div>
+  <p>The SoftBank-owned developer has 3.34 GW that needs no further study by ERCOT, the Texas grid operator. The other 2.76 GW competes with more than 107,000 MW of similar requests, with results due October 8, 2027. The campuses are in Milam, Borden and Scurry counties. OpenAI chose SB Energy in January to build a 1.2 GW site in Milam.</p>
+  <div class="why"><strong>Why it matters:</strong> It shows how much of a headline gigawatt figure in Texas is secure and how much still depends on the grid study.</div>
+  <div class="src"><a href="https://mgrid.org/2026/12/27/sb-energy-gets-6-1-gw-of-ercot-batch-zero-classifications-but-2-76-gw-must-still-compete-for-grid-capacity/" target="_blank">Source →</a> (MGRID, Dec 27)</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">3</span><h2><a href="https://cknxnewstoday.ca/news/2026/12/24/bluewater-residents-push-back-on-bedrock-data-centre-proposal" target="_blank">Canada: Bluewater, Ontario weighs a pause as Bedrock Energy proposes 1,420 MW of generation and storage with a 500 MW data campus</a></h2></div>
+  <div class="tags"><span class="tag t-canada">Canada</span><span class="tag t-energy">Energy</span><span class="tag t-policy">Policy</span></div>
+  <p>Bedrock filed a feasibility study with Ontario’s grid operator in October for its Goshen Line site. Residents asked council for an immediate pause. Council wants to meet Energy Minister Stephen Lecce in January first, and staff will bring a report and a draft bylaw to its second meeting in February. Current zoning does not allow data centres.</p>
+  <div class="why"><strong>Why it matters:</strong> It extends Ontario’s local moratorium debate to a rural municipality and a project that would bring its own power.</div>
+  <div class="src"><a href="https://cknxnewstoday.ca/news/2026/12/24/bluewater-residents-push-back-on-bedrock-data-centre-proposal" target="_blank">Source →</a> (CKNX News, Dec 24)</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">4</span><h2><a href="https://finance.yahoo.com/technology/ai/articles/micron-wolfspeed-announce-600m-ai-144730068.html" target="_blank">Micron and Wolfspeed sign a $600M deal to use silicon carbide to manage heat in AI chip packages</a></h2></div>
+  <div class="tags"><span class="tag t-tech">Tech</span><span class="tag t-finance">Finance</span></div>
+  <p>The companies will develop 300 mm silicon carbide technology for advanced packaging. Micron is investing $200M in Wolfspeed shares at a 20% premium. It will also lease cleanroom space at Wolfspeed’s fab in New York, where work on advanced memory packaging is due to start in 2028, and land for a packaging plant aimed at high-bandwidth memory.</p>
+  <div class="why"><strong>Why it matters:</strong> Heat inside the chip package is a growing limit on AI hardware, and this would add US capacity for packaging AI memory.</div>
+  <div class="src"><a href="https://finance.yahoo.com/technology/ai/articles/micron-wolfspeed-announce-600m-ai-144730068.html" target="_blank">Source →</a> (Yahoo Finance, Dec 17)</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">5</span><h2><a href="https://www.legal500.com/intelligence/canada/energy-and-natural-resources/aeso-tightens-rules-ahead-of-first-byog-window" target="_blank">Canada: Alberta’s first bring-your-own-generation window sets a $15,000 per MW fee and strict replacement rules</a></h2></div>
+  <div class="tags"><span class="tag t-canada">Canada</span><span class="tag t-energy">Energy</span><span class="tag t-policy">Policy</span></div>
+  <p>Law firm Osler has set out the terms before the window opens on January 6. Applications are due February 18. Projects using underused gas plants can count only 30% of the tethered capacity and must replace it with new generation within six years. Security of roughly $15M per 100 MW is due before a grid contract is signed. A second window is tentatively planned for late 2027.</p>
+  <div class="why"><strong>Why it matters:</strong> The details favour developers with money and generation lined up, and the operator may lower its 20 MW threshold to 10 MW.</div>
+  <div class="src"><a href="https://www.legal500.com/intelligence/canada/energy-and-natural-resources/aeso-tightens-rules-ahead-of-first-byog-window" target="_blank">Source →</a> (Osler via Legal 500, Dec 26)</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">6</span><h2><a href="https://mgrid.org/2026/12/27/spacexs-750-mw-starbase-gas-plant-faces-three-permit-challenges-as-texas-closes-filings-on-december-28/" target="_blank">SpaceX’s 750 MW gas plant for its Starbase data centre faces three permit challenges as the filing window closes today</a></h2></div>
+  <div class="tags"><span class="tag t-energy">Energy</span><span class="tag t-policy">Policy</span></div>
+  <p>The plant near Brownsville, Texas would power a planned $24B data centre with no grid connection. Challengers argue that three separate filings should count as one source, which would trigger a full review with public notice. SpaceX says its computing campuses meet all air quality standards. If state commissioners do not act by February 11, the challenges fail automatically.</p>
+  <div class="why"><strong>Why it matters:</strong> The outcome could affect how other off-grid gas plants for data centres split their Texas permits.</div>
+  <div class="src"><a href="https://mgrid.org/2026/12/27/spacexs-750-mw-starbase-gas-plant-faces-three-permit-challenges-as-texas-closes-filings-on-december-28/" target="_blank">Source →</a> (MGRID, Dec 27)</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">7</span><h2><a href="https://www.digitimes.com/news/a20261228VL200/2026-tsmc-infrastructure-demand-2027.html" target="_blank">TSMC’s advanced AI chip packaging is projected to grow 75% in 2027 as foundries run above 90% full</a></h2></div>
+  <div class="tags"><span class="tag t-tech">Tech</span></div>
+  <p>DIGITIMES reports that capacity for CoWoS, the packaging used in many AI chips, should rise from 120,000 to 210,000 wafers a month between 2026 and 2027. TSMC is running at an estimated 97% of capacity and is raising prices. Samsung plans to start setting up a 1.4 nm pilot line in January, with mass production targeted for 2029.</p>
+  <div class="why"><strong>Why it matters:</strong> Packaging has been a bottleneck for AI servers, so this growth helps set how fast new data centres can be filled.</div>
+  <div class="src"><a href="https://www.digitimes.com/news/a20261228VL200/2026-tsmc-infrastructure-demand-2027.html" target="_blank">Source →</a> (DIGITIMES, Dec 28)</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">8</span><h2><a href="https://mgrid.org/2026/12/27/nv-energy-will-seek-a-new-rate-model-for-northern-nevada-in-february-aimed-at-data-centers-but-details-are-missing/" target="_blank">NV Energy will propose a new rate model for data centres in northern Nevada in February</a></h2></div>
+  <div class="tags"><span class="tag t-energy">Energy</span><span class="tag t-policy">Policy</span></div>
+  <p>The utility plans to file on February 12. It says data centres and other large customers would pay more directly for the infrastructure built for them, mainly at the Tahoe-Reno Industrial Center. It has not explained how the plan works or what it costs. Regulators would have 210 days to decide, with a possible 90-day extension.</p>
+  <div class="why"><strong>Why it matters:</strong> Reno is a major western data centre market, and the plan would decide who carries the cost of its growth.</div>
+  <div class="src"><a href="https://mgrid.org/2026/12/27/nv-energy-will-seek-a-new-rate-model-for-northern-nevada-in-february-aimed-at-data-centers-but-details-are-missing/" target="_blank">Source →</a> (MGRID, Dec 27)</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">9</span><h2><a href="https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html" target="_blank">Singapore charges former Nvidia customer Megaspeed over $162M of AI servers</a></h2></div>
+  <div class="tags"><span class="tag t-policy">Policy</span><span class="tag t-tech">Tech</span></div>
+  <p>Prosecutors allege that Megaspeed conspired in 2024 to transfer 576 servers that were proceeds of fraud. Most were Dell machines with Nvidia H800 chips. A separate US indictment unsealed on December 8 accuses an executive who allegedly worked for the company of conspiring to divert Nvidia servers to China. Megaspeed denies the diversion allegations.</p>
+  <div class="why"><strong>Why it matters:</strong> The case lands just as the US adds chip tracking rules, and it raises the compliance stakes for server makers and cloud resellers.</div>
+  <div class="src"><a href="https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html" target="_blank">Source →</a> (CNBC, Dec 28)</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">10</span><h2><a href="https://chipdispatch.com/articles/nvidia-now-consumes-6-9-of-world-euv-capacity-epoch-ai-estimates" target="_blank">Nvidia’s AI chips used an estimated 6% to 9% of the world’s most advanced chipmaking capacity this year</a></h2></div>
+  <div class="tags"><span class="tag t-tech">Tech</span></div>
+  <p>Research group Epoch AI modelled how much extreme ultraviolet lithography capacity Nvidia’s flagship chips need. The share was about 1% in 2023 and could reach 6% to 11% in the first half of 2027. High-bandwidth memory accounts for about 58% of the total. The figures are modelled, not disclosed by the companies.</p>
+  <div class="why"><strong>Why it matters:</strong> Memory, more than the processors themselves, is driving Nvidia’s demand for the scarcest chipmaking tools.</div>
+  <div class="src"><a href="https://chipdispatch.com/articles/nvidia-now-consumes-6-9-of-world-euv-capacity-epoch-ai-estimates" target="_blank">Source →</a> (Chip Dispatch, Dec 28)</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">11</span><h2><a href="https://www.axontechnic.com/falls-township-aws-data-center-280-gas-generators-air-permit-appeals/" target="_blank">Three appeals target the air permit for 280 backup gas generators at Amazon’s Pennsylvania data centre</a></h2></div>
+  <div class="tags"><span class="tag t-energy">Energy</span><span class="tag t-policy">Policy</span></div>
+  <p>The state approved the plant in Falls Township, Bucks County on November 10. Two residents and a New Jersey assemblyman have appealed, citing ozone, health costs and noise. Amazon says the generators are for backup and that most power will come from the grid through PECO. Today is the last day to appeal, and no hearing date is set.</p>
+  <div class="why"><strong>Why it matters:</strong> Backup plants are becoming a legal target in their own right, even at sites that rely mainly on the grid.</div>
+  <div class="src"><a href="https://www.axontechnic.com/falls-township-aws-data-center-280-gas-generators-air-permit-appeals/" target="_blank">Source →</a> (Axon Technic, Dec 25)</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">12</span><h2><a href="https://thisisreno.com/2026/12/nevada-supreme-court-tract-nv-energy/" target="_blank">Nevada’s Supreme Court refuses to block an NV Energy deadline for Tract’s Reno-area campuses</a></h2></div>
+  <div class="tags"><span class="tag t-energy">Energy</span><span class="tag t-policy">Policy</span></div>
+  <p>Developer Tract had asked for an emergency halt to a December 18 contract deadline for its Storey County projects. The court said Tract had not met the high bar for an injunction during an appeal. The wider dispute covers 2,025 MW and whether it belongs in private arbitration or public court. That question is still open.</p>
+  <div class="why"><strong>Why it matters:</strong> Tract said it had to commit to about $1B of infrastructure or lose that phase and its power.</div>
+  <div class="src"><a href="https://thisisreno.com/2026/12/nevada-supreme-court-tract-nv-energy/" target="_blank">Source →</a> (This Is Reno, Dec 25)</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">13</span><h2><a href="https://arktimes.com/arkansas-blog/2026/12/28/data-center-company-lists-equipment-pollutants-in-air-permit-request" target="_blank">AVAIO seeks an Arkansas air permit for 76 large diesel generators at its 150 MW campus near Little Rock</a></h2></div>
+  <div class="tags"><span class="tag t-energy">Energy</span><span class="tag t-build">Construction</span></div>
+  <p>State regulators have given the draft permit preliminary approval. It would allow up to about 126 tons of nitrogen oxides a year. A public hearing is set for January 26, which is also the deadline for written comments. AVAIO plans to expand the site to 1 GW and is suing to exempt future phases from county rules.</p>
+  <div class="why"><strong>Why it matters:</strong> The hearing is an early public test for a $6B project already in federal court with its host county.</div>
+  <div class="src"><a href="https://arktimes.com/arkansas-blog/2026/12/28/data-center-company-lists-equipment-pollutants-in-air-permit-request" target="_blank">Source →</a> (Arkansas Times, Dec 28) · <a href="https://arktimes.com/arkansas-blog/2026/12/21/avaio-digital-expands-lawsuit-seeking-to-exempt-its-entire-data-center-project-from-county-regulations" target="_blank">Arkansas Times on the lawsuit, Dec 21 →</a></div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">14</span><h2><a href="https://fool.com/investing/2026/12/27/ge-vernova-has-gas-turbine-reservations-through-2032-is-that-a-moat-or-a-risk-heading-into-2027" target="_blank">GE Vernova’s gas turbine reservations now run to 2032, with a total backlog of $197B</a></h2></div>
+  <div class="tags"><span class="tag t-energy">Energy</span><span class="tag t-finance">Finance</span></div>
+  <p>The backlog figure is from the end of the third quarter, when it grew by about $20B. The shares are still about 30% below their 52-week high. A Motley Fool analysis says long utility timelines protect the business but that the stock now moves with sentiment on AI.</p>
+  <div class="why"><strong>Why it matters:</strong> Developers planning on-site gas power face a long queue for new large turbines.</div>
+  <div class="src"><a href="https://fool.com/investing/2026/12/27/ge-vernova-has-gas-turbine-reservations-through-2032-is-that-a-moat-or-a-risk-heading-into-2027" target="_blank">Source →</a> (Motley Fool, Dec 27)</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">15</span><h2><a href="https://www.radioiowa.com/2026/12/28/184667/" target="_blank">Iowa’s governor-elect wants one statewide set of data centre rules early in 2027, and opposes a moratorium</a></h2></div>
+  <div class="tags"><span class="tag t-policy">Policy</span></div>
+  <p>Rob Sand told Radio Iowa that he hopes to reach a deal with lawmakers “fairly quickly” after they convene. His priorities are transparency, setbacks, penalties for violations and making developers cover their own costs. He argues that a pause would only prolong uncertainty.</p>
+  <div class="why"><strong>Why it matters:</strong> Iowa hosts several large tech campuses, and this offers an alternative to the freezes adopted elsewhere.</div>
+  <div class="src"><a href="https://www.radioiowa.com/2026/12/28/184667/" target="_blank">Source →</a> (Radio Iowa, Dec 28)</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">16</span><h2><a href="https://canada.constructconnect.com/dcn/news/technology/2026/12/the-new-breed-of-data-centres-looks-nothing-like-its-predecessors" target="_blank">Canada: Data centres are shifting to factory-built modules, and Toronto’s pause is delaying projects, architects say</a></h2></div>
+  <div class="tags"><span class="tag t-canada">Canada</span><span class="tag t-build">Construction</span><span class="tag t-tech">Tech</span></div>
+  <p>WZMH Architects told a Toronto industry event that small prefabricated units now arrive with servers, chillers and generators already installed and tested. Architects are becoming site planners who handle access, security, sound barriers and substations. The firm says several of its projects will be delayed by Toronto’s one-year moratorium.</p>
+  <div class="why"><strong>Why it matters:</strong> Modular building shortens construction, which leaves approvals and power as the main sources of delay in Ontario.</div>
+  <div class="src"><a href="https://canada.constructconnect.com/dcn/news/technology/2026/12/the-new-breed-of-data-centres-looks-nothing-like-its-predecessors" target="_blank">Source →</a> (Daily Commercial News, Dec 22)</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">17</span><h2><a href="https://www.credaily.com/briefs/houston-data-center-rules-would-cut-off-city-drinking-water/" target="_blank">Houston considers cutting its largest new data centres off from city drinking water</a></h2></div>
+  <div class="tags"><span class="tag t-policy">Policy</span></div>
+  <p>Council Member Mario Castillo’s proposal would cover sites that need 20 MW or more, or over 100,000 gallons of drinking water a day. It would require noise studies and water plans, and limit generator tests to weekday working hours. The Houston area’s 78 data centres used about 1.3 billion gallons in 2025. It is still a proposal and may face challenges under a state law limiting local rules.</p>
+  <div class="why"><strong>Why it matters:</strong> If it passes, large new sites in Houston would have to plan around other water sources from the start.</div>
+  <div class="src"><a href="https://www.credaily.com/briefs/houston-data-center-rules-would-cut-off-city-drinking-water/" target="_blank">Source →</a> (CRE Daily, Dec 24) · <a href="https://therealdeal.com/texas/2026/12/22/what-new-data-center-regulation-is-houston-considering/" target="_blank">The Real Deal, Dec 22 →</a></div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">18</span><h2><a href="https://www.canarymedia.com/articles/data-centers/americans-soured-on-data-centers" target="_blank">Opposition to nearby data centres rose from 42% to 75% of Americans polled in a year</a></h2></div>
+  <div class="tags"><span class="tag t-policy">Policy</span><span class="tag t-energy">Energy</span></div>
+  <p>Canary Media’s year-end review cites Heatmap polling from August 2025 and August 2026. Voters also approved dozens of local measures limiting development in November. In Enfield, North Carolina, leaders want a binding agreement under which a developer would fund a $16.2M clean energy plan and share its waste heat.</p>
+  <div class="why"><strong>Why it matters:</strong> Public opinion is now a real project risk, and binding local benefit agreements are one emerging response.</div>
+  <div class="src"><a href="https://www.canarymedia.com/articles/data-centers/americans-soured-on-data-centers" target="_blank">Source →</a> (Canary Media, Dec 28)</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">19</span><h2><a href="https://www.mississippifreepress.org/as-spacexs-data-centers-multiply-smog-returns-to-memphis-and-north-mississippi/" target="_blank">Smog returns to Memphis as SpaceX’s gas-powered data centres expand</a></h2></div>
+  <div class="tags"><span class="tag t-energy">Energy</span><span class="tag t-policy">Policy</span></div>
+  <p>The area has had 19 days above the federal ozone standard this year, the most since 2012. Outside groups estimate that SpaceX’s Southaven, Mississippi plant could emit more than 5,000 tons of nitrogen oxides a year. The local health department ranks SpaceX 28th for total emissions among Shelby County’s industrial sources.</p>
+  <div class="why"><strong>Why it matters:</strong> A formal finding that the area breaks federal ozone limits could tighten permits for every industrial project there.</div>
+  <div class="src"><a href="https://www.mississippifreepress.org/as-spacexs-data-centers-multiply-smog-returns-to-memphis-and-north-mississippi/" target="_blank">Source →</a> (Mississippi Free Press, Dec 18, updated Dec 21)</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">20</span><h2><a href="https://daltxrealestate.com/crow-holdings-market-center-data-center-800m/" target="_blank">Crow Holdings files plans for the $800M first building of a 245 MW campus in central Dallas</a></h2></div>
+  <div class="tags"><span class="tag t-build">Construction</span></div>
+  <p>The 561,000-square-foot building would stand beside Dallas Market Hall, with CleanArc Data Centers handling development and leasing. The state filing gives a July 2029 completion date. The companies had earlier expected a 70 MW first building in late 2027. No tenant has been named.</p>
+  <div class="why"><strong>Why it matters:</strong> It is a rare large campus in a city core, and the later date shows how schedules are slipping even in Texas.</div>
+  <div class="src"><a href="https://daltxrealestate.com/crow-holdings-market-center-data-center-800m/" target="_blank">Source →</a> (DalTX Real Estate, filing dated Dec 17)</div>
+</div>
+<footer>
+  Compiled by Claude · Sources are linked on each card. Stories were published between Dec 17 and Dec 28, 2026, with the most recent preferred; holiday news volume was light, so some older items are included. Some sources are paywalled or block automated reading; for those, details come from search summaries or second sources.<br>
+  Ranking weighted toward: new technology · energy and power deals · Canadian news · general importance. Stories covered earlier were left out unless there was a new development.
+</footer>
+</div>
+</body>
+</html>
