@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Data Centre Daily Report — December 31, 2026</title>
+<style>
+  :root{
+    --bg:#0d1117; --card:#161b22; --card-hover:#1c2330; --border:#2d333b;
+    --text:#e6edf3; --muted:#8b949e; --accent:#58a6ff; --gold:#d4a72c;
+    --energy:#3fb950; --canada:#f85149; --tech:#a371f7; --policy:#d29922; --build:#58a6ff; --finance:#39c5cf;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.55;padding:32px 20px 60px}
+  .wrap{max-width:860px;margin:0 auto}
+  header{margin-bottom:28px;border-bottom:1px solid var(--border);padding-bottom:20px}
+  .kicker{color:var(--accent);font-size:13px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;margin-bottom:6px}
+  h1{font-size:28px;font-weight:700;margin-bottom:4px}
+  .date{color:var(--muted);font-size:15px}
+  .summary{background:var(--card);border:1px solid var(--border);border-left:3px solid var(--accent);border-radius:8px;padding:16px 20px;margin-bottom:28px;font-size:15px;color:#c9d1d9}
+  .card{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:20px 22px;margin-bottom:14px;transition:background .15s}
+  .card:hover{background:var(--card-hover)}
+  .card-top{display:flex;align-items:baseline;gap:12px;margin-bottom:8px;flex-wrap:wrap}
+  .rank{font-size:22px;font-weight:800;color:var(--gold);min-width:34px}
+  .card h2{font-size:17px;font-weight:650;flex:1}
+  .card h2 a{color:var(--text);text-decoration:none}
+  .card h2 a:hover{color:var(--accent)}
+  .tags{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px;margin-left:46px}
+  .tag{font-size:11px;font-weight:600;padding:2px 9px;border-radius:20px;letter-spacing:.3px}
+  .t-energy{background:rgba(63,185,80,.15);color:var(--energy)}
+  .t-canada{background:rgba(248,81,73,.15);color:var(--canada)}
+  .t-tech{background:rgba(163,113,247,.15);color:var(--tech)}
+  .t-policy{background:rgba(210,153,34,.15);color:var(--policy)}
+  .t-build{background:rgba(88,166,255,.15);color:var(--build)}
+  .t-finance{background:rgba(57,197,207,.15);color:var(--finance)}
+  .card p{margin-left:46px;font-size:14.5px;color:#c9d1d9;margin-bottom:8px}
+  .why{margin-left:46px;font-size:13.5px;color:var(--muted)}
+  .why strong{color:var(--gold);font-weight:600}
+  .src{margin-left:46px;margin-top:10px;font-size:13px}
+  .src a{color:var(--accent);text-decoration:none}
+  .src a:hover{text-decoration:underline}
+  footer{margin-top:36px;color:var(--muted);font-size:12.5px;text-align:center;border-top:1px solid var(--border);padding-top:18px}
+</style>
+
+<style>
+#catfilter{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:24px}
+#catfilter .flabel{font-size:12px;color:#8b949e;margin-right:2px}
+.fbtn{font-size:12px;font-weight:600;padding:4px 12px;border-radius:20px;letter-spacing:.3px;border:1px solid transparent;cursor:pointer;font-family:inherit}
+.fbtn:hover{filter:brightness(1.25)}
+.fbtn.active{border-color:currentColor}
+.fbtn-all{background:rgba(88,166,255,.15);color:#58a6ff}
+</style>
+<style>
+#briefaudio{display:flex;align-items:center;gap:12px;margin-top:14px;padding:8px 12px;
+background:#0d1117;border:1px solid #2d333b;border-radius:8px}
+#briefaudio .pbtn{width:34px;height:34px;border-radius:50%;border:none;cursor:pointer;flex:none;
+background:rgba(88,166,255,.15);color:#58a6ff;font-size:13px;font-family:inherit}
+#briefaudio .pbtn:hover{filter:brightness(1.3)}
+#briefaudio .ptrack{flex:1;height:6px;border-radius:3px;background:#2d333b;cursor:pointer;position:relative}
+#briefaudio .pfill{height:100%;width:0%;border-radius:3px;background:#58a6ff}
+#briefaudio .ptime{font-size:12px;color:#8b949e;min-width:72px;text-align:right;font-variant-numeric:tabular-nums}
+#briefaudio .prate{border:1px solid #2d333b;background:none;color:#8b949e;font-size:11.5px;font-weight:600;
+padding:3px 8px;border-radius:12px;cursor:pointer;font-family:inherit;flex:none}
+#briefaudio .prate:hover{color:#58a6ff;border-color:#58a6ff}
+</style>
+</head>
+
+<body>
+<nav style="max-width:860px;margin:0 auto 24px;display:flex;gap:18px;font-size:14px;
+  border-bottom:1px solid #2d333b;padding-bottom:12px;flex-wrap:wrap">
+  <a href="../index.html" style="color:#8b949e;text-decoration:none">Today</a>
+  <a href="../archive.html" style="color:#58a6ff;text-decoration:none;font-weight:600">Daily Archive</a>
+  <a href="../weekly/index.html" style="color:#8b949e;text-decoration:none">Weekly</a>
+  <a href="../monthly/index.html" style="color:#8b949e;text-decoration:none">Monthly</a>
+</nav>
+<div class="wrap">
+<header>
+  <div class="kicker">Data Centre Daily Report</div>
+  <h1>Top 20 Stories</h1>
+  <div class="date">Thursday, December 31, 2026 · North America focus</div>
+</header>
+<div class="summary">
+  <strong>Morning brief:</strong> Two large power deals lead today. Xcel Energy signed a 20-year agreement to serve one AI data centre, backed by 4,400 MW of new generation and about $8B of investment. NRG will build a $3.2B gas plant in Texas for another unnamed AI company. In technology, Google reportedly expects its suppliers to make as many AI chips for it as for Nvidia in 2027, and Frore has designed a custom cooling plate for a Broadcom chip that draws more than 3,000 watts. In Canada, Alberta’s data centre levy takes effect today, and Bell’s Saskatchewan campus ends the year still waiting for approval of its expansion to 1.2 GW. A US tariff of 15% on refined copper starts tomorrow, with no reported exemption for Canada. Washington has also ordered six ageing coal plants to stay available this winter, partly because of data centre demand.
+<div id="briefaudio"><button class="pbtn" aria-label="Play">▶</button><div class="ptrack"><div class="pfill"></div></div><span class="ptime">0:00 / 0:00</span><button class="prate" aria-label="Playback speed">1×</button><audio preload="metadata" src="../audio/2026-12-31.mp3"></audio></div></div>
+<div id="catfilter"><span class="flabel">Filter:</span><button class="fbtn fbtn-all active" data-cat="all">All</button><button class="fbtn tag t-energy" data-cat="Energy">Energy</button><button class="fbtn tag t-finance" data-cat="Finance">Finance</button><button class="fbtn tag t-build" data-cat="Construction">Construction</button><button class="fbtn tag t-tech" data-cat="Tech">Tech</button><button class="fbtn tag t-canada" data-cat="Canada">Canada</button><button class="fbtn tag t-policy" data-cat="Policy">Policy</button></div>
+<div class="card">
+  <div class="card-top"><span class="rank">1</span><h2><a href="https://finance.yahoo.com/energy/articles/xcel-energy-signs-ai-data-113739150.html" target="_blank" rel="noopener">Xcel Energy signs a 20-year deal to power a hyperscaler’s AI data centre, backed by 4,400 MW of new generation</a></h2></div>
+  <div class="tags"><span class="tag t-energy">Energy</span><span class="tag t-finance">Finance</span><span class="tag t-build">Construction</span></div>
+  <p>Xcel plans about $8B of extra capital spending. It would own 3,000 MW of the new generation and buy the other 1,400 MW through power purchase agreements. The company named neither the customer nor the state where the site will be. It expects to ask regulators to approve the agreement and the new generation in 2027.</p>
+  <div class="why"><strong>Why it matters:</strong> This is one of the largest amounts of new generation tied to a single data centre agreement, and it still needs regulators’ approval.</div>
+  <div class="src"><a href="https://finance.yahoo.com/energy/articles/xcel-energy-signs-ai-data-113739150.html" target="_blank" rel="noopener">Source →</a> (Reuters via Yahoo Finance, Dec 31) · <a href="https://www.sec.gov/Archives/edgar/data/0000072903/000007290326000195/xel-20261230.htm" target="_blank" rel="noopener">Xcel 8-K filing →</a></div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">2</span><h2><a href="https://mgrid.org/2026/12/30/nrg-signs-its-3-2-billion-1-2-gw-texas-gas-plant-deal-but-ercots-grid-study-is-not-due-until-october-2027/" target="_blank" rel="noopener">NRG will build a $3.2B, 1.2 GW gas plant in Texas under a 15-year deal with an unnamed AI hyperscaler</a></h2></div>
+  <div class="tags"><span class="tag t-energy">Energy</span><span class="tag t-build">Construction</span><span class="tag t-finance">Finance</span></div>
+  <p>The plant near Donie would supply about 1 GW to a new data centre and 200 MW to the grid. The first unit is due in late 2029, with full output in early 2030. The customer pays mainly for the plant being available, not for the power it uses. ERCOT’s grid study results are not due until October 2027, and NRG is discussing another 2.4 GW at a second Texas site.</p>
+  <div class="why"><strong>Why it matters:</strong> The deal pairs a new data centre with new generation, but the grid connection is still unresolved.</div>
+  <div class="src"><a href="https://mgrid.org/2026/12/30/nrg-signs-its-3-2-billion-1-2-gw-texas-gas-plant-deal-but-ercots-grid-study-is-not-due-until-october-2027/" target="_blank" rel="noopener">Source →</a> (MGRID, Dec 30) · <a href="https://qz.com/nrg-energy-texas-gas-plant-ai-data-center-123026" target="_blank" rel="noopener">Quartz →</a></div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">3</span><h2><a href="https://thenextweb.com/news/google-ai-chips-tpu-match-nvidia-volume-2027" target="_blank" rel="noopener">Google reportedly expects suppliers to make as many AI chips for it as for Nvidia in 2027</a></h2></div>
+  <div class="tags"><span class="tag t-tech">Tech</span></div>
+  <p>Reuters cited two unnamed people, and Google declined to comment. UBS forecasts 9 million Google chips against 8.8 million for Nvidia, while JPMorgan still puts Nvidia ahead, at 10.3 million to 9.5 million. Equal numbers would not mean equal computing power: Nvidia rates its Rubin chip at 35 petaflops for training, and Google rates its TPU 8t at 12.6.</p>
+  <div class="why"><strong>Why it matters:</strong> A second supplier at Nvidia’s scale would give data centre operators more choice, and would compete for the same limited chipmaking capacity.</div>
+  <div class="src"><a href="https://thenextweb.com/news/google-ai-chips-tpu-match-nvidia-volume-2027" target="_blank" rel="noopener">Source →</a> (The Next Web, on Reuters reporting of Dec 29)</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">4</span><h2><a href="https://gowlingwlg.com/en/insights-resources/articles/2026/alberta-reshaping-electricity-system-for-data-centres" target="_blank" rel="noopener">Canada: Alberta’s data centre levy takes effect today, and the formula makes it smaller than the headline 2%</a></h2></div>
+  <div class="tags"><span class="tag t-canada">Canada</span><span class="tag t-policy">Policy</span><span class="tag t-finance">Finance</span></div>
+  <p>The levy covers computing equipment at data centres of 75 MW or more. The rate runs from 1% to 2%, depending on how much power a site generates itself. It applies to only 45% of the cost of equipment under four years old, and 15% after that. Law firm Gowling WLG’s example is $90 a year on $10,000 of new equipment at the top rate. The levy can be credited against Alberta corporate income tax, but it is not refundable.</p>
+  <div class="why"><strong>Why it matters:</strong> Profitable operators can offset the cost, while those with long-running losses may never recover it.</div>
+  <div class="src"><a href="https://gowlingwlg.com/en/insights-resources/articles/2026/alberta-reshaping-electricity-system-for-data-centres" target="_blank" rel="noopener">Source →</a> (Gowling WLG analysis, published January 2026; levy effective Dec 31)</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">5</span><h2><a href="https://www.storagereview.com/news/frore-liquidjet-coldplate-broadcom-3-5d-xdsip-ai-accelerator-3000w" target="_blank" rel="noopener">Frore builds a custom liquid-cooling plate for a Broadcom AI chip that draws more than 3,000 watts</a></h2></div>
+  <div class="tags"><span class="tag t-tech">Tech</span></div>
+  <p>The cooling channels follow the chip’s own heat map, rather than being uniform across the plate. Frore says its LiquidJet design can deliver up to 25% more AI output per watt, but that is a general product claim and not a test on this chip. The companies have not published coolant flow or inlet temperature, or said when production starts. Frore will show the technology at CES from January 6 to 9.</p>
+  <div class="why"><strong>Why it matters:</strong> Chips above 3 kW are beyond what ordinary cooling plates were designed for, so cooling is now being designed together with the chip.</div>
+  <div class="src"><a href="https://www.storagereview.com/news/frore-liquidjet-coldplate-broadcom-3-5d-xdsip-ai-accelerator-3000w" target="_blank" rel="noopener">Source →</a> (StorageReview, Dec 29) · <a href="https://www.prnewswire.com/news-releases/frore-systems-collaborates-with-broadcom-to-deliver-liquidjet-to-cool-next-generation-3-5d-ai-xpus-302975480.html" target="_blank" rel="noopener">Frore release →</a></div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">6</span><h2><a href="https://startupfortune.com/copper-jumps-as-trump-sets-a-15-tariff-on-refined-metal-from-january-1/" target="_blank" rel="noopener">Canada: US tariff on refined copper starts January 1, with no reported exemption for Canada</a></h2></div>
+  <div class="tags"><span class="tag t-canada">Canada</span><span class="tag t-policy">Policy</span><span class="tag t-finance">Finance</span></div>
+  <p>President Trump signed the 15% tariff on December 30, and it rises to 30% in 2028. London copper briefly passed $13,000 a tonne. The article estimates that a 100 MW data centre holds about $35M of copper, so the tariff could add up to about $5M at 15%, or more than $10M at 30%. Countries that reach a trade agreement could get relief.</p>
+  <div class="why"><strong>Why it matters:</strong> Copper is in almost every cable, busbar and transformer in a data centre, and Canadian producers sell into the US market.</div>
+  <div class="src"><a href="https://startupfortune.com/copper-jumps-as-trump-sets-a-15-tariff-on-refined-metal-from-january-1/" target="_blank" rel="noopener">Source →</a> (Startup Fortune, Dec 31) · <a href="https://ca.investing.com/news/forex-news/trump-signs-proclamation-imposing-15-import-duty-on-refined-copper-from-january-1-5032879" target="_blank" rel="noopener">Reuters via Investing.com →</a></div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">7</span><h2><a href="https://thenextweb.com/news/power-grid-emergency-coal-plants-data-centres-doe" target="_blank" rel="noopener">Washington orders six ageing coal plants to stay available this winter, partly citing data centre demand</a></h2></div>
+  <div class="tags"><span class="tag t-energy">Energy</span><span class="tag t-policy">Policy</span></div>
+  <p>The emergency orders cover plants in Minnesota, Indiana, Colorado, Tennessee and Washington state. Xcel’s Sherco unit in Minnesota was due to close today and must now stay ready until March 31. In September a federal appeals court threw out an earlier order for a Michigan plant, whose owner had reported $303M in net costs. Environmental groups are challenging the new orders.</p>
+  <div class="why"><strong>Why it matters:</strong> Electricity customers could end up paying to keep old plants on standby while new generation catches up with demand.</div>
+  <div class="src"><a href="https://thenextweb.com/news/power-grid-emergency-coal-plants-data-centres-doe" target="_blank" rel="noopener">Source →</a> (The Next Web, Dec 30)</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">8</span><h2><a href="https://www.620ckrm.com/2026/12/29/bell-ai-data-centre-a-year-of-expansion-and-controversy/" target="_blank" rel="noopener">Canada: Bell’s Saskatchewan AI campus ends the year with a 1.2 GW expansion still awaiting local approval</a></h2></div>
+  <div class="tags"><span class="tag t-canada">Canada</span><span class="tag t-build">Construction</span><span class="tag t-policy">Policy</span></div>
+  <p>The site near Regina was announced in March at 300 MW, and in September Bell proposed adding up to 900 MW. The stated value has risen from as much as $12B to more than $52B. The Rural Municipality of Sherwood rezoned 895 acres in November but has yet to approve the expansion itself. Two First Nations are demanding engagement, and critics question why no environmental assessment was done.</p>
+  <div class="why"><strong>Why it matters:</strong> It is one of Canada’s largest AI projects, and most of its planned capacity still needs both approval and its own power supply.</div>
+  <div class="src"><a href="https://www.620ckrm.com/2026/12/29/bell-ai-data-centre-a-year-of-expansion-and-controversy/" target="_blank" rel="noopener">Source →</a> (620 CKRM, Dec 29)</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">9</span><h2><a href="https://finance.yahoo.com/technology/articles/8b-wave-texas-data-center-193305537.html" target="_blank" rel="noopener">Texas saw about $8.2B of planned building projects in December, most of them linked to data centres</a></h2></div>
+  <div class="tags"><span class="tag t-build">Construction</span><span class="tag t-finance">Finance</span></div>
+  <p>The largest is Project HRL in Harlingen, with two filings of $1.8B each. Others include an $800M building in Dallas and DataBank’s $425M site in Red Oak. About $1B of the total comes from filings that do not confirm a data centre use, including a $384M project in Hale County. The filings come just before a new governor takes office.</p>
+  <div class="why"><strong>Why it matters:</strong> Developers are still filing at a rapid pace, although the state paused new data centre grid connections in August.</div>
+  <div class="src"><a href="https://finance.yahoo.com/technology/articles/8b-wave-texas-data-center-193305537.html" target="_blank" rel="noopener">Source →</a> (Chron via Yahoo Finance, Dec 30) · <a href="https://www.everythinglubbock.com/news/local-news/new-data-center-384-million-project-registered-in-hale-county/" target="_blank" rel="noopener">Everything Lubbock on Hale County →</a></div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">10</span><h2><a href="https://chipdispatch.com/articles/broadcom-ai-chip-allocations-now-require-a-ready-data-center" target="_blank" rel="noopener">Broadcom says customers must name a data centre before it will allocate AI chips to them</a></h2></div>
+  <div class="tags"><span class="tag t-tech">Tech</span><span class="tag t-build">Construction</span></div>
+  <p>Broadcom’s chip chief, Charlie Kawwas, said buyers who cannot say where the chips will go will not get an allocation. He reportedly checks each customer weekly on construction, power, permits and networking. Broadcom forecasts $125B of AI revenue in fiscal 2027. Kawwas made the remarks at a conference on December 10.</p>
+  <div class="why"><strong>Why it matters:</strong> Powered, finished buildings are now a condition for getting scarce chips, which favours developers with sites that are ready.</div>
+  <div class="src"><a href="https://chipdispatch.com/articles/broadcom-ai-chip-allocations-now-require-a-ready-data-center" target="_blank" rel="noopener">Source →</a> (Chip Dispatch, Dec 30)</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">11</span><h2><a href="https://mgrid.org/2026/12/30/texas-approves-amazons-1-2-gw-nuclear-deal-after-a-study-swaps-grid-upgrades-for-renewable-redispatch/" target="_blank" rel="noopener">Texas approved Amazon’s nuclear-powered campus after a study found wind and solar cutbacks could replace grid upgrades</a></h2></div>
+  <div class="tags"><span class="tag t-energy">Energy</span><span class="tag t-policy">Policy</span></div>
+  <p>We reported the approval of the 1.2 GW Comanche Peak deal on December 15. New detail shows the first study found overloaded lines once the campus passes 800 MW. ERCOT then found that adjusting output from renewable plants could clear them without upgrades. The filing does not say how often that would happen or what it would cost those plants’ owners.</p>
+  <div class="why"><strong>Why it matters:</strong> The approach saves on grid construction but shifts part of the burden to wind and solar farms that are not part of the deal.</div>
+  <div class="src"><a href="https://mgrid.org/2026/12/30/texas-approves-amazons-1-2-gw-nuclear-deal-after-a-study-swaps-grid-upgrades-for-renewable-redispatch/" target="_blank" rel="noopener">Source →</a> (MGRID, Dec 30)</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">12</span><h2><a href="https://kfdm.com/news/nation-world/data-center-buildout-fuels-feds-inflation-worries-minutes-show-federal-reserve-kevin-warsh" target="_blank" rel="noopener">Federal Reserve minutes link the data centre boom to inflation</a></h2></div>
+  <div class="tags"><span class="tag t-finance">Finance</span><span class="tag t-policy">Policy</span></div>
+  <p>Officials raised their 2027 inflation expectations and cited strong AI investment as one of the pressures. They raised interest rates by a quarter point in December, and most expect two or three more increases next year. A few said that higher financing costs were already making some firms rethink marginal or speculative AI projects.</p>
+  <div class="why"><strong>Why it matters:</strong> Higher rates raise the cost of borrowing for data centres, and projects without a signed tenant are the most exposed.</div>
+  <div class="src"><a href="https://kfdm.com/news/nation-world/data-center-buildout-fuels-feds-inflation-worries-minutes-show-federal-reserve-kevin-warsh" target="_blank" rel="noopener">Source →</a> (KFDM, Dec 30)</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">13</span><h2><a href="https://www.yahoo.com/news/us/articles/army-wants-break-ground-first-204626001.html" target="_blank" rel="noopener">The US Army hopes to break ground on its first data centre on a base in 2027</a></h2></div>
+  <div class="tags"><span class="tag t-build">Construction</span><span class="tag t-energy">Energy</span><span class="tag t-policy">Policy</span></div>
+  <p>The Army is offering land at nine more bases for data centres and power plants, and has extended the deadline for proposals to February 2. Carlyle and CyrusOne were conditionally selected in May for sites at Fort Bliss, Texas and Dugway Proving Ground, Utah. The leases would cost the Army nothing, and an official said base land may help developers avoid local opposition.</p>
+  <div class="why"><strong>Why it matters:</strong> Federal land opens another route for large projects while many counties are pausing them.</div>
+  <div class="src"><a href="https://www.yahoo.com/news/us/articles/army-wants-break-ground-first-204626001.html" target="_blank" rel="noopener">Source →</a> (Yahoo News, Dec 30)</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">14</span><h2><a href="https://businessupturn.com/usa/money/us-markets/ai-data-center-boom-may-be-hurting-nearby-home-values-economist-steve-hanke-warns/" target="_blank" rel="noopener">Working paper: Homes within a mile of a data centre lose 7.2% of their value over five years</a></h2></div>
+  <div class="tags"><span class="tag t-policy">Policy</span><span class="tag t-finance">Finance</span></div>
+  <p>Researchers at the University of California, Berkeley studied 346 large US data centre announcements from 2003 to 2023. Homes within three miles lost about 3%, and total losses were estimated at $20.6B. The effect was larger near hyperscale sites. The paper has not been peer reviewed, and a Realtor.com analysis found no measurable difference in certain communities in the first two years.</p>
+  <div class="why"><strong>Why it matters:</strong> Property values are a common objection at local hearings, and both sides now have figures to cite.</div>
+  <div class="src"><a href="https://businessupturn.com/usa/money/us-markets/ai-data-center-boom-may-be-hurting-nearby-home-values-economist-steve-hanke-warns/" target="_blank" rel="noopener">Source →</a> (Business Upturn, Dec 28)</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">15</span><h2><a href="https://www.statenews.org/government-politics/2026-12-29/concern-about-how-new-ohio-data-centers-would-generate-energy-leads-some-critics-to-call-for-veto" target="_blank" rel="noopener">Ohio’s data centre bill is still unsigned as critics say it would encourage more gas plants</a></h2></div>
+  <div class="tags"><span class="tag t-policy">Policy</span><span class="tag t-energy">Energy</span></div>
+  <p>House Bill 176 would require large new data centres to offset the power they draw from the grid or build their own. Environmental groups and Democrats want a veto, saying communities would have little say over new gas plants and diesel generators. We found no report of a decision by Governor Mike DeWine as of this morning, and his deadline is January 1.</p>
+  <div class="why"><strong>Why it matters:</strong> Ohio is a major data centre market, and this would be its first statewide framework for the industry.</div>
+  <div class="src"><a href="https://www.statenews.org/government-politics/2026-12-29/concern-about-how-new-ohio-data-centers-would-generate-energy-leads-some-critics-to-call-for-veto" target="_blank" rel="noopener">Source →</a> (Statehouse News Bureau, Dec 29) · <a href="https://ohiocapitaljournal.com/2026/12/30/dewines-final-vetoes-dei-ban-in-public-schools-over-the-counter-ivermectin-and-more/" target="_blank" rel="noopener">Ohio Capital Journal, Dec 30 →</a></div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">16</span><h2><a href="https://www.iowapublicradio.org/state-government-news/2026-12-31/iowas-data-center-boom-is-prompting-bipartisan-calls-for-regulation-how-far-will-lawmakers-go" target="_blank" rel="noopener">Iowa lawmakers in both parties want data centre rules, and a utility proposes that large users pay their own grid costs</a></h2></div>
+  <div class="tags"><span class="tag t-policy">Policy</span><span class="tag t-energy">Energy</span></div>
+  <p>MidAmerican Energy has asked regulators to make customers above 50 MW cover the substations, power lines and generation built for them, starting February 1. The legislative session opens January 11. Ten counties already have data centre ordinances, and more than 40 others were drafting them as of October.</p>
+  <div class="why"><strong>Why it matters:</strong> State tax breaks for data centres now face criticism from both parties in one of the Midwest’s main markets.</div>
+  <div class="src"><a href="https://www.iowapublicradio.org/state-government-news/2026-12-31/iowas-data-center-boom-is-prompting-bipartisan-calls-for-regulation-how-far-will-lawmakers-go" target="_blank" rel="noopener">Source →</a> (Iowa Public Radio, Dec 31)</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">17</span><h2><a href="https://fortworthreport.org/2026/12/29/lawmakers-file-slew-of-data-center-bills-two-could-drive-fines-increase-water-usage-transparency" target="_blank" rel="noopener">Texas bills would require data centres to report their water use and raise fines for ignoring state surveys</a></h2></div>
+  <div class="tags"><span class="tag t-policy">Policy</span></div>
+  <p>One bill would cover sites that need at least 75 MW or use 300,000 gallons of water in 30 days. Another would raise fines from $500 to between $5,000 and $15,000. Only 30% of the more than 300 data centres surveyed last year responded. The legislative session begins January 12.</p>
+  <div class="why"><strong>Why it matters:</strong> An industry group says it supports annual water reporting, so this may be one of the easier rules to pass.</div>
+  <div class="src"><a href="https://fortworthreport.org/2026/12/29/lawmakers-file-slew-of-data-center-bills-two-could-drive-fines-increase-water-usage-transparency" target="_blank" rel="noopener">Source →</a> (Fort Worth Report, Dec 29)</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">18</span><h2><a href="https://en.etnews.com/20261231200006" target="_blank" rel="noopener">US permits for Samsung and SK hynix chip plants in China expire today with no renewal announced</a></h2></div>
+  <div class="tags"><span class="tag t-tech">Tech</span><span class="tag t-policy">Policy</span></div>
+  <p>The annual licences let both companies ship US-made tools to their plants in China. China accounts for an estimated 30% to 40% of each company’s memory output. Installed equipment can keep running, so analysts expect no immediate halt. There is no report that the applications were refused, and last year’s approval also came at the end of December.</p>
+  <div class="why"><strong>Why it matters:</strong> A long delay could tighten supply of the memory and storage that data centres buy, at a time when AI demand is already straining it.</div>
+  <div class="src"><a href="https://en.etnews.com/20261231200006" target="_blank" rel="noopener">Source →</a> (ETNews, Dec 31) · <a href="https://chipdispatch.com/articles/us-delays-permit-renewal-covering-samsung-and-sk-hynix-china-plants" target="_blank" rel="noopener">Chip Dispatch →</a></div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">19</span><h2><a href="https://www.wpr.org/news/rehlko-opens-new-manufacturing-plant-in-kenosha" target="_blank" rel="noopener">Rehlko’s new Wisconsin plant is ramping up to build generator enclosures, mostly for data centres</a></h2></div>
+  <div class="tags"><span class="tag t-energy">Energy</span><span class="tag t-build">Construction</span></div>
+  <p>The 287,000-square-foot plant in Kenosha makes enclosures for backup generators. Production began in October, and full capacity is expected in the second quarter of 2027. The chief executive said most units will go to data centres. Rehlko was formerly Kohler Energy.</p>
+  <div class="why"><strong>Why it matters:</strong> Backup power equipment is a common cause of construction delays, and new US production should help.</div>
+  <div class="src"><a href="https://www.wpr.org/news/rehlko-opens-new-manufacturing-plant-in-kenosha" target="_blank" rel="noopener">Source →</a> (Wisconsin Public Radio, December)</div>
+</div>
+<div class="card">
+  <div class="card-top"><span class="rank">20</span><h2><a href="https://www.theenergymag.com/news/market-news/whitefiber-200-million-term-loan-ai-madison" target="_blank" rel="noopener">WhiteFiber draws $200M in loans against its North Carolina AI data centre, at a rate of at least 8%</a></h2></div>
+  <div class="tags"><span class="tag t-finance">Finance</span></div>
+  <p>The money is part of a $300M credit agreement led by Stonepeak Credit. The site in Madison delivers 40 MW under a 10-year agreement with Nscale worth about $865M. WhiteFiber expects to draw the other $100M early in the second quarter of 2027, if it meets the conditions. It plans to use the funds for its next development.</p>
+  <div class="why"><strong>Why it matters:</strong> The rate shows what smaller AI operators pay to borrow, even with an operating site and a long contract.</div>
+  <div class="src"><a href="https://www.theenergymag.com/news/market-news/whitefiber-200-million-term-loan-ai-madison" target="_blank" rel="noopener">Source →</a> (The Energy Mag, Dec 23)</div>
+</div>
+<footer>
+  Compiled by Claude · Sources are linked on each card. Most stories were published between Dec 28 and Dec 31, 2026; the WhiteFiber loan and the Rehlko plant are from earlier in December, and the explanation of Alberta’s levy is from January 2026. Holiday news volume was light. The report on Google’s chip plans was read through other outlets, not directly from Reuters. Company performance figures have not been independently tested.<br>
+  Ranking weighted toward: new technology · energy and power deals · Canadian news · general importance. Stories covered earlier were left out unless there was a new development.
+</footer>
+</div>
+<script>
+(function(){
+  var bar=document.getElementById('catfilter');
+  if(!bar)return;
+  bar.addEventListener('click',function(e){
+    var b=e.target.closest('button');if(!b)return;
+    bar.querySelectorAll('button').forEach(function(x){x.classList.remove('active')});
+    b.classList.add('active');
+    var cat=b.getAttribute('data-cat');
+    document.querySelectorAll('.card').forEach(function(c){
+      if(cat==='all'){c.style.display='';return;}
+      var tags=Array.prototype.map.call(c.querySelectorAll('.tag'),function(t){return t.textContent.trim()});
+      c.style.display=tags.indexOf(cat)>=0?'':'none';
+    });
+  });
+})();
+</script>
+<script>
+(function(){
+  var w=document.getElementById('briefaudio');
+  if(!w)return;
+  var a=w.querySelector('audio'),btn=w.querySelector('.pbtn'),
+      track=w.querySelector('.ptrack'),fill=w.querySelector('.pfill'),
+      time=w.querySelector('.ptime'),rate=w.querySelector('.prate');
+  var rates=[1,1.25,1.5,2],ri=0;
+  function fmt(s){if(!isFinite(s))return'0:00';s=Math.floor(s);return Math.floor(s/60)+':'+('0'+s%60).slice(-2);}
+  function upd(){fill.style.width=(a.duration?100*a.currentTime/a.duration:0)+'%';
+    time.textContent=fmt(a.currentTime)+' / '+fmt(a.duration);}
+  a.addEventListener('error',function(){
+    w.innerHTML='<span style="font-size:12.5px;color:#8b949e">Audio unavailable</span>';});
+  btn.addEventListener('click',function(){a.paused?a.play():a.pause();});
+  a.addEventListener('play',function(){btn.textContent='\u275A\u275A';});
+  a.addEventListener('pause',function(){btn.textContent='\u25B6';});
+  a.addEventListener('ended',function(){btn.textContent='\u25B6';a.currentTime=0;});
+  a.addEventListener('timeupdate',upd);
+  a.addEventListener('loadedmetadata',upd);
+  track.addEventListener('click',function(e){
+    var r=track.getBoundingClientRect();
+    if(a.duration)a.currentTime=a.duration*(e.clientX-r.left)/r.width;});
+  rate.addEventListener('click',function(){ri=(ri+1)%rates.length;a.playbackRate=rates[ri];
+    rate.textContent=rates[ri]+'\u00D7';});
+})();
+</script>
+</body>
+</html>
